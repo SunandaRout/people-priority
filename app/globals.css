@@ -1,8 +1,15 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f6f8f5;
+  --foreground: #17251d;
+  --brand: #174b35;
+  --brand-strong: #103b29;
+  --muted: #64736a;
+  --line: #e1e9e2;
+  --surface: #ffffff;
+  --surface-soft: #f1f6f1;
+  --accent: #d9a441;
 }
 
 @theme inline {
@@ -12,97 +19,154 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+html { scroll-behavior: smooth; scroll-padding-top: 88px; }
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+::selection { background: #d9eadc; color: #123d2a; }
+a, button { -webkit-tap-highlight-color: transparent; }
+a:focus-visible, button:focus-visible {
+  outline: 3px solid #d9a441;
+  outline-offset: 4px;
 }
 
-/* Neumorphic Shadows and Utilities for #f5f7f4 Background */
-.neu-flat {
-  background-color: #f5f7f4 !important;
-  box-shadow: 6px 6px 12px #d2d9d1, -6px -6px 12px #ffffff !important;
-  border: 1px solid rgba(255, 255, 255, 0.4) !important;
+/* Replace the old heavy neumorphic treatment with a crisp, premium civic-tech UI. */
+.neu-flat, .neu-flat-hover {
+  background: #fff !important;
+  border: 1px solid var(--line) !important;
+  box-shadow: 0 18px 50px rgba(27, 61, 39, .075), 0 2px 8px rgba(27, 61, 39, .035) !important;
 }
-
-.neu-flat-hover {
-  background-color: #f5f7f4 !important;
-  box-shadow: 6px 6px 12px #d2d9d1, -6px -6px 12px #ffffff !important;
-  border: 1px solid rgba(255, 255, 255, 0.4) !important;
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+.neu-flat-hover, .neu-flat, .neu-inset-hover, .neu-button-primary, .neu-button-secondary, .neu-dark-flat {
+  transition: transform .25s ease, box-shadow .25s ease, background-color .25s ease, border-color .25s ease !important;
 }
-.neu-flat-hover:hover {
-  box-shadow: 10px 10px 20px #c5cdc3, -10px -10px 20px #ffffff !important;
-  transform: translateY(-2px) !important;
+.neu-flat-hover:hover, .neu-flat:hover {
+  transform: translateY(-3px) !important;
+  box-shadow: 0 24px 58px rgba(27, 61, 39, .11) !important;
 }
-
-.neu-inset {
-  background-color: #f5f7f4 !important;
-  box-shadow: inset 4px 4px 8px #d2d9d1, inset -4px -4px 8px #ffffff !important;
-  border: none !important;
+.neu-inset, .neu-inset-hover {
+  background: #f3f7f3 !important;
+  border: 1px solid #e5ede5 !important;
+  box-shadow: none !important;
 }
-
-.neu-inset-hover {
-  background-color: #f5f7f4 !important;
-  box-shadow: inset 4px 4px 8px #d2d9d1, inset -4px -4px 8px #ffffff !important;
-  border: none !important;
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
-}
-.neu-inset-hover:hover {
-  box-shadow: inset 6px 6px 12px #c5cdc3, inset -6px -6px 12px #ffffff !important;
-}
-
+.neu-inset-hover:hover { background: #edf4ed !important; }
 .neu-button-primary {
-  background-color: #173f2a !important;
-  box-shadow: 4px 4px 8px #d2d9d1, -4px -4px 8px #ffffff !important;
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+  background: linear-gradient(135deg, #1d6545, #174b35) !important;
+  border: 1px solid #174b35 !important;
+  box-shadow: 0 8px 18px rgba(23, 75, 53, .18) !important;
 }
 .neu-button-primary:hover {
-  box-shadow: 6px 6px 14px #c5cdc3, -6px -6px 14px #ffffff !important;
-  transform: translateY(-1px) !important;
-}
-.neu-button-primary:active {
-  box-shadow: inset 3px 3px 6px #0c2015, inset -3px -3px 6px #225b3d !important;
-  transform: translateY(1px) !important;
-}
-
-.neu-button-secondary {
-  background-color: #f5f7f4 !important;
-  box-shadow: 4px 4px 8px #d2d9d1, -4px -4px 8px #ffffff !important;
-  border: 1px solid rgba(255, 255, 255, 0.4) !important;
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
-}
-.neu-button-secondary:hover {
-  box-shadow: 6px 6px 12px #c5cdc3, -6px -6px 12px #ffffff !important;
-  transform: translateY(-1px) !important;
-}
-.neu-button-secondary:active {
-  box-shadow: inset 3px 3px 6px #d2d9d1, inset -3px -3px 6px #ffffff !important;
-  transform: translateY(1px) !important;
-}
-
-/* Dark Neumorphic Shadows for #173f2a Dark Forest Green Background */
-.neu-dark-flat {
-  background-color: #173f2a !important;
-  box-shadow: 6px 6px 12px #0f2b1d, -6px -6px 12px #1f5337 !important;
-  border: 1px solid rgba(255, 255, 255, 0.05) !important;
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
-}
-.neu-dark-flat:hover {
-  box-shadow: 10px 10px 20px #091a11, -10px -10px 20px #256442 !important;
+  background: linear-gradient(135deg, #247651, #174b35) !important;
+  box-shadow: 0 12px 24px rgba(23, 75, 53, .23) !important;
   transform: translateY(-2px) !important;
 }
-
+.neu-button-primary:active { transform: translateY(0) scale(.985) !important; }
+.neu-button-secondary {
+  background: #fff !important;
+  border: 1px solid #dce6dd !important;
+  box-shadow: 0 3px 10px rgba(23, 54, 34, .045) !important;
+}
+.neu-button-secondary:hover {
+  background: #f5f9f5 !important;
+  border-color: #b9cfbd !important;
+  box-shadow: 0 8px 18px rgba(23, 54, 34, .08) !important;
+  transform: translateY(-1px) !important;
+}
+.neu-dark-flat {
+  background: linear-gradient(135deg, #174b35, #103b29) !important;
+  border: 1px solid rgba(255,255,255,.12) !important;
+  box-shadow: 0 12px 28px rgba(16, 59, 41, .2) !important;
+}
 .neu-dark-inset {
-  background-color: #173f2a !important;
-  box-shadow: inset 4px 4px 8px #0f2b1d, inset -4px -4px 8px #1f5337 !important;
-  border: none !important;
+  background: #174b35 !important;
+  box-shadow: inset 0 1px 4px rgba(0,0,0,.15) !important;
 }
 
+/* Navigation */
+main > nav {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(250, 252, 249, .9) !important;
+  border-color: rgba(220, 231, 221, .85) !important;
+  box-shadow: 0 4px 22px rgba(23, 54, 34, .045);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+main > nav > div { min-height: 76px; }
+main > nav a { text-decoration: none; }
+
+/* Hero */
+main > section:first-of-type {
+  background:
+    radial-gradient(ellipse at 82% 18%, rgba(220, 237, 220, .72), transparent 36%),
+    linear-gradient(180deg, #f8faf7 0%, #f3f7f2 100%);
+}
+main > section:first-of-type h1 {
+  letter-spacing: -.055em;
+  line-height: .99;
+}
+main > section:first-of-type h1 span {
+  background: linear-gradient(100deg, #1c6543 0%, #39845a 55%, #a0782d 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+main > section:first-of-type .rounded-\[2rem\] {
+  border-radius: 28px !important;
+}
+main > section:first-of-type .rounded-2xl {
+  border-radius: 16px;
+}
+
+/* Consistent section rhythm and readable headings */
+main > section:not(:first-of-type) h2 {
+  letter-spacing: -.035em;
+}
+main > section:not(:first-of-type) {
+  scroll-margin-top: 84px;
+}
+main > section:nth-of-type(2) {
+  background: #f7faf7 !important;
+}
+main > section:nth-of-type(2) .border-dashed {
+  background:
+    radial-gradient(circle at 50% 0%, rgba(224, 239, 225, .55), transparent 55%),
+    #fff !important;
+  border: 1px dashed #cbdaca !important;
+  box-shadow: 0 14px 40px rgba(27, 61, 39, .045);
+}
+
+/* Development priority tiles and process cards */
+main .rounded-\[2rem\] {
+  border-radius: 24px;
+}
+main img {
+  max-width: 100%;
+}
+main a { text-underline-offset: 4px; }
+main a:hover { text-decoration-thickness: 2px; }
+
+/* Motion should respect accessibility settings. */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
+
+/* Mobile polish */
+@media (max-width: 640px) {
+  main > nav > div { min-height: 68px; }
+  main > nav { position: sticky; }
+  main > nav .neu-button-primary { padding: 10px 14px !important; font-size: 12px !important; }
+  main > section:first-of-type h1 { font-size: clamp(2.7rem, 12vw, 4.25rem); }
+  main > section:first-of-type p { font-size: 1rem; line-height: 1.75; }
+  main > section:not(:first-of-type) { overflow: hidden; }
+  main .rounded-\[2rem\] { border-radius: 20px; }
+}
