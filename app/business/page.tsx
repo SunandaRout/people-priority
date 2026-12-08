@@ -346,10 +346,10 @@ export default function BusinessPage() {
 
   if (!isAuthorized) {
     return (
-      <div className="min-h-screen bg-[#f5f7f4] flex items-center justify-center">
+      <div className="min-h-screen bg-[#f6f8fc] flex items-center justify-center">
         <div className="text-center">
-          <div className="animate-spin rounded-full h-10 w-10 border-b-2 border-[#173f2a] mx-auto animate-pulse"></div>
-          <p className="mt-4 text-sm text-[#536058] font-bold">Verifying authorization...</p>
+          <div className="animate-spin rounded-full h-10 w-10 border-b-2 border-[#142747] mx-auto animate-pulse"></div>
+          <p className="mt-4 text-sm text-[#52627a] font-bold">Verifying authorization...</p>
         </div>
       </div>
     );
@@ -357,28 +357,28 @@ export default function BusinessPage() {
 
   if (submissions.length === 0) {
     return (
-      <main className="min-h-screen bg-[#f5f7f4] text-[#17221b]">
+      <main className="min-h-screen bg-[#f6f8fc] text-[#14213d]">
 
-        <header className="border-b border-[#dce3dc] bg-white">
+        <header className="border-b border-[#e2e8f0] bg-white">
 
           <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-5 sm:px-8">
 
             <div>
               <a
                 href="/"
-                className="text-sm font-bold tracking-[0.18em] text-[#173f2a]"
+                className="text-sm font-bold tracking-[0.18em] text-[#142747]"
               >
                 PEOPLE'S PRIORITIES
               </a>
 
-              <p className="mt-1 text-xs text-[#66736a]">
+              <p className="mt-1 text-xs text-[#64748b]">
                 Government Planning & Business Intelligence
               </p>
             </div>
 
             <a
               href="/citizen"
-              className="rounded-full bg-[#173f2a] px-5 py-2 text-xs font-bold text-white"
+              className="rounded-full bg-[#142747] px-5 py-2 text-xs font-bold text-white"
             >
               + Citizen
             </a>
@@ -395,11 +395,11 @@ export default function BusinessPage() {
               📊
             </div>
 
-            <h1 className="mt-5 text-3xl font-bold text-[#173f2a]">
+            <h1 className="mt-5 text-3xl font-bold text-[#142747]">
               No citizen data available
             </h1>
 
-            <p className="mx-auto mt-4 max-w-xl text-sm leading-7 text-[#66736a]">
+            <p className="mx-auto mt-4 max-w-xl text-sm leading-7 text-[#64748b]">
               The Business Intelligence module uses
               actual citizen submissions. Submit a
               community need first and return here to
@@ -408,7 +408,7 @@ export default function BusinessPage() {
 
             <a
               href="/citizen"
-              className="mt-7 inline-block rounded-2xl bg-[#173f2a] px-7 py-4 text-sm font-bold text-white"
+              className="mt-7 inline-block rounded-2xl bg-[#142747] px-7 py-4 text-sm font-bold text-white"
             >
               + Submit a Community Need
             </a>
@@ -422,13 +422,13 @@ export default function BusinessPage() {
   }
 
   return (
-    <main className="min-h-screen bg-[#f5f7f4] text-[#17221b]">
+    <main className="min-h-screen bg-[#f6f8fc] text-[#14213d]">
 
       {/* =====================================================
           HEADER
       ===================================================== */}
 
-      <header className="border-b border-[#dce3dc] bg-white">
+      <header className="border-b border-[#e2e8f0] bg-white">
 
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-5 py-5 sm:px-8">
 
@@ -436,12 +436,12 @@ export default function BusinessPage() {
 
             <a
               href="/"
-              className="text-sm font-bold tracking-[0.18em] text-[#173f2a]"
+              className="text-sm font-bold tracking-[0.18em] text-[#142747]"
             >
               PEOPLE'S PRIORITIES
             </a>
 
-            <p className="mt-1 text-xs text-[#66736a]">
+            <p className="mt-1 text-xs text-[#64748b]">
               Government Planning & Business Intelligence
             </p>
 
@@ -451,21 +451,21 @@ export default function BusinessPage() {
 
             <a
               href="/dashboard"
-              className="rounded-full border border-[#397149] bg-white px-4 py-2 text-xs font-bold text-[#397149] hover:bg-[#f0f8f1]"
+              className="rounded-full border border-[#2563eb] bg-white px-4 py-2 text-xs font-bold text-[#2563eb] hover:bg-[#f0f8f1]"
             >
               📊 Dashboard
             </a>
 
             <a
               href="/admin"
-              className="rounded-full border border-[#397149] bg-white px-4 py-2 text-xs font-bold text-[#397149] hover:bg-[#f0f8f1]"
+              className="rounded-full border border-[#2563eb] bg-white px-4 py-2 text-xs font-bold text-[#2563eb] hover:bg-[#f0f8f1]"
             >
               🛠 Admin
             </a>
 
             <a
               href="/citizen"
-              className="rounded-full bg-[#173f2a] px-4 py-2 text-xs font-bold text-white hover:bg-[#0f2f1e]"
+              className="rounded-full bg-[#142747] px-4 py-2 text-xs font-bold text-white hover:bg-[#0f2f1e]"
             >
               + Citizen
             </a>
@@ -473,7 +473,7 @@ export default function BusinessPage() {
             <button
               type="button"
               onClick={loadData}
-              className="rounded-full border border-[#397149] bg-white px-4 py-2 text-xs font-bold text-[#397149] hover:bg-[#f0f8f1]"
+              className="rounded-full border border-[#2563eb] bg-white px-4 py-2 text-xs font-bold text-[#2563eb] hover:bg-[#f0f8f1]"
             >
               ↻ Refresh
             </button>
@@ -498,15 +498,15 @@ export default function BusinessPage() {
 
           <div>
 
-            <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#397149]">
+            <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#2563eb]">
               Decision Support
             </p>
 
-            <h1 className="mt-3 text-3xl font-bold text-[#173f2a] sm:text-5xl">
+            <h1 className="mt-3 text-3xl font-bold text-[#142747] sm:text-5xl">
               Budget & Development Optimizer
             </h1>
 
-            <p className="mt-4 max-w-3xl text-sm leading-7 text-[#66736a]">
+            <p className="mt-4 max-w-3xl text-sm leading-7 text-[#64748b]">
               Transform actual citizen reports into
               transparent development priorities,
               budget recommendations and planning
@@ -517,11 +517,11 @@ export default function BusinessPage() {
 
           <div className="rounded-2xl border border-[#cfe0d1] bg-white px-5 py-4">
 
-            <p className="text-xs font-bold uppercase tracking-wider text-[#66736a]">
+            <p className="text-xs font-bold uppercase tracking-wider text-[#64748b]">
               DATA SOURCE
             </p>
 
-            <p className="mt-1 text-sm font-bold text-[#397149]">
+            <p className="mt-1 text-sm font-bold text-[#2563eb]">
               Live citizen submissions
             </p>
 
@@ -537,15 +537,15 @@ export default function BusinessPage() {
 
           <div className="rounded-2xl border border-[#d9e2da] bg-white p-5 shadow-sm">
 
-            <p className="text-xs font-bold uppercase tracking-wider text-[#66736a]">
+            <p className="text-xs font-bold uppercase tracking-wider text-[#64748b]">
               Citizen Reports
             </p>
 
-            <p className="mt-3 text-4xl font-bold text-[#173f2a]">
+            <p className="mt-3 text-4xl font-bold text-[#142747]">
               {formatNumber(totalReports)}
             </p>
 
-            <p className="mt-2 text-xs text-[#66736a]">
+            <p className="mt-2 text-xs text-[#64748b]">
               Actual submissions
             </p>
 
@@ -553,15 +553,15 @@ export default function BusinessPage() {
 
           <div className="rounded-2xl border border-[#d9e2da] bg-white p-5 shadow-sm">
 
-            <p className="text-xs font-bold uppercase tracking-wider text-[#66736a]">
+            <p className="text-xs font-bold uppercase tracking-wider text-[#64748b]">
               Categories
             </p>
 
-            <p className="mt-3 text-4xl font-bold text-[#173f2a]">
+            <p className="mt-3 text-4xl font-bold text-[#142747]">
               {categories.length}
             </p>
 
-            <p className="mt-2 text-xs text-[#66736a]">
+            <p className="mt-2 text-xs text-[#64748b]">
               Detected from reports
             </p>
 
@@ -569,15 +569,15 @@ export default function BusinessPage() {
 
           <div className="rounded-2xl border border-[#d9e2da] bg-white p-5 shadow-sm">
 
-            <p className="text-xs font-bold uppercase tracking-wider text-[#66736a]">
+            <p className="text-xs font-bold uppercase tracking-wider text-[#64748b]">
               Locations
             </p>
 
-            <p className="mt-3 text-4xl font-bold text-[#173f2a]">
+            <p className="mt-3 text-4xl font-bold text-[#142747]">
               {uniqueLocations}
             </p>
 
-            <p className="mt-2 text-xs text-[#66736a]">
+            <p className="mt-2 text-xs text-[#64748b]">
               Reported areas
             </p>
 
@@ -585,15 +585,15 @@ export default function BusinessPage() {
 
           <div className="rounded-2xl border border-[#d9e2da] bg-white p-5 shadow-sm">
 
-            <p className="text-xs font-bold uppercase tracking-wider text-[#66736a]">
+            <p className="text-xs font-bold uppercase tracking-wider text-[#64748b]">
               Evidence Reports
             </p>
 
-            <p className="mt-3 text-4xl font-bold text-[#397149]">
+            <p className="mt-3 text-4xl font-bold text-[#2563eb]">
               {evidenceReports}
             </p>
 
-            <p className="mt-2 text-xs text-[#66736a]">
+            <p className="mt-2 text-xs text-[#64748b]">
               Reports with photographs
             </p>
 
@@ -611,15 +611,15 @@ export default function BusinessPage() {
 
             <div>
 
-              <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#397149]">
+              <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#2563eb]">
                 Government Budget Controller
               </p>
 
-              <h2 className="mt-2 text-2xl font-bold text-[#173f2a]">
+              <h2 className="mt-2 text-2xl font-bold text-[#142747]">
                 Dynamically allocate development funds
               </h2>
 
-              <p className="mt-2 max-w-2xl text-sm leading-6 text-[#66736a]">
+              <p className="mt-2 max-w-2xl text-sm leading-6 text-[#64748b]">
                 Move the slider. Every allocation,
                 graph and planning insight updates
                 automatically.
@@ -627,7 +627,7 @@ export default function BusinessPage() {
 
             </div>
 
-            <div className="rounded-2xl bg-[#173f2a] px-6 py-4 text-white">
+            <div className="rounded-2xl bg-[#142747] px-6 py-4 text-white">
 
               <p className="text-xs font-semibold text-white/70">
                 AVAILABLE BUDGET
@@ -643,7 +643,7 @@ export default function BusinessPage() {
 
           <div className="mt-8">
 
-            <div className="flex justify-between text-xs font-bold text-[#66736a]">
+            <div className="flex justify-between text-xs font-bold text-[#64748b]">
 
               <span>
                 ₹{MIN_BUDGET_CR} Cr
@@ -666,7 +666,7 @@ export default function BusinessPage() {
                   Number(event.target.value)
                 )
               }
-              className="mt-4 h-3 w-full cursor-pointer appearance-none rounded-full bg-[#dce6de] accent-[#173f2a]"
+              className="mt-4 h-3 w-full cursor-pointer appearance-none rounded-full bg-[#dce6de] accent-[#142747]"
             />
 
             <div className="mt-4 flex flex-wrap gap-2">
@@ -682,8 +682,8 @@ export default function BusinessPage() {
                     }
                     className={`rounded-full px-4 py-2 text-xs font-bold ${
                       budgetCr === value
-                        ? "bg-[#173f2a] text-white"
-                        : "border border-[#cbd8cd] bg-white text-[#397149]"
+                        ? "bg-[#142747] text-white"
+                        : "border border-[#cbd8cd] bg-white text-[#2563eb]"
                     }`}
                   >
                     ₹{value} Cr
@@ -700,11 +700,11 @@ export default function BusinessPage() {
 
             <div className="rounded-2xl bg-[#f5faf5] p-5">
 
-              <p className="text-xs font-bold uppercase tracking-wider text-[#66736a]">
+              <p className="text-xs font-bold uppercase tracking-wider text-[#64748b]">
                 Planning Budget
               </p>
 
-              <p className="mt-2 text-2xl font-bold text-[#173f2a]">
+              <p className="mt-2 text-2xl font-bold text-[#142747]">
                 {formatCrores(
                   budgetRupees
                 )}
@@ -714,11 +714,11 @@ export default function BusinessPage() {
 
             <div className="rounded-2xl bg-[#f5faf5] p-5">
 
-              <p className="text-xs font-bold uppercase tracking-wider text-[#66736a]">
+              <p className="text-xs font-bold uppercase tracking-wider text-[#64748b]">
                 Recommended Allocation
               </p>
 
-              <p className="mt-2 text-2xl font-bold text-[#397149]">
+              <p className="mt-2 text-2xl font-bold text-[#2563eb]">
                 {formatCrores(
                   totalAllocated
                 )}
@@ -728,11 +728,11 @@ export default function BusinessPage() {
 
             <div className="rounded-2xl bg-[#f5faf5] p-5">
 
-              <p className="text-xs font-bold uppercase tracking-wider text-[#66736a]">
+              <p className="text-xs font-bold uppercase tracking-wider text-[#64748b]">
                 Remaining
               </p>
 
-              <p className="mt-2 text-2xl font-bold text-[#173f2a]">
+              <p className="mt-2 text-2xl font-bold text-[#142747]">
                 {formatCrores(
                   remaining
                 )}
@@ -750,7 +750,7 @@ export default function BusinessPage() {
 
         {highestPriority && (
 
-          <div className="mt-8 rounded-[2rem] bg-[#173f2a] p-6 text-white sm:p-8">
+          <div className="mt-8 rounded-[2rem] bg-[#142747] p-6 text-white sm:p-8">
 
             <div className="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
 
@@ -799,15 +799,15 @@ export default function BusinessPage() {
 
           <div>
 
-            <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#397149]">
+            <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#2563eb]">
               Live Analytics
             </p>
 
-            <h2 className="mt-2 text-3xl font-bold text-[#173f2a]">
+            <h2 className="mt-2 text-3xl font-bold text-[#142747]">
               Dynamic graphs & insights
             </h2>
 
-            <p className="mt-2 max-w-3xl text-sm leading-6 text-[#66736a]">
+            <p className="mt-2 max-w-3xl text-sm leading-6 text-[#64748b]">
               These visualisations are calculated directly
               from current citizen submissions and the
               selected government budget.
@@ -827,17 +827,17 @@ export default function BusinessPage() {
 
                 <div>
 
-                  <p className="text-xs font-bold uppercase tracking-wider text-[#397149]">
+                  <p className="text-xs font-bold uppercase tracking-wider text-[#2563eb]">
                     Citizen Demand
                   </p>
 
-                  <h3 className="mt-2 text-xl font-bold text-[#173f2a]">
+                  <h3 className="mt-2 text-xl font-bold text-[#142747]">
                     Reports by category
                   </h3>
 
                 </div>
 
-                <span className="rounded-full bg-[#f0f8f1] px-3 py-2 text-xs font-bold text-[#397149]">
+                <span className="rounded-full bg-[#f0f8f1] px-3 py-2 text-xs font-bold text-[#2563eb]">
                   {totalReports} reports
                 </span>
 
@@ -860,13 +860,13 @@ export default function BusinessPage() {
                             {category.icon}
                           </span>
 
-                          <span className="truncate text-sm font-bold text-[#173f2a]">
+                          <span className="truncate text-sm font-bold text-[#142747]">
                             {category.name}
                           </span>
 
                         </div>
 
-                        <span className="shrink-0 text-sm font-bold text-[#397149]">
+                        <span className="shrink-0 text-sm font-bold text-[#2563eb]">
                           {category.reports}
                         </span>
 
@@ -875,7 +875,7 @@ export default function BusinessPage() {
                       <div className="mt-2 h-3 overflow-hidden rounded-full bg-[#e7ece8]">
 
                         <div
-                          className="h-full rounded-full bg-[#397149] transition-all duration-500"
+                          className="h-full rounded-full bg-[#2563eb] transition-all duration-500"
                           style={{
                             width:
                               getBarWidth(
@@ -886,7 +886,7 @@ export default function BusinessPage() {
 
                       </div>
 
-                      <div className="mt-1 flex justify-between text-[10px] text-[#66736a]">
+                      <div className="mt-1 flex justify-between text-[10px] text-[#64748b]">
 
                         <span>
                           {category.percentage}% of reports
@@ -917,17 +917,17 @@ export default function BusinessPage() {
 
                 <div>
 
-                  <p className="text-xs font-bold uppercase tracking-wider text-[#397149]">
+                  <p className="text-xs font-bold uppercase tracking-wider text-[#2563eb]">
                     Budget Allocation
                   </p>
 
-                  <h3 className="mt-2 text-xl font-bold text-[#173f2a]">
+                  <h3 className="mt-2 text-xl font-bold text-[#142747]">
                     ₹{budgetCr} Cr portfolio
                   </h3>
 
                 </div>
 
-                <span className="rounded-full bg-[#f0f8f1] px-3 py-2 text-xs font-bold text-[#397149]">
+                <span className="rounded-full bg-[#f0f8f1] px-3 py-2 text-xs font-bold text-[#2563eb]">
                   Live
                 </span>
 
@@ -950,13 +950,13 @@ export default function BusinessPage() {
                             {item.icon}
                           </span>
 
-                          <span className="truncate text-sm font-bold text-[#173f2a]">
+                          <span className="truncate text-sm font-bold text-[#142747]">
                             {item.name}
                           </span>
 
                         </div>
 
-                        <span className="shrink-0 text-sm font-bold text-[#397149]">
+                        <span className="shrink-0 text-sm font-bold text-[#2563eb]">
                           {formatCrores(
                             item.allocation
                           )}
@@ -967,7 +967,7 @@ export default function BusinessPage() {
                       <div className="mt-2 h-3 overflow-hidden rounded-full bg-[#e7ece8]">
 
                         <div
-                          className="h-full rounded-full bg-[#173f2a] transition-all duration-500"
+                          className="h-full rounded-full bg-[#142747] transition-all duration-500"
                           style={{
                             width:
                               getBarWidth(
@@ -978,7 +978,7 @@ export default function BusinessPage() {
 
                       </div>
 
-                      <div className="mt-1 flex justify-between text-[10px] text-[#66736a]">
+                      <div className="mt-1 flex justify-between text-[10px] text-[#64748b]">
 
                         <span>
                           {item.allocationPercentage.toFixed(
@@ -1010,11 +1010,11 @@ export default function BusinessPage() {
 
               <div>
 
-                <p className="text-xs font-bold uppercase tracking-wider text-[#397149]">
+                <p className="text-xs font-bold uppercase tracking-wider text-[#2563eb]">
                   Priority Analysis
                 </p>
 
-                <h3 className="mt-2 text-xl font-bold text-[#173f2a]">
+                <h3 className="mt-2 text-xl font-bold text-[#142747]">
                   Priority vs demand
                 </h3>
 
@@ -1031,12 +1031,12 @@ export default function BusinessPage() {
 
                       <div className="flex items-center justify-between">
 
-                        <span className="text-sm font-bold text-[#173f2a]">
+                        <span className="text-sm font-bold text-[#142747]">
                           {category.icon}{" "}
                           {category.name}
                         </span>
 
-                        <span className="text-xs font-bold text-[#397149]">
+                        <span className="text-xs font-bold text-[#2563eb]">
                           {category.priority}/100
                         </span>
 
@@ -1045,7 +1045,7 @@ export default function BusinessPage() {
                       <div className="relative mt-3 h-5 overflow-hidden rounded-full bg-[#edf0ed]">
 
                         <div
-                          className="absolute left-0 top-0 h-full rounded-full bg-[#397149]"
+                          className="absolute left-0 top-0 h-full rounded-full bg-[#2563eb]"
                           style={{
                             width:
                               getBarWidth(
@@ -1055,7 +1055,7 @@ export default function BusinessPage() {
                         />
 
                         <div
-                          className="absolute left-0 top-0 h-full border-r-2 border-[#173f2a]"
+                          className="absolute left-0 top-0 h-full border-r-2 border-[#142747]"
                           style={{
                             width:
                               getBarWidth(
@@ -1066,7 +1066,7 @@ export default function BusinessPage() {
 
                       </div>
 
-                      <div className="mt-2 flex justify-between text-[10px] text-[#66736a]">
+                      <div className="mt-2 flex justify-between text-[10px] text-[#64748b]">
 
                         <span>
                           Demand: {category.percentage}%
@@ -1087,8 +1087,8 @@ export default function BusinessPage() {
 
               <div className="mt-6 rounded-2xl bg-[#f5faf5] p-4">
 
-                <p className="text-xs leading-5 text-[#66736a]">
-                  <strong className="text-[#173f2a]">
+                <p className="text-xs leading-5 text-[#64748b]">
+                  <strong className="text-[#142747]">
                     Reading this graph:
                   </strong>{" "}
                   the green bar represents the calculated
@@ -1108,11 +1108,11 @@ export default function BusinessPage() {
 
               <div>
 
-                <p className="text-xs font-bold uppercase tracking-wider text-[#397149]">
+                <p className="text-xs font-bold uppercase tracking-wider text-[#2563eb]">
                   Evidence & Recency
                 </p>
 
-                <h3 className="mt-2 text-xl font-bold text-[#173f2a]">
+                <h3 className="mt-2 text-xl font-bold text-[#142747]">
                   Strength of current signals
                 </h3>
 
@@ -1129,12 +1129,12 @@ export default function BusinessPage() {
 
                       <div className="flex items-center justify-between">
 
-                        <span className="text-sm font-bold text-[#173f2a]">
+                        <span className="text-sm font-bold text-[#142747]">
                           {category.icon}{" "}
                           {category.name}
                         </span>
 
-                        <span className="text-xs text-[#66736a]">
+                        <span className="text-xs text-[#64748b]">
                           {category.recentReports} recent
                         </span>
 
@@ -1144,7 +1144,7 @@ export default function BusinessPage() {
 
                         <div>
 
-                          <div className="flex justify-between text-[10px] font-bold text-[#66736a]">
+                          <div className="flex justify-between text-[10px] font-bold text-[#64748b]">
 
                             <span>
                               Evidence
@@ -1159,7 +1159,7 @@ export default function BusinessPage() {
                           <div className="mt-2 h-2 overflow-hidden rounded-full bg-[#e7ece8]">
 
                             <div
-                              className="h-full rounded-full bg-[#397149]"
+                              className="h-full rounded-full bg-[#2563eb]"
                               style={{
                                 width:
                                   getBarWidth(
@@ -1174,7 +1174,7 @@ export default function BusinessPage() {
 
                         <div>
 
-                          <div className="flex justify-between text-[10px] font-bold text-[#66736a]">
+                          <div className="flex justify-between text-[10px] font-bold text-[#64748b]">
 
                             <span>
                               Recency
@@ -1196,7 +1196,7 @@ export default function BusinessPage() {
                           <div className="mt-2 h-2 overflow-hidden rounded-full bg-[#e7ece8]">
 
                             <div
-                              className="h-full rounded-full bg-[#173f2a]"
+                              className="h-full rounded-full bg-[#142747]"
                               style={{
                                 width:
                                   getBarWidth(
@@ -1239,17 +1239,17 @@ export default function BusinessPage() {
 
           <div className="flex flex-col gap-5 sm:flex-row">
 
-            <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-[#173f2a] text-2xl text-white">
+            <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-[#142747] text-2xl text-white">
               💡
             </div>
 
             <div className="flex-1">
 
-              <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#397149]">
+              <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#2563eb]">
                 Dynamic Planning Insights
               </p>
 
-              <h2 className="mt-2 text-2xl font-bold text-[#173f2a]">
+              <h2 className="mt-2 text-2xl font-bold text-[#142747]">
                 What the current data says
               </h2>
 
@@ -1288,17 +1288,17 @@ export default function BusinessPage() {
 
             <div>
 
-              <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#397149]">
+              <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#2563eb]">
                 Optimized Portfolio
               </p>
 
-              <h2 className="mt-2 text-3xl font-bold text-[#173f2a]">
+              <h2 className="mt-2 text-3xl font-bold text-[#142747]">
                 Recommended investment allocation
               </h2>
 
             </div>
 
-            <div className="rounded-full border border-[#cfe0d1] bg-white px-4 py-2 text-xs font-bold text-[#397149]">
+            <div className="rounded-full border border-[#cfe0d1] bg-white px-4 py-2 text-xs font-bold text-[#2563eb]">
               {categories.length} active categories
             </div>
 
@@ -1326,11 +1326,11 @@ export default function BusinessPage() {
 
                         <div className="flex flex-wrap items-center gap-2">
 
-                          <span className="text-xs font-bold text-[#397149]">
+                          <span className="text-xs font-bold text-[#2563eb]">
                             #{index + 1}
                           </span>
 
-                          <h3 className="text-lg font-bold text-[#173f2a]">
+                          <h3 className="text-lg font-bold text-[#142747]">
                             {item.name}
                           </h3>
 
@@ -1344,7 +1344,7 @@ export default function BusinessPage() {
 
                         </div>
 
-                        <p className="mt-1 text-xs text-[#66736a]">
+                        <p className="mt-1 text-xs text-[#64748b]">
                           {item.reports} citizen report
                           {item.reports === 1
                             ? ""
@@ -1365,11 +1365,11 @@ export default function BusinessPage() {
 
                         <div>
 
-                          <p className="text-xs font-bold uppercase tracking-wider text-[#66736a]">
+                          <p className="text-xs font-bold uppercase tracking-wider text-[#64748b]">
                             Recommended
                           </p>
 
-                          <p className="mt-1 text-2xl font-bold text-[#173f2a]">
+                          <p className="mt-1 text-2xl font-bold text-[#142747]">
                             {formatCrores(
                               item.allocation
                             )}
@@ -1377,7 +1377,7 @@ export default function BusinessPage() {
 
                         </div>
 
-                        <p className="text-sm font-bold text-[#397149]">
+                        <p className="text-sm font-bold text-[#2563eb]">
                           {item.allocationPercentage.toFixed(
                             1
                           )}
@@ -1389,7 +1389,7 @@ export default function BusinessPage() {
                       <div className="mt-3 h-3 overflow-hidden rounded-full bg-[#e5ebe6]">
 
                         <div
-                          className="h-full rounded-full bg-[#397149] transition-all duration-300"
+                          className="h-full rounded-full bg-[#2563eb] transition-all duration-300"
                           style={{
                             width:
                               getBarWidth(
@@ -1404,15 +1404,15 @@ export default function BusinessPage() {
 
                   </div>
 
-                  <div className="mt-5 grid gap-3 border-t border-[#e5eae5] pt-5 sm:grid-cols-4">
+                  <div className="mt-5 grid gap-3 border-t border-[#e2e8f0] pt-5 sm:grid-cols-4">
 
                     <div className="rounded-xl bg-[#f8faf8] p-4">
 
-                      <p className="text-[10px] font-bold uppercase tracking-wider text-[#66736a]">
+                      <p className="text-[10px] font-bold uppercase tracking-wider text-[#64748b]">
                         Priority
                       </p>
 
-                      <p className="mt-1 text-lg font-bold text-[#173f2a]">
+                      <p className="mt-1 text-lg font-bold text-[#142747]">
                         {item.priority}/100
                       </p>
 
@@ -1420,11 +1420,11 @@ export default function BusinessPage() {
 
                     <div className="rounded-xl bg-[#f8faf8] p-4">
 
-                      <p className="text-[10px] font-bold uppercase tracking-wider text-[#66736a]">
+                      <p className="text-[10px] font-bold uppercase tracking-wider text-[#64748b]">
                         Demand
                       </p>
 
-                      <p className="mt-1 text-lg font-bold text-[#173f2a]">
+                      <p className="mt-1 text-lg font-bold text-[#142747]">
                         {item.percentage}%
                       </p>
 
@@ -1432,11 +1432,11 @@ export default function BusinessPage() {
 
                     <div className="rounded-xl bg-[#f8faf8] p-4">
 
-                      <p className="text-[10px] font-bold uppercase tracking-wider text-[#66736a]">
+                      <p className="text-[10px] font-bold uppercase tracking-wider text-[#64748b]">
                         Evidence
                       </p>
 
-                      <p className="mt-1 text-lg font-bold text-[#173f2a]">
+                      <p className="mt-1 text-lg font-bold text-[#142747]">
                         {item.evidence}%
                       </p>
 
@@ -1444,11 +1444,11 @@ export default function BusinessPage() {
 
                     <div className="rounded-xl bg-[#f8faf8] p-4">
 
-                      <p className="text-[10px] font-bold uppercase tracking-wider text-[#66736a]">
+                      <p className="text-[10px] font-bold uppercase tracking-wider text-[#64748b]">
                         Recent
                       </p>
 
-                      <p className="mt-1 text-lg font-bold text-[#173f2a]">
+                      <p className="mt-1 text-lg font-bold text-[#142747]">
                         {item.recentReports}
                       </p>
 
@@ -1473,15 +1473,15 @@ export default function BusinessPage() {
 
           <div>
 
-            <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#397149]">
+            <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#2563eb]">
               Scenario Analysis
             </p>
 
-            <h2 className="mt-2 text-2xl font-bold text-[#173f2a]">
+            <h2 className="mt-2 text-2xl font-bold text-[#142747]">
               What happens at different budget levels?
             </h2>
 
-            <p className="mt-2 max-w-3xl text-sm leading-6 text-[#66736a]">
+            <p className="mt-2 max-w-3xl text-sm leading-6 text-[#64748b]">
               These scenarios use the same citizen-derived
               priority weights. They do not introduce
               artificial demand or assumed project costs.
@@ -1517,16 +1517,16 @@ export default function BusinessPage() {
                     className={`rounded-2xl border p-5 text-left transition ${
                       budgetCr ===
                       scenarioBudget
-                        ? "border-[#397149] bg-[#f0f8f1]"
-                        : "border-[#d9e2da] bg-[#fafcfa] hover:border-[#397149]"
+                        ? "border-[#2563eb] bg-[#f0f8f1]"
+                        : "border-[#d9e2da] bg-[#fafcfa] hover:border-[#2563eb]"
                     }`}
                   >
 
-                    <p className="text-xs font-bold uppercase tracking-wider text-[#66736a]">
+                    <p className="text-xs font-bold uppercase tracking-wider text-[#64748b]">
                       Scenario
                     </p>
 
-                    <p className="mt-2 text-2xl font-bold text-[#173f2a]">
+                    <p className="mt-2 text-2xl font-bold text-[#142747]">
                       ₹{scenarioBudget} Cr
                     </p>
 
@@ -1534,16 +1534,16 @@ export default function BusinessPage() {
 
                       <div className="mt-4">
 
-                        <p className="text-xs text-[#66736a]">
+                        <p className="text-xs text-[#64748b]">
                           Highest allocation
                         </p>
 
-                        <p className="mt-1 text-sm font-bold text-[#397149]">
+                        <p className="mt-1 text-sm font-bold text-[#2563eb]">
                           {topScenario.icon}{" "}
                           {topScenario.name}
                         </p>
 
-                        <p className="mt-1 text-xs text-[#66736a]">
+                        <p className="mt-1 text-xs text-[#64748b]">
                           {formatCrores(
                             topScenario.allocation
                           )}
@@ -1571,11 +1571,11 @@ export default function BusinessPage() {
 
           <div className="rounded-3xl border border-[#d9e2da] bg-white p-6 sm:p-8">
 
-            <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#397149]">
+            <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#2563eb]">
               Decision Logic
             </p>
 
-            <h2 className="mt-2 text-2xl font-bold text-[#173f2a]">
+            <h2 className="mt-2 text-2xl font-bold text-[#142747]">
               How the portfolio is calculated
             </h2>
 
@@ -1583,17 +1583,17 @@ export default function BusinessPage() {
 
               <div className="flex gap-4">
 
-                <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#e9f4ea] font-bold text-[#397149]">
+                <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#eaf1ff] font-bold text-[#2563eb]">
                   1
                 </div>
 
                 <div>
 
-                  <p className="font-bold text-[#173f2a]">
+                  <p className="font-bold text-[#142747]">
                     Citizen demand — 35%
                   </p>
 
-                  <p className="mt-1 text-xs leading-5 text-[#66736a]">
+                  <p className="mt-1 text-xs leading-5 text-[#64748b]">
                     More citizen reports increase the
                     category's demand component.
                   </p>
@@ -1604,17 +1604,17 @@ export default function BusinessPage() {
 
               <div className="flex gap-4">
 
-                <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#e9f4ea] font-bold text-[#397149]">
+                <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#eaf1ff] font-bold text-[#2563eb]">
                   2
                 </div>
 
                 <div>
 
-                  <p className="font-bold text-[#173f2a]">
+                  <p className="font-bold text-[#142747]">
                     Category severity — 20%
                   </p>
 
-                  <p className="mt-1 text-xs leading-5 text-[#66736a]">
+                  <p className="mt-1 text-xs leading-5 text-[#64748b]">
                     The existing category severity
                     weights contribute to prioritisation.
                   </p>
@@ -1625,17 +1625,17 @@ export default function BusinessPage() {
 
               <div className="flex gap-4">
 
-                <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#e9f4ea] font-bold text-[#397149]">
+                <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#eaf1ff] font-bold text-[#2563eb]">
                   3
                 </div>
 
                 <div>
 
-                  <p className="font-bold text-[#173f2a]">
+                  <p className="font-bold text-[#142747]">
                     Geographic spread — 15%
                   </p>
 
-                  <p className="mt-1 text-xs leading-5 text-[#66736a]">
+                  <p className="mt-1 text-xs leading-5 text-[#64748b]">
                     Reports appearing across different
                     locations increase the geographic signal.
                   </p>
@@ -1646,17 +1646,17 @@ export default function BusinessPage() {
 
               <div className="flex gap-4">
 
-                <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#e9f4ea] font-bold text-[#397149]">
+                <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#eaf1ff] font-bold text-[#2563eb]">
                   4
                 </div>
 
                 <div>
 
-                  <p className="font-bold text-[#173f2a]">
+                  <p className="font-bold text-[#142747]">
                     Evidence + recency — 30%
                   </p>
 
-                  <p className="mt-1 text-xs leading-5 text-[#66736a]">
+                  <p className="mt-1 text-xs leading-5 text-[#64748b]">
                     Reports containing evidence and reports
                     from the last 30 days contribute to the
                     current planning signal.
@@ -1672,11 +1672,11 @@ export default function BusinessPage() {
 
           <div className="rounded-3xl border border-[#cfe0d1] bg-[#f0f8f1] p-6 sm:p-8">
 
-            <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#397149]">
+            <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#2563eb]">
               Planning Summary
             </p>
 
-            <h2 className="mt-2 text-2xl font-bold text-[#173f2a]">
+            <h2 className="mt-2 text-2xl font-bold text-[#142747]">
               Current portfolio
             </h2>
 
@@ -1684,11 +1684,11 @@ export default function BusinessPage() {
 
               <div className="flex items-center justify-between border-b border-[#d5e3d7] pb-4">
 
-                <span className="text-sm text-[#66736a]">
+                <span className="text-sm text-[#64748b]">
                   Available budget
                 </span>
 
-                <strong className="text-[#173f2a]">
+                <strong className="text-[#142747]">
                   {formatCrores(
                     budgetRupees
                   )}
@@ -1698,11 +1698,11 @@ export default function BusinessPage() {
 
               <div className="flex items-center justify-between border-b border-[#d5e3d7] pb-4">
 
-                <span className="text-sm text-[#66736a]">
+                <span className="text-sm text-[#64748b]">
                   Recommended allocation
                 </span>
 
-                <strong className="text-[#397149]">
+                <strong className="text-[#2563eb]">
                   {formatCrores(
                     totalAllocated
                   )}
@@ -1712,11 +1712,11 @@ export default function BusinessPage() {
 
               <div className="flex items-center justify-between border-b border-[#d5e3d7] pb-4">
 
-                <span className="text-sm text-[#66736a]">
+                <span className="text-sm text-[#64748b]">
                   Categories funded
                 </span>
 
-                <strong className="text-[#173f2a]">
+                <strong className="text-[#142747]">
                   {allocations.length}
                 </strong>
 
@@ -1724,11 +1724,11 @@ export default function BusinessPage() {
 
               <div className="flex items-center justify-between border-b border-[#d5e3d7] pb-4">
 
-                <span className="text-sm text-[#66736a]">
+                <span className="text-sm text-[#64748b]">
                   Total priority points
                 </span>
 
-                <strong className="text-[#173f2a]">
+                <strong className="text-[#142747]">
                   {totalPriority}
                 </strong>
 
@@ -1736,11 +1736,11 @@ export default function BusinessPage() {
 
               <div className="flex items-center justify-between">
 
-                <span className="text-sm text-[#66736a]">
+                <span className="text-sm text-[#64748b]">
                   Priority alignment index
                 </span>
 
-                <strong className="text-2xl text-[#397149]">
+                <strong className="text-2xl text-[#2563eb]">
                   {priorityAlignment}
                 </strong>
 
@@ -1750,9 +1750,9 @@ export default function BusinessPage() {
 
             <div className="mt-6 rounded-2xl bg-white p-4">
 
-              <p className="text-xs leading-6 text-[#66736a]">
+              <p className="text-xs leading-6 text-[#64748b]">
 
-                <strong className="text-[#173f2a]">
+                <strong className="text-[#142747]">
                   Important:
                 </strong>{" "}
                 The priority alignment index is an internal
@@ -1776,21 +1776,21 @@ export default function BusinessPage() {
 
           <div className="flex flex-col gap-5 sm:flex-row">
 
-            <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-[#173f2a] text-xl text-white">
+            <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-[#142747] text-xl text-white">
               🛡️
             </div>
 
             <div>
 
-              <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#397149]">
+              <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#2563eb]">
                 DATA INTEGRITY
               </p>
 
-              <h2 className="mt-2 text-xl font-bold text-[#173f2a]">
+              <h2 className="mt-2 text-xl font-bold text-[#142747]">
                 No fabricated citizen demand
               </h2>
 
-              <p className="mt-2 max-w-3xl text-sm leading-6 text-[#66736a]">
+              <p className="mt-2 max-w-3xl text-sm leading-6 text-[#64748b]">
                 Report counts, locations, evidence,
                 category demand and recency are calculated
                 from the citizen submissions currently stored

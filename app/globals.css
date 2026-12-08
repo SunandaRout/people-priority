@@ -1,8 +1,23 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: light;
+  --background: #f6f8fc;
+  --foreground: #14213d;
+  --surface: #ffffff;
+  --surface-muted: #f1f5fb;
+  --ink: #14213d;
+  --muted: #64748b;
+  --line: #e2e8f0;
+  --navy: #101d36;
+  --blue: #2563eb;
+  --blue-soft: #eaf1ff;
+  --cyan: #06b6d4;
+  --success: #059669;
+  --warning: #d97706;
+  --danger: #dc2626;
+  --shadow-card: 0 12px 32px rgba(15, 35, 70, .07);
+  --shadow-hover: 0 18px 42px rgba(15, 35, 70, .12);
 }
 
 @theme inline {
@@ -12,97 +27,118 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-geist-sans), Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
 }
 
-/* Neumorphic Shadows and Utilities for #f5f7f4 Background */
-.neu-flat {
-  background-color: #f5f7f4 !important;
-  box-shadow: 6px 6px 12px #d2d9d1, -6px -6px 12px #ffffff !important;
-  border: 1px solid rgba(255, 255, 255, 0.4) !important;
+::selection { background: rgba(37, 99, 235, .18); color: #10244b; }
+:focus-visible { outline: 3px solid rgba(37, 99, 235, .38); outline-offset: 3px; }
+a, button, input, select, textarea { -webkit-tap-highlight-color: transparent; }
+a { text-underline-offset: 4px; }
+button { cursor: pointer; transition: transform .18s ease, box-shadow .18s ease, background-color .18s ease, border-color .18s ease; }
+button:active { transform: translateY(1px); }
+input, select, textarea {
+  font: inherit;
 }
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: #93b4f8 !important;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, .10) !important;
+}
+img { max-width: 100%; }
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: #eef2f8; }
+::-webkit-scrollbar-thumb { background: #c5d0e0; border: 2px solid #eef2f8; border-radius: 999px; }
+::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
 
-.neu-flat-hover {
-  background-color: #f5f7f4 !important;
-  box-shadow: 6px 6px 12px #d2d9d1, -6px -6px 12px #ffffff !important;
-  border: 1px solid rgba(255, 255, 255, 0.4) !important;
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+/* Premium CivicTech surface system — retains existing component class names. */
+.neu-flat, .neu-flat-hover {
+  background: #fff !important;
+  border: 1px solid rgba(219, 228, 240, .9) !important;
+  box-shadow: var(--shadow-card) !important;
+  border-radius: 18px;
 }
+.neu-flat-hover { transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease !important; }
 .neu-flat-hover:hover {
-  box-shadow: 10px 10px 20px #c5cdc3, -10px -10px 20px #ffffff !important;
-  transform: translateY(-2px) !important;
+  border-color: #c6d7f6 !important;
+  box-shadow: var(--shadow-hover) !important;
+  transform: translateY(-3px) !important;
 }
-
-.neu-inset {
-  background-color: #f5f7f4 !important;
-  box-shadow: inset 4px 4px 8px #d2d9d1, inset -4px -4px 8px #ffffff !important;
-  border: none !important;
+.neu-inset, .neu-inset-hover {
+  background: #f1f5fb !important;
+  border: 1px solid #e3eaf4 !important;
+  box-shadow: inset 0 1px 2px rgba(15, 35, 70, .04) !important;
+  border-radius: 14px;
 }
-
-.neu-inset-hover {
-  background-color: #f5f7f4 !important;
-  box-shadow: inset 4px 4px 8px #d2d9d1, inset -4px -4px 8px #ffffff !important;
-  border: none !important;
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
-}
-.neu-inset-hover:hover {
-  box-shadow: inset 6px 6px 12px #c5cdc3, inset -6px -6px 12px #ffffff !important;
-}
-
+.neu-inset-hover:hover { background: #eaf1ff !important; }
 .neu-button-primary {
-  background-color: #173f2a !important;
-  box-shadow: 4px 4px 8px #d2d9d1, -4px -4px 8px #ffffff !important;
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%) !important;
+  color: #fff !important;
+  border: 1px solid rgba(37, 99, 235, .28) !important;
+  border-radius: 12px;
+  box-shadow: 0 8px 18px rgba(37, 99, 235, .22) !important;
 }
 .neu-button-primary:hover {
-  box-shadow: 6px 6px 14px #c5cdc3, -6px -6px 14px #ffffff !important;
-  transform: translateY(-1px) !important;
-}
-.neu-button-primary:active {
-  box-shadow: inset 3px 3px 6px #0c2015, inset -3px -3px 6px #225b3d !important;
-  transform: translateY(1px) !important;
-}
-
-.neu-button-secondary {
-  background-color: #f5f7f4 !important;
-  box-shadow: 4px 4px 8px #d2d9d1, -4px -4px 8px #ffffff !important;
-  border: 1px solid rgba(255, 255, 255, 0.4) !important;
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
-}
-.neu-button-secondary:hover {
-  box-shadow: 6px 6px 12px #c5cdc3, -6px -6px 12px #ffffff !important;
-  transform: translateY(-1px) !important;
-}
-.neu-button-secondary:active {
-  box-shadow: inset 3px 3px 6px #d2d9d1, inset -3px -3px 6px #ffffff !important;
-  transform: translateY(1px) !important;
-}
-
-/* Dark Neumorphic Shadows for #173f2a Dark Forest Green Background */
-.neu-dark-flat {
-  background-color: #173f2a !important;
-  box-shadow: 6px 6px 12px #0f2b1d, -6px -6px 12px #1f5337 !important;
-  border: 1px solid rgba(255, 255, 255, 0.05) !important;
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
-}
-.neu-dark-flat:hover {
-  box-shadow: 10px 10px 20px #091a11, -10px -10px 20px #256442 !important;
+  box-shadow: 0 12px 24px rgba(37, 99, 235, .3) !important;
   transform: translateY(-2px) !important;
 }
-
+.neu-button-primary:active { box-shadow: 0 3px 8px rgba(37, 99, 235, .2) !important; }
+.neu-button-secondary {
+  background: #fff !important;
+  color: #1e3a5f !important;
+  border: 1px solid #dbe4f0 !important;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(15, 35, 70, .05) !important;
+}
+.neu-button-secondary:hover {
+  border-color: #a9c3f3 !important;
+  background: #f8faff !important;
+  box-shadow: 0 8px 18px rgba(15, 35, 70, .09) !important;
+}
+.neu-dark-flat {
+  background: linear-gradient(145deg, #142747 0%, #0c1930 100%) !important;
+  border: 1px solid rgba(148, 181, 235, .16) !important;
+  box-shadow: 0 18px 42px rgba(7, 20, 43, .2) !important;
+  border-radius: 20px;
+}
+.neu-dark-flat:hover { transform: translateY(-2px) !important; }
 .neu-dark-inset {
-  background-color: #173f2a !important;
-  box-shadow: inset 4px 4px 8px #0f2b1d, inset -4px -4px 8px #1f5337 !important;
-  border: none !important;
+  background: rgba(8, 24, 49, .72) !important;
+  border: 1px solid rgba(148, 181, 235, .14) !important;
+  box-shadow: inset 0 1px 4px rgba(0, 0, 0, .14) !important;
+  border-radius: 14px;
 }
 
+/* Shared reusable visual primitives for dashboard and portal screens. */
+.pp-panel {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  box-shadow: var(--shadow-card);
+}
+.pp-kicker {
+  color: var(--blue);
+  font-size: .7rem;
+  font-weight: 800;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+.pp-muted { color: var(--muted); }
+.pp-gradient {
+  background: radial-gradient(circle at 85% 10%, rgba(6, 182, 212, .22), transparent 28%), linear-gradient(135deg, #142747 0%, #0b1730 72%);
+}
+.pp-grid-bg {
+  background-image: linear-gradient(rgba(148, 163, 184, .08) 1px, transparent 1px), linear-gradient(90deg, rgba(148, 163, 184, .08) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}

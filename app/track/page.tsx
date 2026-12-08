@@ -713,19 +713,19 @@ export default function TrackPage() {
   ======================================================= */
 
   return (
-    <main className="min-h-screen bg-[#f5f7f4] text-[#17221b]">
+    <main className="min-h-screen bg-[#f6f8fc] text-[#14213d]">
 
       {/* =================================================
           HEADER
       ================================================= */}
 
-      <header className="border-b border-[#dce3dc] bg-white">
+      <header className="border-b border-[#e2e8f0] bg-white">
 
         <div className="mx-auto flex max-w-5xl items-center justify-between px-5 py-5 sm:px-8">
 
           <a
             href="/"
-            className="text-sm font-bold tracking-[0.18em] text-[#173f2a]"
+            className="text-sm font-bold tracking-[0.18em] text-[#142747]"
           >
             PEOPLE&apos;S PRIORITIES
           </a>
@@ -734,12 +734,12 @@ export default function TrackPage() {
 
             <a
               href="/citizen"
-              className="rounded-full border border-[#397149] bg-white px-4 py-2 text-xs font-bold text-[#397149] transition hover:bg-[#f0f8f1]"
+              className="rounded-full border border-[#2563eb] bg-white px-4 py-2 text-xs font-bold text-[#2563eb] transition hover:bg-[#f0f8f1]"
             >
               + Share a Need
             </a>
 
-            <div className="hidden rounded-full bg-[#e9f4ea] px-4 py-2 text-xs font-bold text-[#397149] sm:block">
+            <div className="hidden rounded-full bg-[#eaf1ff] px-4 py-2 text-xs font-bold text-[#2563eb] sm:block">
               India • Citizen Voice
             </div>
 
@@ -761,15 +761,15 @@ export default function TrackPage() {
 
         <div className="text-center">
 
-          <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#397149]">
+          <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#2563eb]">
             Citizen Services
           </p>
 
-          <h1 className="mt-3 text-3xl font-bold text-[#173f2a] sm:text-4xl">
+          <h1 className="mt-3 text-3xl font-bold text-[#142747] sm:text-4xl">
             Track Your Submission
           </h1>
 
-          <p className="mx-auto mt-4 max-w-2xl text-sm leading-7 text-[#66736a]">
+          <p className="mx-auto mt-4 max-w-2xl text-sm leading-7 text-[#64748b]">
             Enter the Submission ID you received
             after reporting your community need.
           </p>
@@ -784,7 +784,7 @@ export default function TrackPage() {
 
           <div className="mx-auto mt-8 max-w-2xl rounded-3xl border border-[#d9e2da] bg-white p-6 shadow-sm sm:p-8">
 
-            <label className="text-sm font-bold text-[#173f2a]">
+            <label className="text-sm font-bold text-[#142747]">
               Submission ID
             </label>
 
@@ -805,7 +805,7 @@ export default function TrackPage() {
                   }
                 }}
                 placeholder="Example: PP-MSTHPC1F"
-                className="min-w-0 flex-1 rounded-2xl border border-[#d5ded6] bg-white px-5 py-4 font-semibold uppercase tracking-wider text-[#173f2a] outline-none focus:border-[#397149]"
+                className="min-w-0 flex-1 rounded-2xl border border-[#d5ded6] bg-white px-5 py-4 font-semibold uppercase tracking-wider text-[#142747] outline-none focus:border-[#2563eb]"
               />
 
               <button
@@ -814,7 +814,7 @@ export default function TrackPage() {
                   findSubmission()
                 }
                 disabled={loading}
-                className="rounded-2xl bg-[#173f2a] px-7 py-4 text-sm font-bold text-white transition hover:bg-[#0f2f1e] disabled:cursor-not-allowed disabled:opacity-60"
+                className="rounded-2xl bg-[#142747] px-7 py-4 text-sm font-bold text-white transition hover:bg-[#0f2f1e] disabled:cursor-not-allowed disabled:opacity-60"
               >
                 {loading
                   ? "Checking..."
@@ -833,7 +833,7 @@ export default function TrackPage() {
 
             <div className="mt-5 rounded-2xl bg-[#f5faf5] p-4">
 
-              <p className="text-xs leading-5 text-[#66736a]">
+              <p className="text-xs leading-5 text-[#64748b]">
                 Your Submission ID is shown on
                 the confirmation screen after you
                 submit a community need.
@@ -863,17 +863,17 @@ export default function TrackPage() {
 
                 <div>
 
-                  <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#397149]">
+                  <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#2563eb]">
                     Submission Found
                   </p>
 
-                  <h2 className="mt-3 text-3xl font-bold text-[#173f2a]">
+                  <h2 className="mt-3 text-3xl font-bold text-[#142747]">
                     Your community need
                   </h2>
 
                 </div>
 
-                <span className="self-start rounded-full bg-[#e9f4ea] px-4 py-2 text-xs font-bold text-[#397149]">
+                <span className="self-start rounded-full bg-[#eaf1ff] px-4 py-2 text-xs font-bold text-[#2563eb]">
                   ✓{" "}
                   {selectedSubmission.status ||
                     "Submitted"}
@@ -887,7 +887,7 @@ export default function TrackPage() {
 
               <div className="mt-5 flex flex-wrap gap-2">
 
-                <span className="rounded-full bg-[#edf6ee] px-4 py-2 text-xs font-bold text-[#397149]">
+                <span className="rounded-full bg-[#edf6ee] px-4 py-2 text-xs font-bold text-[#2563eb]">
                   {selectedSubmission.source ===
                   "phone"
                     ? "📞 Phone Submission"
@@ -895,7 +895,7 @@ export default function TrackPage() {
                 </span>
 
                 {selectedSubmission.voiceLanguage && (
-                  <span className="rounded-full bg-[#f2f4f2] px-4 py-2 text-xs font-semibold text-[#66736a]">
+                  <span className="rounded-full bg-[#f2f4f2] px-4 py-2 text-xs font-semibold text-[#64748b]">
                     🗣️{" "}
                     {selectedSubmission.voiceLanguage}
                   </span>
@@ -909,11 +909,11 @@ export default function TrackPage() {
 
               <div className="mt-8 rounded-2xl bg-[#f5faf5] p-6">
 
-                <p className="text-xs font-semibold uppercase tracking-wider text-[#66736a]">
+                <p className="text-xs font-semibold uppercase tracking-wider text-[#64748b]">
                   Submission ID
                 </p>
 
-                <p className="mt-2 break-all text-2xl font-bold tracking-wider text-[#173f2a]">
+                <p className="mt-2 break-all text-2xl font-bold tracking-wider text-[#142747]">
                   {selectedSubmission.id}
                 </p>
 
@@ -927,11 +927,11 @@ export default function TrackPage() {
 
                 <div className="rounded-2xl bg-[#f8faf8] p-5">
 
-                  <p className="text-xs font-semibold uppercase tracking-wider text-[#66736a]">
+                  <p className="text-xs font-semibold uppercase tracking-wider text-[#64748b]">
                     Citizen
                   </p>
 
-                  <p className="mt-2 text-base font-bold text-[#173f2a]">
+                  <p className="mt-2 text-base font-bold text-[#142747]">
                     {selectedSubmission.name ||
                       "Not provided"}
                   </p>
@@ -940,11 +940,11 @@ export default function TrackPage() {
 
                 <div className="rounded-2xl bg-[#f8faf8] p-5">
 
-                  <p className="text-xs font-semibold uppercase tracking-wider text-[#66736a]">
+                  <p className="text-xs font-semibold uppercase tracking-wider text-[#64748b]">
                     Submitted
                   </p>
 
-                  <p className="mt-2 text-base font-bold text-[#173f2a]">
+                  <p className="mt-2 text-base font-bold text-[#142747]">
                     {formatDate(
                       selectedSubmission.createdAt
                     )}
@@ -954,11 +954,11 @@ export default function TrackPage() {
 
                 <div className="rounded-2xl bg-[#f8faf8] p-5">
 
-                  <p className="text-xs font-semibold uppercase tracking-wider text-[#66736a]">
+                  <p className="text-xs font-semibold uppercase tracking-wider text-[#64748b]">
                     Village / Locality
                   </p>
 
-                  <p className="mt-2 text-base font-bold text-[#173f2a]">
+                  <p className="mt-2 text-base font-bold text-[#142747]">
                     {selectedSubmission.village ||
                       "Not provided"}
                   </p>
@@ -967,11 +967,11 @@ export default function TrackPage() {
 
                 <div className="rounded-2xl bg-[#f8faf8] p-5">
 
-                  <p className="text-xs font-semibold uppercase tracking-wider text-[#66736a]">
+                  <p className="text-xs font-semibold uppercase tracking-wider text-[#64748b]">
                     Location
                   </p>
 
-                  <p className="mt-2 text-base font-bold text-[#173f2a]">
+                  <p className="mt-2 text-base font-bold text-[#142747]">
                     {selectedSubmission.location ||
                       "Not provided"}
                   </p>
@@ -982,11 +982,11 @@ export default function TrackPage() {
 
                   <div className="rounded-2xl bg-[#f8faf8] p-5">
 
-                    <p className="text-xs font-semibold uppercase tracking-wider text-[#66736a]">
+                    <p className="text-xs font-semibold uppercase tracking-wider text-[#64748b]">
                       PIN Code
                     </p>
 
-                    <p className="mt-2 text-base font-bold tracking-widest text-[#173f2a]">
+                    <p className="mt-2 text-base font-bold tracking-widest text-[#142747]">
                       {selectedSubmission.pin}
                     </p>
 
@@ -1008,11 +1008,11 @@ export default function TrackPage() {
 
                     <div>
 
-                      <p className="text-xs font-bold uppercase tracking-wider text-[#397149]">
+                      <p className="text-xs font-bold uppercase tracking-wider text-[#2563eb]">
                         Detected Category
                       </p>
 
-                      <p className="mt-2 text-xl font-bold text-[#173f2a]">
+                      <p className="mt-2 text-xl font-bold text-[#142747]">
                         {priority.category.icon}{" "}
                         {priority.category.name}
                       </p>
@@ -1021,11 +1021,11 @@ export default function TrackPage() {
 
                     <div className="rounded-xl bg-white px-5 py-3">
 
-                      <p className="text-xs font-semibold text-[#66736a]">
+                      <p className="text-xs font-semibold text-[#64748b]">
                         Priority
                       </p>
 
-                      <p className="mt-1 text-lg font-bold text-[#397149]">
+                      <p className="mt-1 text-lg font-bold text-[#2563eb]">
                         {priority.level}{" "}
                         <span className="text-sm">
                           ({priority.score}/100)
@@ -1046,7 +1046,7 @@ export default function TrackPage() {
 
               <div className="mt-6 rounded-2xl border border-[#d9e2da] p-6">
 
-                <p className="text-xs font-bold uppercase tracking-wider text-[#397149]">
+                <p className="text-xs font-bold uppercase tracking-wider text-[#2563eb]">
                   Reported Issue
                 </p>
 
@@ -1067,7 +1067,7 @@ export default function TrackPage() {
 
                   <div className="mt-6">
 
-                    <p className="text-xs font-bold uppercase tracking-wider text-[#397149]">
+                    <p className="text-xs font-bold uppercase tracking-wider text-[#2563eb]">
                       Evidence
                     </p>
 
@@ -1106,7 +1106,7 @@ export default function TrackPage() {
 
               <div className="mt-10">
 
-                <p className="text-xs font-bold uppercase tracking-wider text-[#397149]">
+                <p className="text-xs font-bold uppercase tracking-wider text-[#2563eb]">
                   Progress
                 </p>
 
@@ -1133,8 +1133,8 @@ export default function TrackPage() {
                             <div
                               className={`flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-full text-sm font-bold ${
                                 completed
-                                  ? "bg-[#e9f4ea] text-[#397149]"
-                                  : "bg-[#f0f2f0] text-[#66736a]"
+                                  ? "bg-[#eaf1ff] text-[#2563eb]"
+                                  : "bg-[#f0f2f0] text-[#64748b]"
                               }`}
                             >
                               {completed
@@ -1152,8 +1152,8 @@ export default function TrackPage() {
                                 className={`mt-2 h-8 w-0.5 ${
                                   index <
                                   currentStep
-                                    ? "bg-[#397149]"
-                                    : "bg-[#dce3dc]"
+                                    ? "bg-[#2563eb]"
+                                    : "bg-[#e2e8f0]"
                                 }`}
                               />
 
@@ -1167,14 +1167,14 @@ export default function TrackPage() {
                               className={`text-base font-bold ${
                                 active ||
                                 completed
-                                  ? "text-[#173f2a]"
-                                  : "text-[#66736a]"
+                                  ? "text-[#142747]"
+                                  : "text-[#64748b]"
                               }`}
                             >
                               {step.title}
                             </p>
 
-                            <p className="mt-1 text-sm leading-6 text-[#66736a]">
+                            <p className="mt-1 text-sm leading-6 text-[#64748b]">
                               {step.description}
                             </p>
 
@@ -1199,7 +1199,7 @@ export default function TrackPage() {
                 <button
                   type="button"
                   onClick={resetSearch}
-                  className="rounded-2xl border border-[#397149] bg-white px-6 py-3 text-sm font-bold text-[#397149] transition hover:bg-[#f0f8f1]"
+                  className="rounded-2xl border border-[#2563eb] bg-white px-6 py-3 text-sm font-bold text-[#2563eb] transition hover:bg-[#f0f8f1]"
                 >
                   ← Track Another Submission
                 </button>
@@ -1228,11 +1228,11 @@ export default function TrackPage() {
 
               <div>
 
-                <p className="text-sm font-bold text-[#173f2a]">
+                <p className="text-sm font-bold text-[#142747]">
                   Web & Phone Tracking
                 </p>
 
-                <p className="mt-1 text-xs leading-6 text-[#66736a]">
+                <p className="mt-1 text-xs leading-6 text-[#64748b]">
                   Submission IDs from both the web
                   portal and phone-based citizen
                   voice system can be searched here.

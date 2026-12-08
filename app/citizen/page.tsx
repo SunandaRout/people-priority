@@ -1148,7 +1148,7 @@ const stopSpeaking = () => {
             .value as Language
         )
       }
-      className="rounded-lg border border-[#cfd9d0] bg-white px-3 py-1.5 text-xs font-semibold text-[#173f2a]"
+      className="rounded-lg border border-[#cfd9d0] bg-white px-3 py-1.5 text-xs font-semibold text-[#142747]"
     >
       <option value="en-IN">
         English
@@ -1172,15 +1172,15 @@ const stopSpeaking = () => {
 
   if (submitted) {
     return (
-      <main className="min-h-screen bg-[#f5f7f4]">
+      <main className="min-h-screen bg-[#f6f8fc]">
 
-        <header className="border-b border-[#dce3dc] bg-white">
+        <header className="border-b border-[#e2e8f0] bg-white">
 
           <div className="mx-auto flex max-w-4xl items-center justify-between px-6 py-5">
 
             <a
               href="/"
-              className="text-sm font-bold tracking-[0.18em] text-[#173f2a]"
+              className="text-sm font-bold tracking-[0.18em] text-[#142747]"
             >
               PEOPLE'S PRIORITIES
             </a>
@@ -1189,12 +1189,12 @@ const stopSpeaking = () => {
 
               <a
                 href="/track"
-                className="rounded-full border border-[#397149] bg-white px-4 py-2 text-xs font-bold text-[#397149] transition hover:bg-[#f0f8f1]"
+                className="rounded-full border border-[#2563eb] bg-white px-4 py-2 text-xs font-bold text-[#2563eb] transition hover:bg-[#f0f8f1]"
               >
                 🔎 Track My Submission
               </a>
 
-              <div className="rounded-full bg-[#e9f4ea] px-4 py-2 text-xs font-bold text-[#397149]">
+              <div className="rounded-full bg-[#eaf1ff] px-4 py-2 text-xs font-bold text-[#2563eb]">
                 🇮🇳 India • Citizen Voice
               </div>
 
@@ -1208,19 +1208,19 @@ const stopSpeaking = () => {
 
           <div className="rounded-[2rem] border border-[#d9e2da] bg-white p-10 text-center shadow-sm">
 
-            <div className="mx-auto flex h-20 w-20 items-center justify-center rounded-full bg-[#e9f4ea] text-4xl">
+            <div className="mx-auto flex h-20 w-20 items-center justify-center rounded-full bg-[#eaf1ff] text-4xl">
               ✓
             </div>
 
-            <p className="mt-6 text-xs font-bold uppercase tracking-[0.2em] text-[#397149]">
+            <p className="mt-6 text-xs font-bold uppercase tracking-[0.2em] text-[#2563eb]">
               Submission Successful
             </p>
 
-            <h1 className="mt-3 text-3xl font-bold text-[#173f2a]">
+            <h1 className="mt-3 text-3xl font-bold text-[#142747]">
               Your community need has been recorded.
             </h1>
 
-            <p className="mt-4 text-sm leading-7 text-[#66736a]">
+            <p className="mt-4 text-sm leading-7 text-[#64748b]">
               Your report has been
               recorded with a verified
               Indian location.
@@ -1230,11 +1230,11 @@ const stopSpeaking = () => {
 
             <div className="mt-8 rounded-2xl bg-[#f5faf5] p-5">
 
-              <p className="text-xs font-semibold text-[#66736a]">
+              <p className="text-xs font-semibold text-[#64748b]">
                 Submission ID
               </p>
 
-              <p className="mt-2 text-xl font-bold tracking-wider text-[#173f2a]">
+              <p className="mt-2 text-xl font-bold tracking-wider text-[#142747]">
                 {submissionId}
               </p>
 
@@ -1245,21 +1245,21 @@ const stopSpeaking = () => {
             {verifiedLocation && (
               <div className="mt-5 rounded-2xl border border-[#cfe0d1] bg-[#f5faf5] p-5 text-left">
 
-                <p className="text-xs font-bold uppercase tracking-wider text-[#397149]">
+                <p className="text-xs font-bold uppercase tracking-wider text-[#2563eb]">
                   Verified Location
                 </p>
 
-                <p className="mt-3 text-sm font-bold text-[#173f2a]">
+                <p className="mt-3 text-sm font-bold text-[#142747]">
                   📍{" "}
                   {form.village}
                 </p>
 
-                <p className="mt-1 text-sm text-[#66736a]">
+                <p className="mt-1 text-sm text-[#64748b]">
                   {verifiedLocation.district},{" "}
                   {verifiedLocation.state}
                 </p>
 
-                <p className="mt-1 text-xs font-semibold text-[#397149]">
+                <p className="mt-1 text-xs font-semibold text-[#2563eb]">
                   PIN:{" "}
                   {
                     verifiedLocation.pincode
@@ -1275,7 +1275,7 @@ const stopSpeaking = () => {
 
               <a
                 href="/track"
-                className="rounded-2xl border border-[#397149] px-8 py-4 font-bold text-[#173f2a] transition hover:bg-[#f5faf5]"
+                className="rounded-2xl border border-[#2563eb] px-8 py-4 font-bold text-[#142747] transition hover:bg-[#f5faf5]"
               >
                 🔎 Track My Submission
               </a>
@@ -1332,7 +1332,7 @@ const stopSpeaking = () => {
                     ""
                   );
                 }}
-                className="rounded-2xl bg-[#173f2a] px-8 py-4 font-bold text-white"
+                className="rounded-2xl bg-[#142747] px-8 py-4 font-bold text-white"
               >
                 Submit Another Need
               </button>
@@ -1354,19 +1354,19 @@ const stopSpeaking = () => {
    */
 
   return (
-    <main className="min-h-screen bg-[#f5f7f4] text-[#17221b]">
+    <main className="min-h-screen bg-[#f6f8fc] text-[#14213d]">
 
       {/* =====================================================
           HEADER
           ===================================================== */}
 
-      <header className="border-b border-[#dce3dc] bg-white">
+      <header className="border-b border-[#e2e8f0] bg-white">
 
         <div className="mx-auto flex max-w-4xl items-center justify-between px-6 py-5">
 
           <a
             href="/"
-            className="text-sm font-bold tracking-[0.18em] text-[#173f2a]"
+            className="text-sm font-bold tracking-[0.18em] text-[#142747]"
           >
             PEOPLE'S PRIORITIES
           </a>
@@ -1375,12 +1375,12 @@ const stopSpeaking = () => {
 
             <a
               href="/track"
-              className="rounded-full border border-[#397149] bg-white px-4 py-2 text-xs font-bold text-[#397149] transition hover:bg-[#f0f8f1]"
+              className="rounded-full border border-[#2563eb] bg-white px-4 py-2 text-xs font-bold text-[#2563eb] transition hover:bg-[#f0f8f1]"
             >
               🔎 Track
             </a>
 
-            <div className="rounded-full bg-[#e9f4ea] px-4 py-2 text-xs font-bold text-[#397149]">
+            <div className="rounded-full bg-[#eaf1ff] px-4 py-2 text-xs font-bold text-[#2563eb]">
               🇮🇳 India • Citizen Voice
             </div>
 
@@ -1404,19 +1404,19 @@ const stopSpeaking = () => {
 
           <div className="text-center">
 
-            <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl bg-[#e9f4ea] text-3xl">
+            <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl bg-[#eaf1ff] text-3xl">
               🗣️
             </div>
 
-            <p className="mt-5 text-xs font-bold uppercase tracking-[0.2em] text-[#397149]">
+            <p className="mt-5 text-xs font-bold uppercase tracking-[0.2em] text-[#2563eb]">
               Citizen Submission
             </p>
 
-            <h1 className="mt-3 text-3xl font-bold text-[#173f2a] sm:text-4xl">
+            <h1 className="mt-3 text-3xl font-bold text-[#142747] sm:text-4xl">
               Tell us what your community needs
             </h1>
 
-            <p className="mx-auto mt-4 max-w-2xl text-sm leading-7 text-[#66736a]">
+            <p className="mx-auto mt-4 max-w-2xl text-sm leading-7 text-[#64748b]">
               Share your problem from
               anywhere in India.
               Use English, हिन्दी or
@@ -1441,11 +1441,11 @@ const stopSpeaking = () => {
 
               <div>
 
-                <p className="text-sm font-bold text-[#173f2a]">
+                <p className="text-sm font-bold text-[#142747]">
                   India-wide location verification
                 </p>
 
-                <p className="mt-1 text-xs leading-5 text-[#66736a]">
+                <p className="mt-1 text-xs leading-5 text-[#64748b]">
                   Your 6-digit Indian
                   PIN code is verified
                   before your submission
@@ -1472,11 +1472,11 @@ const stopSpeaking = () => {
 
               <div>
 
-                <p className="text-sm font-bold text-[#173f2a]">
+                <p className="text-sm font-bold text-[#142747]">
                   🎙️ Voice language
                 </p>
 
-                <p className="mt-1 text-xs text-[#66736a]">
+                <p className="mt-1 text-xs text-[#64748b]">
                   Select the language
                   you will speak.
                 </p>
@@ -1498,7 +1498,7 @@ const stopSpeaking = () => {
                 disabled={
                   isListening
                 }
-                className="rounded-xl border border-[#cbd8cd] bg-white px-4 py-3 text-sm font-semibold text-[#173f2a]"
+                className="rounded-xl border border-[#cbd8cd] bg-white px-4 py-3 text-sm font-semibold text-[#142747]"
               >
 
                 <option value="or-IN">
@@ -1538,7 +1538,7 @@ const stopSpeaking = () => {
 
               <div className="mb-2 flex items-center justify-between">
 
-                <label className="text-sm font-bold text-[#173f2a]">
+                <label className="text-sm font-bold text-[#142747]">
                   Name{" "}
                   <span className="text-red-500">
                     *
@@ -1605,7 +1605,7 @@ const stopSpeaking = () => {
 
             <div>
 
-              <label className="mb-2 block text-sm font-bold text-[#173f2a]">
+              <label className="mb-2 block text-sm font-bold text-[#142747]">
                 Indian PIN Code{" "}
                 <span className="text-red-500">
                   *
@@ -1634,12 +1634,12 @@ const stopSpeaking = () => {
                     errors.pincode
                       ? "border-red-400"
                       : verifiedLocation
-                      ? "border-[#397149]"
+                      ? "border-[#2563eb]"
                       : "border-[#d5ded6]"
                   }`}
                 />
 
-                <div className="flex items-center justify-center rounded-2xl bg-[#f5faf5] px-5 py-4 text-sm font-bold text-[#397149] sm:min-w-[150px]">
+                <div className="flex items-center justify-center rounded-2xl bg-[#f5faf5] px-5 py-4 text-sm font-bold text-[#2563eb] sm:min-w-[150px]">
 
                   {pincodeChecking ? (
                     <>
@@ -1663,8 +1663,8 @@ const stopSpeaking = () => {
                 <p
                   className={`mt-2 text-sm font-semibold ${
                     verifiedLocation
-                      ? "text-[#397149]"
-                      : "text-[#66736a]"
+                      ? "text-[#2563eb]"
+                      : "text-[#64748b]"
                   }`}
                 >
                   {
@@ -1695,18 +1695,18 @@ const stopSpeaking = () => {
 
                     <div>
 
-                      <p className="text-xs font-bold uppercase tracking-wider text-[#397149]">
+                      <p className="text-xs font-bold uppercase tracking-wider text-[#2563eb]">
                         Verified Indian Location
                       </p>
 
-                      <p className="mt-2 text-sm font-bold text-[#173f2a]">
+                      <p className="mt-2 text-sm font-bold text-[#142747]">
                         {
                           verifiedLocation
                             .area
                         }
                       </p>
 
-                      <p className="mt-1 text-sm text-[#66736a]">
+                      <p className="mt-1 text-sm text-[#64748b]">
                         {
                           verifiedLocation
                             .district
@@ -1718,7 +1718,7 @@ const stopSpeaking = () => {
                         }
                       </p>
 
-                      <p className="mt-1 text-xs font-semibold text-[#397149]">
+                      <p className="mt-1 text-xs font-semibold text-[#2563eb]">
                         PIN:{" "}
                         {
                           verifiedLocation
@@ -1726,7 +1726,7 @@ const stopSpeaking = () => {
                         }
                       </p>
 
-                      <p className="mt-2 text-xs text-[#66736a]">
+                      <p className="mt-2 text-xs text-[#64748b]">
                         {
                           verifiedLocation
                             .areas
@@ -1759,7 +1759,7 @@ const stopSpeaking = () => {
 
               <div className="mb-2 flex items-center justify-between">
 
-                <label className="text-sm font-bold text-[#173f2a]">
+                <label className="text-sm font-bold text-[#142747]">
                   Village / Locality{" "}
                   <span className="text-red-500">
                     *
@@ -1785,7 +1785,7 @@ const stopSpeaking = () => {
 
               {!verifiedLocation ? (
 
-                <div className="rounded-2xl border border-[#d5ded6] bg-[#f8fbf8] px-5 py-4 text-sm text-[#66736a]">
+                <div className="rounded-2xl border border-[#d5ded6] bg-[#f8fbf8] px-5 py-4 text-sm text-[#64748b]">
                   🇮🇳 Enter and verify
                   your Indian PIN code
                   first. Your verified
@@ -1843,7 +1843,7 @@ const stopSpeaking = () => {
                     errors.village
                       ? "border-red-400"
                       : localityVerified
-                      ? "border-[#397149]"
+                      ? "border-[#2563eb]"
                       : "border-[#d5ded6]"
                   }`}
                 >
@@ -1877,7 +1877,7 @@ const stopSpeaking = () => {
               )}
 
               {verifiedLocation && (
-                <p className="mt-2 text-xs text-[#66736a]">
+                <p className="mt-2 text-xs text-[#64748b]">
                   Select a locality
                   associated with your
                   verified PIN code.
@@ -1885,7 +1885,7 @@ const stopSpeaking = () => {
               )}
 
               {localityVerified && (
-                <p className="mt-2 text-sm font-semibold text-[#397149]">
+                <p className="mt-2 text-sm font-semibold text-[#2563eb]">
                   ✓ Locality verified
                 </p>
               )}
@@ -1909,7 +1909,7 @@ const stopSpeaking = () => {
 
               <div className="mb-2 flex items-center justify-between">
 
-                <label className="text-sm font-bold text-[#173f2a]">
+                <label className="text-sm font-bold text-[#142747]">
                   Location / Landmark{" "}
                   <span className="text-red-500">
                     *
@@ -1955,7 +1955,7 @@ const stopSpeaking = () => {
                 }`}
               />
 
-              <p className="mt-2 text-xs text-[#66736a]">
+              <p className="mt-2 text-xs text-[#64748b]">
                 Example: Near school,
                 bus stop, market,
                 temple, main road,
@@ -1981,7 +1981,7 @@ const stopSpeaking = () => {
 
               <div className="mb-2 flex items-center justify-between">
 
-                <label className="text-sm font-bold text-[#173f2a]">
+                <label className="text-sm font-bold text-[#142747]">
                   What is the issue?{" "}
                   <span className="text-red-500">
                     *
@@ -2011,13 +2011,13 @@ const stopSpeaking = () => {
 
                 <div>
 
-                  <p className="text-sm font-bold text-[#173f2a]">
+                  <p className="text-sm font-bold text-[#142747]">
                     {isListening
                       ? "🔴 Listening..."
                       : "🎤 Speak your issue"}
                   </p>
 
-                  <p className="mt-1 text-xs text-[#66736a]">
+                  <p className="mt-1 text-xs text-[#64748b]">
                     Speaking in{" "}
                     <strong>
                       {
@@ -2037,7 +2037,7 @@ const stopSpeaking = () => {
                     onClick={
                       startSpeaking
                     }
-                    className="rounded-full bg-[#173f2a] px-6 py-3 text-sm font-bold text-white"
+                    className="rounded-full bg-[#142747] px-6 py-3 text-sm font-bold text-white"
                   >
                     🎙 Start Speaking
                   </button>
@@ -2064,11 +2064,11 @@ const stopSpeaking = () => {
 
                 <div className="mb-3 rounded-2xl border border-[#9bc5a2] bg-[#f0f8f1] p-4">
 
-                  <span className="text-xs font-bold uppercase tracking-wider text-[#397149]">
+                  <span className="text-xs font-bold uppercase tracking-wider text-[#2563eb]">
                     Live transcription
                   </span>
 
-                  <p className="mt-3 min-h-[45px] text-base leading-7 text-[#173f2a]">
+                  <p className="mt-3 min-h-[45px] text-base leading-7 text-[#142747]">
                     {
                       liveTranscript ||
                       "Start speaking..."
@@ -2108,12 +2108,12 @@ const stopSpeaking = () => {
 
               <div className="mt-2 flex justify-between">
 
-                <p className="text-xs text-[#7b877f]">
+                <p className="text-xs text-[#8290a5]">
                   Type manually or
                   use voice.
                 </p>
 
-                <p className="text-xs text-[#7b877f]">
+                <p className="text-xs text-[#8290a5]">
                   {
                     form.issue
                       .length
@@ -2140,28 +2140,28 @@ const stopSpeaking = () => {
 
             <div>
 
-              <label className="text-sm font-bold text-[#173f2a]">
+              <label className="text-sm font-bold text-[#142747]">
                 📷 Add photos /
                 evidence
               </label>
 
-              <p className="mt-1 text-xs text-[#66736a]">
+              <p className="mt-1 text-xs text-[#64748b]">
                 Upload photos showing
                 the problem.
               </p>
 
-              <label className="mt-3 flex cursor-pointer flex-col items-center justify-center rounded-2xl border-2 border-dashed border-[#cbd8cd] bg-[#f8fbf8] p-8 text-center transition hover:border-[#397149]">
+              <label className="mt-3 flex cursor-pointer flex-col items-center justify-center rounded-2xl border-2 border-dashed border-[#cbd8cd] bg-[#f8fbf8] p-8 text-center transition hover:border-[#2563eb]">
 
                 <span className="text-4xl">
                   📷
                 </span>
 
-                <span className="mt-3 text-sm font-bold text-[#173f2a]">
+                <span className="mt-3 text-sm font-bold text-[#142747]">
                   Click to upload
                   photos
                 </span>
 
-                <span className="mt-1 text-xs text-[#66736a]">
+                <span className="mt-1 text-xs text-[#64748b]">
                   JPG, PNG or WEBP •
                   Multiple photos
                   allowed
@@ -2232,7 +2232,7 @@ const stopSpeaking = () => {
               {photos.length >
                 0 && (
 
-                <p className="mt-3 text-xs font-semibold text-[#397149]">
+                <p className="mt-3 text-xs font-semibold text-[#2563eb]">
                   ✓{" "}
                   {
                     photos.length
@@ -2286,19 +2286,19 @@ const stopSpeaking = () => {
                   📍
                 </div>
                 <div className="min-w-0">
-                  <p className="text-sm font-bold text-[#173f2a]">
+                  <p className="text-sm font-bold text-[#142747]">
                     Admin map location
                   </p>
-                  <p className="mt-1 text-xs leading-5 text-[#66736a]">
+                  <p className="mt-1 text-xs leading-5 text-[#64748b]">
                     When you submit, your browser will ask for your current GPS location. If you allow it, the coordinates are stored with this report for the admin map. Your verified PIN and locality remain the geographic fallback if GPS is unavailable.
                   </p>
                   {locationCaptureStatus === "captured" && (
-                    <p className="mt-2 text-xs font-semibold text-[#397149]">
+                    <p className="mt-2 text-xs font-semibold text-[#2563eb]">
                       ✓ {locationCaptureMessage}
                     </p>
                   )}
                   {locationCaptureStatus === "requesting" && (
-                    <p className="mt-2 text-xs font-semibold text-[#397149]">
+                    <p className="mt-2 text-xs font-semibold text-[#2563eb]">
                       ⏳ {locationCaptureMessage}
                     </p>
                   )}
@@ -2328,11 +2328,11 @@ const stopSpeaking = () => {
 
                     <div>
 
-                      <p className="text-sm font-bold text-[#173f2a]">
+                      <p className="text-sm font-bold text-[#142747]">
                         Location verified
                       </p>
 
-                      <p className="mt-1 text-xs leading-5 text-[#66736a]">
+                      <p className="mt-1 text-xs leading-5 text-[#64748b]">
                         This report
                         will be
                         associated
@@ -2391,7 +2391,7 @@ const stopSpeaking = () => {
                 !verifiedLocation ||
                 !localityVerified
                   ? "cursor-not-allowed bg-[#829889]"
-                  : "bg-[#173f2a] hover:bg-[#0f2f1e]"
+                  : "bg-[#142747] hover:bg-[#0f2f1e]"
               }`}
             >
               {pincodeChecking
@@ -2403,7 +2403,7 @@ const stopSpeaking = () => {
                 : "Submit Community Need →"}
             </button>
 
-            <p className="text-center text-xs leading-5 text-[#7b877f]">
+            <p className="text-center text-xs leading-5 text-[#8290a5]">
               Your submission is
               accepted only after
               the Indian PIN code
