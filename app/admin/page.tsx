@@ -643,34 +643,34 @@ export default function AdminPage() {
 
   if (!isAuthorized) {
     return (
-      <div className="min-h-screen bg-[#f5f7f4] flex items-center justify-center">
+      <div className="min-h-screen bg-[#f6f8fc] flex items-center justify-center">
         <div className="text-center">
-          <div className="animate-spin rounded-full h-10 w-10 border-b-2 border-[#173f2a] mx-auto animate-pulse"></div>
-          <p className="mt-4 text-sm text-[#536058] font-bold">Verifying authorization...</p>
+          <div className="animate-spin rounded-full h-10 w-10 border-b-2 border-[#142747] mx-auto animate-pulse"></div>
+          <p className="mt-4 text-sm text-[#52627a] font-bold">Verifying authorization...</p>
         </div>
       </div>
     );
   }
 
   return (
-    <main className="min-h-screen bg-[#f5f7f4] text-[#17221b]">
+    <main className="min-h-screen bg-[#f6f8fc] text-[#14213d]">
 
       {/* =================================================
           HEADER
       ================================================= */}
 
-      <header className="border-b border-[#dce3dc] bg-white">
+      <header className="border-b border-[#e2e8f0] bg-white">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-5 py-5 sm:px-8">
 
           <div>
             <a
               href="/"
-              className="text-sm font-bold tracking-[0.18em] text-[#173f2a]"
+              className="text-sm font-bold tracking-[0.18em] text-[#142747]"
             >
               PEOPLE'S PRIORITIES
             </a>
 
-            <p className="mt-1 text-xs text-[#66736a]">
+            <p className="mt-1 text-xs text-[#64748b]">
               Administration Portal
             </p>
           </div>
@@ -679,21 +679,21 @@ export default function AdminPage() {
 
             <a
               href="/citizen"
-              className="rounded-full border border-[#397149] bg-white px-4 py-2 text-xs font-bold text-[#397149] transition hover:bg-[#f0f8f1]"
+              className="rounded-full border border-[#2563eb] bg-white px-4 py-2 text-xs font-bold text-[#2563eb] transition hover:bg-[#f0f8f1]"
             >
               + Citizen
             </a>
 
             <a
               href="/dashboard"
-              className="rounded-full border border-[#397149] bg-white px-4 py-2 text-xs font-bold text-[#397149] transition hover:bg-[#f0f8f1]"
+              className="rounded-full border border-[#2563eb] bg-white px-4 py-2 text-xs font-bold text-[#2563eb] transition hover:bg-[#f0f8f1]"
             >
               📊 Dashboard
             </a>
 
             <a
               href="/track"
-              className="rounded-full border border-[#397149] bg-white px-4 py-2 text-xs font-bold text-[#397149] transition hover:bg-[#f0f8f1]"
+              className="rounded-full border border-[#2563eb] bg-white px-4 py-2 text-xs font-bold text-[#2563eb] transition hover:bg-[#f0f8f1]"
             >
               🔎 Track
             </a>
@@ -701,7 +701,7 @@ export default function AdminPage() {
             <button
               type="button"
               onClick={() => setShowBusinessAnalysis(true)}
-              className="rounded-full bg-[#173f2a] px-4 py-2 text-xs font-bold text-white transition hover:bg-[#0f2f1e]"
+              className="rounded-full bg-[#142747] px-4 py-2 text-xs font-bold text-white transition hover:bg-[#0f2f1e]"
             >
               💼 Business Analysis
             </button>
@@ -709,7 +709,7 @@ export default function AdminPage() {
             <button
               type="button"
               onClick={loadSubmissions}
-              className="rounded-full bg-[#173f2a] px-4 py-2 text-xs font-bold text-white transition hover:bg-[#0f2f1e]"
+              className="rounded-full bg-[#142747] px-4 py-2 text-xs font-bold text-white transition hover:bg-[#0f2f1e]"
             >
               ↻ Refresh
             </button>
@@ -729,15 +729,15 @@ export default function AdminPage() {
         <div className="flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
 
           <div>
-            <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#397149]">
+            <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#2563eb]">
               Admin Control Center
             </p>
 
-            <h1 className="mt-3 text-3xl font-bold text-[#173f2a] sm:text-4xl">
+            <h1 className="mt-3 text-3xl font-bold text-[#142747] sm:text-4xl">
               Community Reports
             </h1>
 
-            <p className="mt-3 max-w-2xl text-sm leading-7 text-[#66736a]">
+            <p className="mt-3 max-w-2xl text-sm leading-7 text-[#64748b]">
               Review citizen submissions,
               verify community needs,
               update report status and
@@ -749,15 +749,15 @@ export default function AdminPage() {
 
           <div className="rounded-2xl border border-[#cfe0d1] bg-white px-5 py-4">
 
-            <p className="text-xs font-bold text-[#66736a]">
+            <p className="text-xs font-bold text-[#64748b]">
               DATA SOURCE
             </p>
 
-            <p className="mt-1 text-sm font-bold text-[#397149]">
+            <p className="mt-1 text-sm font-bold text-[#2563eb]">
               Local Citizen Submissions
             </p>
 
-            <p className="mt-1 text-[11px] text-[#66736a]">
+            <p className="mt-1 text-[11px] text-[#64748b]">
               Storage: Browser
             </p>
 
@@ -771,65 +771,65 @@ export default function AdminPage() {
         <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-6">
 
           <div className="rounded-2xl border border-[#d9e2da] bg-white p-5 shadow-sm">
-            <p className="text-xs font-bold uppercase tracking-wider text-[#66736a]">
+            <p className="text-xs font-bold uppercase tracking-wider text-[#64748b]">
               Total Reports
             </p>
 
-            <p className="mt-3 text-4xl font-bold text-[#173f2a]">
+            <p className="mt-3 text-4xl font-bold text-[#142747]">
               {statistics.total}
             </p>
           </div>
 
           <div className="rounded-2xl border border-[#d9e2da] bg-white p-5 shadow-sm">
-            <p className="text-xs font-bold uppercase tracking-wider text-[#66736a]">
+            <p className="text-xs font-bold uppercase tracking-wider text-[#64748b]">
               Submitted
             </p>
 
-            <p className="mt-3 text-4xl font-bold text-[#173f2a]">
+            <p className="mt-3 text-4xl font-bold text-[#142747]">
               {statistics.submitted}
             </p>
           </div>
 
           <div className="rounded-2xl border border-[#d9e2da] bg-white p-5 shadow-sm">
-            <p className="text-xs font-bold uppercase tracking-wider text-[#66736a]">
+            <p className="text-xs font-bold uppercase tracking-wider text-[#64748b]">
               Under Review
             </p>
 
-            <p className="mt-3 text-4xl font-bold text-[#173f2a]">
+            <p className="mt-3 text-4xl font-bold text-[#142747]">
               {statistics.underReview}
             </p>
           </div>
 
           <div className="rounded-2xl border border-[#d9e2da] bg-white p-5 shadow-sm">
-            <p className="text-xs font-bold uppercase tracking-wider text-[#66736a]">
+            <p className="text-xs font-bold uppercase tracking-wider text-[#64748b]">
               Verified
             </p>
 
-            <p className="mt-3 text-4xl font-bold text-[#397149]">
+            <p className="mt-3 text-4xl font-bold text-[#2563eb]">
               {statistics.verified}
             </p>
           </div>
 
           <div className="rounded-2xl border border-[#d9e2da] bg-white p-5 shadow-sm">
-            <p className="text-xs font-bold uppercase tracking-wider text-[#66736a]">
+            <p className="text-xs font-bold uppercase tracking-wider text-[#64748b]">
               Resolved
             </p>
 
-            <p className="mt-3 text-4xl font-bold text-[#397149]">
+            <p className="mt-3 text-4xl font-bold text-[#2563eb]">
               {statistics.resolved}
             </p>
           </div>
 
           <div className="rounded-2xl border border-[#cfe0d1] bg-[#f0f8f1] p-5 shadow-sm">
-            <p className="text-xs font-bold uppercase tracking-wider text-[#397149]">
+            <p className="text-xs font-bold uppercase tracking-wider text-[#2563eb]">
               GPS Reports
             </p>
 
-            <p className="mt-3 text-4xl font-bold text-[#173f2a]">
+            <p className="mt-3 text-4xl font-bold text-[#142747]">
               {statistics.gpsReports}
             </p>
 
-            <p className="mt-2 text-xs text-[#66736a]">
+            <p className="mt-2 text-xs text-[#64748b]">
               Real browser coordinates
             </p>
           </div>
@@ -845,11 +845,11 @@ export default function AdminPage() {
           <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
 
             <div>
-              <p className="text-sm font-bold text-[#173f2a]">
+              <p className="text-sm font-bold text-[#142747]">
                 🛠 Admin workflow
               </p>
 
-              <p className="mt-1 text-xs leading-6 text-[#66736a]">
+              <p className="mt-1 text-xs leading-6 text-[#64748b]">
                 Select a report to inspect the
                 citizen information, evidence,
                 classification and private
@@ -857,7 +857,7 @@ export default function AdminPage() {
               </p>
             </div>
 
-            <div className="rounded-xl bg-white px-4 py-3 text-xs font-bold text-[#397149]">
+            <div className="rounded-xl bg-white px-4 py-3 text-xs font-bold text-[#2563eb]">
               ✓ Citizen Data Connected
             </div>
 
@@ -877,7 +877,7 @@ export default function AdminPage() {
 
               <label
                 htmlFor="search-reports"
-                className="mb-2 block text-xs font-bold uppercase tracking-wider text-[#66736a]"
+                className="mb-2 block text-xs font-bold uppercase tracking-wider text-[#64748b]"
               >
                 Search reports
               </label>
@@ -892,7 +892,7 @@ export default function AdminPage() {
                   )
                 }
                 placeholder="Search by name, village, location, issue, PIN or ID..."
-                className="w-full rounded-xl border border-[#d5ded6] bg-white px-4 py-3 text-sm outline-none transition focus:border-[#397149]"
+                className="w-full rounded-xl border border-[#d5ded6] bg-white px-4 py-3 text-sm outline-none transition focus:border-[#2563eb]"
               />
 
             </div>
@@ -901,7 +901,7 @@ export default function AdminPage() {
 
               <label
                 htmlFor="status-filter"
-                className="mb-2 block text-xs font-bold uppercase tracking-wider text-[#66736a]"
+                className="mb-2 block text-xs font-bold uppercase tracking-wider text-[#64748b]"
               >
                 Status
               </label>
@@ -914,7 +914,7 @@ export default function AdminPage() {
                     event.target.value
                   )
                 }
-                className="w-full rounded-xl border border-[#d5ded6] bg-white px-4 py-3 text-sm font-semibold text-[#173f2a] outline-none focus:border-[#397149]"
+                className="w-full rounded-xl border border-[#d5ded6] bg-white px-4 py-3 text-sm font-semibold text-[#142747] outline-none focus:border-[#2563eb]"
               >
                 <option value="All">
                   All statuses
@@ -938,7 +938,7 @@ export default function AdminPage() {
 
               <label
                 htmlFor="category-filter"
-                className="mb-2 block text-xs font-bold uppercase tracking-wider text-[#66736a]"
+                className="mb-2 block text-xs font-bold uppercase tracking-wider text-[#64748b]"
               >
                 Category
               </label>
@@ -951,7 +951,7 @@ export default function AdminPage() {
                     event.target.value
                   )
                 }
-                className="w-full rounded-xl border border-[#d5ded6] bg-white px-4 py-3 text-sm font-semibold text-[#173f2a] outline-none focus:border-[#397149]"
+                className="w-full rounded-xl border border-[#d5ded6] bg-white px-4 py-3 text-sm font-semibold text-[#142747] outline-none focus:border-[#2563eb]"
               >
                 <option value="All">
                   All categories
@@ -974,14 +974,14 @@ export default function AdminPage() {
             <button
               type="button"
               onClick={clearFilters}
-              className="rounded-xl border border-[#cbd8cd] bg-white px-5 py-3 text-sm font-bold text-[#397149] transition hover:bg-[#f0f8f1]"
+              className="rounded-xl border border-[#cbd8cd] bg-white px-5 py-3 text-sm font-bold text-[#2563eb] transition hover:bg-[#f0f8f1]"
             >
               Clear
             </button>
 
           </div>
 
-          <p className="mt-4 text-xs text-[#66736a]">
+          <p className="mt-4 text-xs text-[#64748b]">
             Showing{" "}
             <strong>
               {filteredSubmissions.length}
@@ -1008,11 +1008,11 @@ export default function AdminPage() {
               📭
             </div>
 
-            <h2 className="mt-5 text-2xl font-bold text-[#173f2a]">
+            <h2 className="mt-5 text-2xl font-bold text-[#142747]">
               No reports found
             </h2>
 
-            <p className="mx-auto mt-3 max-w-md text-sm leading-6 text-[#66736a]">
+            <p className="mx-auto mt-3 max-w-md text-sm leading-6 text-[#64748b]">
               {submissions.length ===
               0
                 ? "No citizen reports have been submitted yet. Submit a report from the Citizen page."
@@ -1024,7 +1024,7 @@ export default function AdminPage() {
               <button
                 type="button"
                 onClick={clearFilters}
-                className="mt-6 rounded-xl bg-[#173f2a] px-6 py-3 text-sm font-bold text-white"
+                className="mt-6 rounded-xl bg-[#142747] px-6 py-3 text-sm font-bold text-white"
               >
                 Show All Reports
               </button>
@@ -1076,7 +1076,7 @@ export default function AdminPage() {
 
                           <div className="flex flex-wrap items-center gap-2">
 
-                            <span className="rounded-full bg-[#e9f4ea] px-3 py-1 text-xs font-bold text-[#397149]">
+                            <span className="rounded-full bg-[#eaf1ff] px-3 py-1 text-xs font-bold text-[#2563eb]">
                               {
                                 classification.category
                               }
@@ -1098,12 +1098,12 @@ export default function AdminPage() {
 
                           </div>
 
-                          <h2 className="mt-3 break-words text-lg font-bold text-[#173f2a]">
+                          <h2 className="mt-3 break-words text-lg font-bold text-[#142747]">
                             {submission.issue ||
                               "No issue description"}
                           </h2>
 
-                          <p className="mt-2 text-xs text-[#66736a]">
+                          <p className="mt-2 text-xs text-[#64748b]">
                             Submitted{" "}
                             {formatDate(
                               submission.createdAt
@@ -1115,11 +1115,11 @@ export default function AdminPage() {
 
                       <div className="text-left lg:text-right">
 
-                        <p className="text-[10px] font-bold uppercase tracking-wider text-[#66736a]">
+                        <p className="text-[10px] font-bold uppercase tracking-wider text-[#64748b]">
                           Report ID
                         </p>
 
-                        <p className="mt-1 break-all text-xs font-bold text-[#397149]">
+                        <p className="mt-1 break-all text-xs font-bold text-[#2563eb]">
                           {submission.id}
                         </p>
 
@@ -1132,44 +1132,44 @@ export default function AdminPage() {
                     <div className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
 
                       <div className="rounded-xl bg-[#f8faf8] p-4">
-                        <p className="text-[10px] font-bold uppercase tracking-wider text-[#66736a]">
+                        <p className="text-[10px] font-bold uppercase tracking-wider text-[#64748b]">
                           Citizen
                         </p>
 
-                        <p className="mt-2 text-sm font-bold text-[#173f2a]">
+                        <p className="mt-2 text-sm font-bold text-[#142747]">
                           {submission.name ||
                             "Not provided"}
                         </p>
                       </div>
 
                       <div className="rounded-xl bg-[#f8faf8] p-4">
-                        <p className="text-[10px] font-bold uppercase tracking-wider text-[#66736a]">
+                        <p className="text-[10px] font-bold uppercase tracking-wider text-[#64748b]">
                           Village / Locality
                         </p>
 
-                        <p className="mt-2 text-sm font-bold text-[#173f2a]">
+                        <p className="mt-2 text-sm font-bold text-[#142747]">
                           {submission.village ||
                             "Not provided"}
                         </p>
                       </div>
 
                       <div className="rounded-xl bg-[#f8faf8] p-4">
-                        <p className="text-[10px] font-bold uppercase tracking-wider text-[#66736a]">
+                        <p className="text-[10px] font-bold uppercase tracking-wider text-[#64748b]">
                           Location
                         </p>
 
-                        <p className="mt-2 text-sm font-bold text-[#173f2a]">
+                        <p className="mt-2 text-sm font-bold text-[#142747]">
                           {submission.location ||
                             "Not provided"}
                         </p>
                       </div>
 
                       <div className="rounded-xl bg-[#f8faf8] p-4">
-                        <p className="text-[10px] font-bold uppercase tracking-wider text-[#66736a]">
+                        <p className="text-[10px] font-bold uppercase tracking-wider text-[#64748b]">
                           Region
                         </p>
 
-                        <p className="mt-2 text-sm font-bold text-[#173f2a]">
+                        <p className="mt-2 text-sm font-bold text-[#142747]">
                           {[
                             submission.district,
                             submission.state,
@@ -1190,17 +1190,17 @@ export default function AdminPage() {
 
                         <div>
 
-                          <p className="text-xs font-bold uppercase tracking-wider text-[#397149]">
+                          <p className="text-xs font-bold uppercase tracking-wider text-[#2563eb]">
                             📍 Report Location
                           </p>
 
                           {gpsAvailable ? (
-                            <p className="mt-2 text-xs font-semibold text-[#173f2a]">
+                            <p className="mt-2 text-xs font-semibold text-[#142747]">
                               GPS coordinates captured
                               from citizen browser
                             </p>
                           ) : (
-                            <p className="mt-2 text-xs text-[#66736a]">
+                            <p className="mt-2 text-xs text-[#64748b]">
                               GPS coordinates were not
                               captured for this report.
                             </p>
@@ -1216,7 +1216,7 @@ export default function AdminPage() {
                             )}
                             target="_blank"
                             rel="noreferrer"
-                            className="rounded-xl bg-[#173f2a] px-4 py-2.5 text-center text-xs font-bold text-white hover:bg-[#0f2f1e]"
+                            className="rounded-xl bg-[#142747] px-4 py-2.5 text-center text-xs font-bold text-white hover:bg-[#0f2f1e]"
                           >
                             🗺 Open Map
                           </a>
@@ -1234,11 +1234,11 @@ export default function AdminPage() {
 
                         <div>
 
-                          <p className="text-xs font-bold uppercase tracking-wider text-[#397149]">
+                          <p className="text-xs font-bold uppercase tracking-wider text-[#2563eb]">
                             Automatic Classification
                           </p>
 
-                          <p className="mt-2 text-sm font-bold text-[#173f2a]">
+                          <p className="mt-2 text-sm font-bold text-[#142747]">
                             {classification.icon}{" "}
                             {
                               classification.category
@@ -1249,7 +1249,7 @@ export default function AdminPage() {
 
                         {classification.confidence >
                           0 && (
-                          <div className="rounded-full bg-white px-3 py-2 text-xs font-bold text-[#397149]">
+                          <div className="rounded-full bg-white px-3 py-2 text-xs font-bold text-[#2563eb]">
                             {
                               classification.confidence
                             }
@@ -1275,7 +1275,7 @@ export default function AdminPage() {
                               event.target.value
                             )
                           }
-                          className="rounded-xl border border-[#cbd8cd] bg-white px-4 py-2.5 text-xs font-bold text-[#173f2a] outline-none focus:border-[#397149]"
+                          className="rounded-xl border border-[#cbd8cd] bg-white px-4 py-2.5 text-xs font-bold text-[#142747] outline-none focus:border-[#2563eb]"
                         >
                           {STATUS_OPTIONS.map(
                             (statusOption) => (
@@ -1302,7 +1302,7 @@ export default function AdminPage() {
                               submission
                             )
                           }
-                          className="rounded-xl border border-[#397149] bg-white px-4 py-2.5 text-xs font-bold text-[#397149] transition hover:bg-[#f0f8f1]"
+                          className="rounded-xl border border-[#2563eb] bg-white px-4 py-2.5 text-xs font-bold text-[#2563eb] transition hover:bg-[#f0f8f1]"
                         >
                           View Details
                         </button>
@@ -1347,17 +1347,17 @@ export default function AdminPage() {
           }}
         >
           <div className="mx-auto min-h-full w-full max-w-7xl py-3 sm:py-6">
-            <div className="overflow-hidden rounded-3xl bg-[#f5f7f4] shadow-2xl">
+            <div className="overflow-hidden rounded-3xl bg-[#f6f8fc] shadow-2xl">
 
-              <div className="flex flex-col gap-4 border-b border-[#dce3dc] bg-white px-5 py-5 sm:flex-row sm:items-center sm:justify-between sm:px-8">
+              <div className="flex flex-col gap-4 border-b border-[#e2e8f0] bg-white px-5 py-5 sm:flex-row sm:items-center sm:justify-between sm:px-8">
                 <div>
-                  <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#397149]">
+                  <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#2563eb]">
                     🔐 ADMIN ONLY
                   </p>
-                  <h2 className="mt-2 text-2xl font-bold text-[#173f2a] sm:text-3xl">
+                  <h2 className="mt-2 text-2xl font-bold text-[#142747] sm:text-3xl">
                     Business Analysis
                   </h2>
-                  <p className="mt-1 text-xs text-[#66736a]">
+                  <p className="mt-1 text-xs text-[#64748b]">
                     Government planning and budget intelligence based on citizen submissions.
                   </p>
                 </div>
@@ -1365,7 +1365,7 @@ export default function AdminPage() {
                 <button
                   type="button"
                   onClick={() => setShowBusinessAnalysis(false)}
-                  className="self-start rounded-xl border border-[#cbd8cd] bg-white px-5 py-3 text-sm font-bold text-[#397149] transition hover:bg-[#f0f8f1]"
+                  className="self-start rounded-xl border border-[#cbd8cd] bg-white px-5 py-3 text-sm font-bold text-[#2563eb] transition hover:bg-[#f0f8f1]"
                 >
                   ✕ Close Business Analysis
                 </button>
@@ -1403,15 +1403,15 @@ export default function AdminPage() {
 
               <div>
 
-                <p className="text-xs font-bold uppercase tracking-wider text-[#397149]">
+                <p className="text-xs font-bold uppercase tracking-wider text-[#2563eb]">
                   Admin Report Details
                 </p>
 
-                <h2 className="mt-2 text-2xl font-bold text-[#173f2a]">
+                <h2 className="mt-2 text-2xl font-bold text-[#142747]">
                   Citizen Submission
                 </h2>
 
-                <p className="mt-1 text-xs text-[#66736a]">
+                <p className="mt-1 text-xs text-[#64748b]">
                   {selectedSubmission.id}
                 </p>
 
@@ -1422,7 +1422,7 @@ export default function AdminPage() {
                 onClick={() =>
                   setSelectedSubmission(null)
                 }
-                className="flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-full bg-[#f0f4f0] text-lg font-bold text-[#397149] hover:bg-[#e6eee7]"
+                className="flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-full bg-[#f0f4f0] text-lg font-bold text-[#2563eb] hover:bg-[#e6eee7]"
                 aria-label="Close"
               >
                 ×
@@ -1436,11 +1436,11 @@ export default function AdminPage() {
 
               <div className="rounded-2xl bg-[#f8faf8] p-5">
 
-                <p className="text-xs font-bold uppercase tracking-wider text-[#66736a]">
+                <p className="text-xs font-bold uppercase tracking-wider text-[#64748b]">
                   Issue
                 </p>
 
-                <p className="mt-2 text-sm leading-7 text-[#173f2a]">
+                <p className="mt-2 text-sm leading-7 text-[#142747]">
                   {selectedSubmission.issue ||
                     "No issue description"}
                 </p>
@@ -1455,11 +1455,11 @@ export default function AdminPage() {
 
                   <div>
 
-                    <p className="text-xs font-bold uppercase tracking-wider text-[#397149]">
+                    <p className="text-xs font-bold uppercase tracking-wider text-[#2563eb]">
                       Report Status
                     </p>
 
-                    <p className="mt-1 text-xs text-[#66736a]">
+                    <p className="mt-1 text-xs text-[#64748b]">
                       Update the workflow status.
                     </p>
 
@@ -1475,7 +1475,7 @@ export default function AdminPage() {
                         event.target.value
                       )
                     }
-                    className="rounded-xl border border-[#cbd8cd] bg-white px-4 py-3 text-sm font-bold text-[#173f2a] outline-none focus:border-[#397149]"
+                    className="rounded-xl border border-[#cbd8cd] bg-white px-4 py-3 text-sm font-bold text-[#142747] outline-none focus:border-[#2563eb]"
                   >
                     {STATUS_OPTIONS.map(
                       (status) => (
@@ -1498,66 +1498,66 @@ export default function AdminPage() {
               <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
 
                 <div className="rounded-2xl bg-[#f8faf8] p-5">
-                  <p className="text-xs font-bold uppercase tracking-wider text-[#66736a]">
+                  <p className="text-xs font-bold uppercase tracking-wider text-[#64748b]">
                     Name
                   </p>
 
-                  <p className="mt-2 text-sm font-bold text-[#173f2a]">
+                  <p className="mt-2 text-sm font-bold text-[#142747]">
                     {selectedSubmission.name ||
                       "Not provided"}
                   </p>
                 </div>
 
                 <div className="rounded-2xl bg-[#f8faf8] p-5">
-                  <p className="text-xs font-bold uppercase tracking-wider text-[#66736a]">
+                  <p className="text-xs font-bold uppercase tracking-wider text-[#64748b]">
                     Village / Locality
                   </p>
 
-                  <p className="mt-2 text-sm font-bold text-[#173f2a]">
+                  <p className="mt-2 text-sm font-bold text-[#142747]">
                     {selectedSubmission.village ||
                       "Not provided"}
                   </p>
                 </div>
 
                 <div className="rounded-2xl bg-[#f8faf8] p-5">
-                  <p className="text-xs font-bold uppercase tracking-wider text-[#66736a]">
+                  <p className="text-xs font-bold uppercase tracking-wider text-[#64748b]">
                     Location
                   </p>
 
-                  <p className="mt-2 text-sm font-bold text-[#173f2a]">
+                  <p className="mt-2 text-sm font-bold text-[#142747]">
                     {selectedSubmission.location ||
                       "Not provided"}
                   </p>
                 </div>
 
                 <div className="rounded-2xl bg-[#f8faf8] p-5">
-                  <p className="text-xs font-bold uppercase tracking-wider text-[#66736a]">
+                  <p className="text-xs font-bold uppercase tracking-wider text-[#64748b]">
                     PIN Code
                   </p>
 
-                  <p className="mt-2 text-sm font-bold text-[#173f2a]">
+                  <p className="mt-2 text-sm font-bold text-[#142747]">
                     {selectedSubmission.pincode ||
                       "Not provided"}
                   </p>
                 </div>
 
                 <div className="rounded-2xl bg-[#f8faf8] p-5">
-                  <p className="text-xs font-bold uppercase tracking-wider text-[#66736a]">
+                  <p className="text-xs font-bold uppercase tracking-wider text-[#64748b]">
                     District
                   </p>
 
-                  <p className="mt-2 text-sm font-bold text-[#173f2a]">
+                  <p className="mt-2 text-sm font-bold text-[#142747]">
                     {selectedSubmission.district ||
                       "Not provided"}
                   </p>
                 </div>
 
                 <div className="rounded-2xl bg-[#f8faf8] p-5">
-                  <p className="text-xs font-bold uppercase tracking-wider text-[#66736a]">
+                  <p className="text-xs font-bold uppercase tracking-wider text-[#64748b]">
                     State
                   </p>
 
-                  <p className="mt-2 text-sm font-bold text-[#173f2a]">
+                  <p className="mt-2 text-sm font-bold text-[#142747]">
                     {selectedSubmission.state ||
                       "Not provided"}
                   </p>
@@ -1575,15 +1575,15 @@ export default function AdminPage() {
 
                   <div>
 
-                    <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#397149]">
+                    <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#2563eb]">
                       🔐 ADMIN-ONLY LOCATION
                     </p>
 
-                    <h3 className="mt-2 text-xl font-bold text-[#173f2a]">
+                    <h3 className="mt-2 text-xl font-bold text-[#142747]">
                       Reported GPS Location
                     </h3>
 
-                    <p className="mt-1 text-xs leading-5 text-[#66736a]">
+                    <p className="mt-1 text-xs leading-5 text-[#64748b]">
                       This location is visible only inside
                       the administration report details.
                     </p>
@@ -1600,7 +1600,7 @@ export default function AdminPage() {
                       )}
                       target="_blank"
                       rel="noreferrer"
-                      className="rounded-xl bg-[#173f2a] px-5 py-3 text-center text-xs font-bold text-white hover:bg-[#0f2f1e]"
+                      className="rounded-xl bg-[#142747] px-5 py-3 text-center text-xs font-bold text-white hover:bg-[#0f2f1e]"
                     >
                       🗺 Open Google Maps
                     </a>
@@ -1624,14 +1624,14 @@ export default function AdminPage() {
                       loading="lazy"
                     />
 
-                    <div className="grid gap-3 border-t border-[#dce3dc] p-4 sm:grid-cols-3">
+                    <div className="grid gap-3 border-t border-[#e2e8f0] p-4 sm:grid-cols-3">
 
                       <div>
-                        <p className="text-[10px] font-bold uppercase tracking-wider text-[#66736a]">
+                        <p className="text-[10px] font-bold uppercase tracking-wider text-[#64748b]">
                           Latitude
                         </p>
 
-                        <p className="mt-1 text-sm font-bold text-[#173f2a]">
+                        <p className="mt-1 text-sm font-bold text-[#142747]">
                           {selectedSubmission.latitude!.toFixed(
                             6
                           )}
@@ -1639,11 +1639,11 @@ export default function AdminPage() {
                       </div>
 
                       <div>
-                        <p className="text-[10px] font-bold uppercase tracking-wider text-[#66736a]">
+                        <p className="text-[10px] font-bold uppercase tracking-wider text-[#64748b]">
                           Longitude
                         </p>
 
-                        <p className="mt-1 text-sm font-bold text-[#173f2a]">
+                        <p className="mt-1 text-sm font-bold text-[#142747]">
                           {selectedSubmission.longitude!.toFixed(
                             6
                           )}
@@ -1651,11 +1651,11 @@ export default function AdminPage() {
                       </div>
 
                       <div>
-                        <p className="text-[10px] font-bold uppercase tracking-wider text-[#66736a]">
+                        <p className="text-[10px] font-bold uppercase tracking-wider text-[#64748b]">
                           Accuracy
                         </p>
 
-                        <p className="mt-1 text-sm font-bold text-[#173f2a]">
+                        <p className="mt-1 text-sm font-bold text-[#142747]">
                           {typeof selectedSubmission.locationAccuracy ===
                           "number"
                             ? `±${Math.round(
@@ -1668,13 +1668,13 @@ export default function AdminPage() {
                     </div>
 
                     {selectedSubmission.locationCapturedAt && (
-                      <div className="border-t border-[#dce3dc] px-4 py-3">
+                      <div className="border-t border-[#e2e8f0] px-4 py-3">
 
-                        <p className="text-[10px] font-bold uppercase tracking-wider text-[#66736a]">
+                        <p className="text-[10px] font-bold uppercase tracking-wider text-[#64748b]">
                           Location captured
                         </p>
 
-                        <p className="mt-1 text-xs font-semibold text-[#173f2a]">
+                        <p className="mt-1 text-xs font-semibold text-[#142747]">
                           {formatDate(
                             selectedSubmission.locationCapturedAt
                           )}
@@ -1693,11 +1693,11 @@ export default function AdminPage() {
                       📍
                     </div>
 
-                    <h4 className="mt-4 text-lg font-bold text-[#173f2a]">
+                    <h4 className="mt-4 text-lg font-bold text-[#142747]">
                       GPS location unavailable
                     </h4>
 
-                    <p className="mx-auto mt-2 max-w-lg text-xs leading-6 text-[#66736a]">
+                    <p className="mx-auto mt-2 max-w-lg text-xs leading-6 text-[#64748b]">
                       This report does not contain valid
                       browser GPS coordinates. The admin
                       can still use the village, locality,
@@ -1710,11 +1710,11 @@ export default function AdminPage() {
                       selectedSubmission.pincode) && (
                       <div className="mt-5 rounded-xl bg-[#f8faf8] p-4 text-left">
 
-                        <p className="text-[10px] font-bold uppercase tracking-wider text-[#66736a]">
+                        <p className="text-[10px] font-bold uppercase tracking-wider text-[#64748b]">
                           Citizen-provided location
                         </p>
 
-                        <p className="mt-2 text-sm font-bold text-[#173f2a]">
+                        <p className="mt-2 text-sm font-bold text-[#142747]">
                           {[
                             selectedSubmission.village,
                             selectedSubmission.location,
@@ -1739,13 +1739,13 @@ export default function AdminPage() {
 
               <div className="rounded-2xl border border-[#d9e2da] p-5">
 
-                <p className="text-xs font-bold uppercase tracking-wider text-[#397149]">
+                <p className="text-xs font-bold uppercase tracking-wider text-[#2563eb]">
                   Classification
                 </p>
 
                 <div className="mt-3 flex flex-wrap items-center gap-3">
 
-                  <p className="text-lg font-bold text-[#173f2a]">
+                  <p className="text-lg font-bold text-[#142747]">
 
                     {
                       classifyIssue(
@@ -1768,7 +1768,7 @@ export default function AdminPage() {
                       ""
                   ).confidence > 0 && (
 
-                    <span className="rounded-full bg-[#f0f8f1] px-3 py-1.5 text-xs font-bold text-[#397149]">
+                    <span className="rounded-full bg-[#f0f8f1] px-3 py-1.5 text-xs font-bold text-[#2563eb]">
 
                       {
                         classifyIssue(
@@ -1789,7 +1789,7 @@ export default function AdminPage() {
                 ).matchedKeywords.length >
                   0 && (
 
-                  <p className="mt-3 text-xs text-[#66736a]">
+                  <p className="mt-3 text-xs text-[#64748b]">
 
                     Detected:{" "}
 
@@ -1817,11 +1817,11 @@ export default function AdminPage() {
 
                   <div className="flex items-center justify-between">
 
-                    <p className="text-xs font-bold uppercase tracking-wider text-[#397149]">
+                    <p className="text-xs font-bold uppercase tracking-wider text-[#2563eb]">
                       📷 Evidence Photos
                     </p>
 
-                    <p className="text-xs font-bold text-[#66736a]">
+                    <p className="text-xs font-bold text-[#64748b]">
                       {
                         selectedSubmission.photos.length
                       }{" "}
@@ -1864,7 +1864,7 @@ export default function AdminPage() {
 
               <div className="rounded-2xl border border-[#d9e2da] p-5">
 
-                <p className="text-xs font-bold uppercase tracking-wider text-[#397149]">
+                <p className="text-xs font-bold uppercase tracking-wider text-[#2563eb]">
                   Language Information
                 </p>
 
@@ -1872,11 +1872,11 @@ export default function AdminPage() {
 
                   <div>
 
-                    <p className="text-[10px] font-bold uppercase tracking-wider text-[#66736a]">
+                    <p className="text-[10px] font-bold uppercase tracking-wider text-[#64748b]">
                       Voice Language
                     </p>
 
-                    <p className="mt-2 text-sm font-bold text-[#173f2a]">
+                    <p className="mt-2 text-sm font-bold text-[#142747]">
                       {selectedSubmission.voiceLanguage ||
                         "Not provided"}
                     </p>
@@ -1885,11 +1885,11 @@ export default function AdminPage() {
 
                   <div>
 
-                    <p className="text-[10px] font-bold uppercase tracking-wider text-[#66736a]">
+                    <p className="text-[10px] font-bold uppercase tracking-wider text-[#64748b]">
                       Writing Languages
                     </p>
 
-                    <p className="mt-2 text-sm font-bold text-[#173f2a]">
+                    <p className="mt-2 text-sm font-bold text-[#142747]">
 
                       {selectedSubmission.writingLanguages &&
                       Object.keys(
@@ -1912,21 +1912,21 @@ export default function AdminPage() {
 
               <div className="rounded-2xl border border-[#d9e2da] p-5">
 
-                <p className="text-xs font-bold uppercase tracking-wider text-[#397149]">
+                <p className="text-xs font-bold uppercase tracking-wider text-[#2563eb]">
                   Submission Information
                 </p>
 
-                <div className="mt-4 space-y-3 text-xs text-[#66736a]">
+                <div className="mt-4 space-y-3 text-xs text-[#64748b]">
 
                   <p>
-                    <strong className="text-[#173f2a]">
+                    <strong className="text-[#142747]">
                       Report ID:
                     </strong>{" "}
                     {selectedSubmission.id}
                   </p>
 
                   <p>
-                    <strong className="text-[#173f2a]">
+                    <strong className="text-[#142747]">
                       Submitted:
                     </strong>{" "}
                     {formatDate(
@@ -1935,7 +1935,7 @@ export default function AdminPage() {
                   </p>
 
                   <p>
-                    <strong className="text-[#173f2a]">
+                    <strong className="text-[#142747]">
                       Verified Area:
                     </strong>{" "}
                     {selectedSubmission.verifiedArea ||
@@ -1947,7 +1947,7 @@ export default function AdminPage() {
                       .length > 0 && (
 
                     <p>
-                      <strong className="text-[#173f2a]">
+                      <strong className="text-[#142747]">
                         Verified Areas:
                       </strong>{" "}
                       {selectedSubmission.verifiedAreas.join(
@@ -1972,7 +1972,7 @@ export default function AdminPage() {
                 onClick={() =>
                   setSelectedSubmission(null)
                 }
-                className="flex-1 rounded-xl border border-[#cbd8cd] bg-white px-5 py-3 text-sm font-bold text-[#397149] transition hover:bg-[#f0f8f1]"
+                className="flex-1 rounded-xl border border-[#cbd8cd] bg-white px-5 py-3 text-sm font-bold text-[#2563eb] transition hover:bg-[#f0f8f1]"
               >
                 Close
               </button>
