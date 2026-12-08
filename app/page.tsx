@@ -1031,47 +1031,47 @@ export default function Home() {
   ];
 
   return (
-    <main className="min-h-screen bg-[#f5f7f4] text-[#17221b]">
+    <main className="min-h-screen bg-[#f6f8fc] text-[#14213d]">
       {/* =====================================================
           NAVIGATION
       ====================================================== */}
 
-      <nav className="border-b border-[#dce3dc] bg-[#f5f7f4]/95 backdrop-blur">
+      <nav className="border-b border-[#e2e8f0] bg-[#f6f8fc]/95 backdrop-blur">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 lg:px-8">
           <div className="flex items-center gap-3">
-            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#173f2a] text-lg text-white shadow-sm">
+            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#142747] text-lg text-white shadow-sm">
               P
             </div>
 
             <div>
-              <div className="text-sm font-bold tracking-[0.18em] text-[#173f2a]">
+              <div className="text-sm font-bold tracking-[0.18em] text-[#142747]">
                 PEOPLE&apos;S
               </div>
 
-              <div className="text-xs font-semibold tracking-[0.28em] text-[#66736a]">
+              <div className="text-xs font-semibold tracking-[0.28em] text-[#64748b]">
                 PRIORITIES
               </div>
             </div>
           </div>
 
-          <div className="hidden items-center gap-8 text-sm font-medium text-[#536058] md:flex">
+          <div className="hidden items-center gap-8 text-sm font-medium text-[#52627a] md:flex">
             <a
               href="#how-it-works"
-              className="transition hover:text-[#173f2a]"
+              className="transition hover:text-[#142747]"
             >
               {t.howItWorks}
             </a>
 
             <a
               href="#live-intelligence"
-              className="transition hover:text-[#173f2a]"
+              className="transition hover:text-[#142747]"
             >
               {t.priorities}
             </a>
 
             <a
               href="#about"
-              className="transition hover:text-[#173f2a]"
+              className="transition hover:text-[#142747]"
             >
               {t.about}
             </a>
@@ -1085,7 +1085,7 @@ export default function Home() {
 
             <a
               href="/login?redirect=/dashboard"
-              className="hidden rounded-full neu-button-secondary px-5 py-2.5 text-sm font-semibold text-[#314038] sm:block"
+              className="hidden rounded-full neu-button-secondary px-5 py-2.5 text-sm font-semibold text-[#29466e] sm:block"
             >
               {t.admin}
             </a>
@@ -1105,26 +1105,26 @@ export default function Home() {
       ====================================================== */}
 
       <section className="relative overflow-hidden">
-        <div className="absolute -right-32 -top-32 h-96 w-96 rounded-full bg-[#dcebdd] blur-3xl" />
+        <div className="absolute -right-32 -top-32 h-96 w-96 rounded-full bg-[#e5edff] blur-3xl" />
 
-        <div className="absolute -left-32 top-48 h-72 w-72 rounded-full bg-[#e5eee4] blur-3xl" />
+        <div className="absolute -left-32 top-48 h-72 w-72 rounded-full bg-[#eaf1ff] blur-3xl" />
 
         <div className="relative mx-auto grid max-w-7xl gap-14 px-6 pb-16 pt-16 lg:grid-cols-[1.15fr_0.85fr] lg:px-8 lg:pb-24 lg:pt-24">
           <div className="flex flex-col justify-center">
-            <div className="mb-7 inline-flex w-fit items-center gap-2 rounded-full border border-[#cbdacb] bg-white px-4 py-2 text-xs font-bold uppercase tracking-[0.16em] text-[#376147]">
+            <div className="mb-7 inline-flex w-fit items-center gap-2 rounded-full border border-[#cbdaf4] bg-white px-4 py-2 text-xs font-bold uppercase tracking-[0.16em] text-[#1d4ed8]">
               <span className="h-2 w-2 animate-pulse rounded-full bg-[#4d9a61]" />
 
               {t.badge}
             </div>
 
-            <h1 className="max-w-4xl text-5xl font-semibold leading-[1.02] tracking-[-0.045em] text-[#17221b] sm:text-6xl lg:text-7xl">
+            <h1 className="max-w-4xl text-5xl font-semibold leading-[1.02] tracking-[-0.045em] text-[#14213d] sm:text-6xl lg:text-7xl">
               {t.heroTitle1}{" "}
-              <span className="text-[#28623c]">
+              <span className="text-[#2563eb]">
                 {t.heroTitle2}
               </span>
             </h1>
 
-            <p className="mt-7 max-w-2xl text-lg leading-8 text-[#5b675f]">
+            <p className="mt-7 max-w-2xl text-lg leading-8 text-[#52627a]">
               {t.heroDescription}
             </p>
 
@@ -1138,23 +1138,23 @@ export default function Home() {
 
               <a
                 href="#live-intelligence"
-                className="rounded-full neu-button-secondary px-7 py-3.5 text-center text-sm font-bold text-[#314038]"
+                className="rounded-full neu-button-secondary px-7 py-3.5 text-center text-sm font-bold text-[#29466e]"
               >
                 {t.seeHow}
               </a>
             </div>
 
-            <div className="mt-10 flex items-center gap-3 text-sm text-[#66736a]">
+            <div className="mt-10 flex items-center gap-3 text-sm text-[#64748b]">
               <div className="flex -space-x-2">
-                <div className="flex h-8 w-8 items-center justify-center rounded-full border-2 border-[#f5f7f4] bg-[#d8e5d9] text-xs">
+                <div className="flex h-8 w-8 items-center justify-center rounded-full border-2 border-[#f6f8fc] bg-[#dce8ff] text-xs">
                   🇮🇳
                 </div>
 
-                <div className="flex h-8 w-8 items-center justify-center rounded-full border-2 border-[#f5f7f4] bg-[#e7ddd0] text-xs">
+                <div className="flex h-8 w-8 items-center justify-center rounded-full border-2 border-[#f6f8fc] bg-[#e8eef8] text-xs">
                   🎤
                 </div>
 
-                <div className="flex h-8 w-8 items-center justify-center rounded-full border-2 border-[#f5f7f4] bg-[#dfe4ed] text-xs">
+                <div className="flex h-8 w-8 items-center justify-center rounded-full border-2 border-[#f6f8fc] bg-[#e3eaf5] text-xs">
                   📍
                 </div>
               </div>
@@ -1172,21 +1172,21 @@ export default function Home() {
           <div className="relative flex items-center">
             <div
               key={pulseKey}
-              className="w-full rounded-[2rem] neu-flat shadow-[12px_12px_24px_#d2d9d1,-12px_-12px_24px_#ffffff] p-5 hover:shadow-[16px_16px_32px_#cbd5cb,-16px_-16px_32px_#ffffff] hover:scale-[1.015] transition-all duration-500 ease-out sm:p-7"
+              className="w-full rounded-[2rem] neu-flat shadow-[12px_12px_24px_#dbe4f0,-12px_-12px_24px_#ffffff] p-5 hover:shadow-[16px_16px_32px_#cbd5cb,-16px_-16px_32px_#ffffff] hover:scale-[1.015] transition-all duration-500 ease-out sm:p-7"
             >
-              <div className="flex items-center justify-between border-b border-[#e5eae5] pb-5">
+              <div className="flex items-center justify-between border-b border-[#e2e8f0] pb-5">
                 <div>
-                  <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#7b877f]">
+                  <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#8290a5]">
                     {t.intelligence}
                   </p>
 
-                  <h2 className="mt-1 text-xl font-bold text-[#17221b]">
+                  <h2 className="mt-1 text-xl font-bold text-[#14213d]">
                     {t.developmentPulse}
                   </h2>
                 </div>
 
-                <div className="flex items-center gap-2 rounded-full bg-[#e9f4ea] px-3 py-1.5 text-xs font-bold text-[#397149]">
-                  <span className="h-2 w-2 animate-pulse rounded-full bg-[#397149]" />
+                <div className="flex items-center gap-2 rounded-full bg-[#eaf1ff] px-3 py-1.5 text-xs font-bold text-[#2563eb]">
+                  <span className="h-2 w-2 animate-pulse rounded-full bg-[#2563eb]" />
                   {t.live}
                 </div>
               </div>
@@ -1195,7 +1195,7 @@ export default function Home() {
                 {/* SUBMISSIONS */}
 
                 <div className="rounded-2xl neu-inset-hover p-4 hover:scale-[1.02]">
-                  <p className="text-2xl font-bold tracking-tight text-[#173f2a]">
+                  <p className="text-2xl font-bold tracking-tight text-[#142747]">
                     <AnimatedNumber
                       value={
                         submissions.length
@@ -1203,7 +1203,7 @@ export default function Home() {
                     />
                   </p>
 
-                  <p className="mt-1 text-xs leading-5 text-[#6c776f]">
+                  <p className="mt-1 text-xs leading-5 text-[#64748b]">
                     {t.submissions}
                   </p>
                 </div>
@@ -1211,7 +1211,7 @@ export default function Home() {
                 {/* HOTSPOTS */}
 
                 <div className="rounded-2xl neu-inset-hover p-4 hover:scale-[1.02]">
-                  <p className="text-2xl font-bold tracking-tight text-[#173f2a]">
+                  <p className="text-2xl font-bold tracking-tight text-[#142747]">
                     <AnimatedNumber
                       value={
                         uniqueHotspots
@@ -1219,7 +1219,7 @@ export default function Home() {
                     />
                   </p>
 
-                  <p className="mt-1 text-xs leading-5 text-[#6c776f]">
+                  <p className="mt-1 text-xs leading-5 text-[#64748b]">
                     {t.hotspots}
                   </p>
                 </div>
@@ -1227,7 +1227,7 @@ export default function Home() {
                 {/* CRITICAL */}
 
                 <div className="rounded-2xl neu-inset-hover p-4 hover:scale-[1.02]">
-                  <p className="text-2xl font-bold tracking-tight text-[#173f2a]">
+                  <p className="text-2xl font-bold tracking-tight text-[#142747]">
                     <AnimatedNumber
                       value={
                         criticalPriorities
@@ -1235,7 +1235,7 @@ export default function Home() {
                     />
                   </p>
 
-                  <p className="mt-1 text-xs leading-5 text-[#6c776f]">
+                  <p className="mt-1 text-xs leading-5 text-[#64748b]">
                     {t.critical}
                   </p>
                 </div>
@@ -1243,7 +1243,7 @@ export default function Home() {
                 {/* EVIDENCE */}
 
                 <div className="rounded-2xl neu-inset-hover p-4 hover:scale-[1.02]">
-                  <p className="text-2xl font-bold tracking-tight text-[#173f2a]">
+                  <p className="text-2xl font-bold tracking-tight text-[#142747]">
                     <AnimatedNumber
                       value={
                         evidenceReports
@@ -1251,7 +1251,7 @@ export default function Home() {
                     />
                   </p>
 
-                  <p className="mt-1 text-xs leading-5 text-[#6c776f]">
+                  <p className="mt-1 text-xs leading-5 text-[#64748b]">
                     {t.evidenceReports}
                   </p>
                 </div>
@@ -1268,7 +1268,7 @@ export default function Home() {
                           {t.highestNeed}
                         </p>
 
-                        <p className="mt-1 flex items-center gap-2 font-bold text-[#17221b]">
+                        <p className="mt-1 flex items-center gap-2 font-bold text-[#14213d]">
                           <span>
                             {
                               topPriority.icon
@@ -1283,21 +1283,21 @@ export default function Home() {
                       </div>
 
                       <div className="text-right">
-                        <p className="text-2xl font-bold text-[#28623c]">
+                        <p className="text-2xl font-bold text-[#2563eb]">
                           {
                             topPriority.priority
                           }
                         </p>
 
-                        <p className="text-[10px] font-bold uppercase tracking-wider text-[#7b877f]">
+                        <p className="text-[10px] font-bold uppercase tracking-wider text-[#8290a5]">
                           {t.priority}
                         </p>
                       </div>
                     </div>
 
-                    <div className="mt-4 h-2 overflow-hidden rounded-full bg-[#dfe8e0] shadow-inner">
+                    <div className="mt-4 h-2 overflow-hidden rounded-full bg-[#dce7f8] shadow-inner">
                       <div
-                        className="h-full rounded-full bg-[#397149] transition-all duration-1000"
+                        className="h-full rounded-full bg-[#2563eb] transition-all duration-1000"
                         style={{
                           width: `${Math.max(
                             topPriority.priority,
@@ -1307,7 +1307,7 @@ export default function Home() {
                       />
                     </div>
 
-                    <div className="mt-3 flex justify-between text-xs text-[#7b877f]">
+                    <div className="mt-3 flex justify-between text-xs text-[#8290a5]">
                       <span>
                         {
                           topPriority.count
@@ -1329,7 +1329,7 @@ export default function Home() {
                       📊
                     </p>
 
-                    <p className="mt-2 text-sm font-bold text-[#173f2a]">
+                    <p className="mt-2 text-sm font-bold text-[#142747]">
                       {t.noDataYet}
                     </p>
                   </div>
@@ -1364,42 +1364,42 @@ export default function Home() {
 
       <section
         id="live-intelligence"
-        className="border-y border-[#dce3dc] bg-[#f5f7f4]"
+        className="border-y border-[#e2e8f0] bg-[#f6f8fc]"
       >
         <div className="mx-auto max-w-7xl px-6 py-20 lg:px-8">
           <div className="flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
             <div>
-              <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#397149]">
+              <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#2563eb]">
                 {t.liveIntelligence}
               </p>
 
-              <h2 className="mt-3 text-3xl font-semibold tracking-tight text-[#17221b] sm:text-4xl">
+              <h2 className="mt-3 text-3xl font-semibold tracking-tight text-[#14213d] sm:text-4xl">
                 {t.whatSystem}
               </h2>
 
-              <p className="mt-4 max-w-2xl leading-7 text-[#66736a]">
+              <p className="mt-4 max-w-2xl leading-7 text-[#64748b]">
                 {t.realCitizenData}
               </p>
             </div>
 
-            <div className="flex items-center gap-2 rounded-full neu-inset px-4 py-2 text-xs font-bold text-[#397149]">
-              <span className="h-2 w-2 animate-pulse rounded-full bg-[#397149]" />
+            <div className="flex items-center gap-2 rounded-full neu-inset px-4 py-2 text-xs font-bold text-[#2563eb]">
+              <span className="h-2 w-2 animate-pulse rounded-full bg-[#2563eb]" />
               {submissions.length}{" "}
               {t.submissions}
             </div>
           </div>
 
           {submissions.length === 0 ? (
-            <div className="mt-10 rounded-[2rem] border-2 border-dashed border-[#d4ded5] neu-inset p-14 text-center">
+            <div className="mt-10 rounded-[2rem] border-2 border-dashed border-[#d7e2f0] neu-inset p-14 text-center">
               <div className="text-6xl">
                 📊
               </div>
 
-              <h3 className="mt-5 text-2xl font-bold text-[#173f2a]">
+              <h3 className="mt-5 text-2xl font-bold text-[#142747]">
                 {t.noDataYet}
               </h3>
 
-              <p className="mx-auto mt-3 max-w-lg text-sm leading-6 text-[#68736b]">
+              <p className="mx-auto mt-3 max-w-lg text-sm leading-6 text-[#64748b]">
                 {language === "hi"
                   ? "नागरिक पोर्टल से पहली रिपोर्ट जमा होने के बाद यह पूरा सेक्शन वास्तविक डेटा से भर जाएगा।"
                   : language === "or"
@@ -1418,14 +1418,14 @@ export default function Home() {
             <div className="mt-10 grid gap-6 lg:grid-cols-2">
               {/* ISSUE DISTRIBUTION */}
 
-              <div className="rounded-[2rem] neu-flat shadow-[10px_10px_20px_#d2d9d1,-10px_-10px_20px_#ffffff] p-6 sm:p-8 hover:shadow-[14px_14px_28px_#cbd5cb,-14px_-14px_28px_#ffffff] hover:scale-[1.01] transition-all duration-500 ease-out">
+              <div className="rounded-[2rem] neu-flat shadow-[10px_10px_20px_#dbe4f0,-10px_-10px_20px_#ffffff] p-6 sm:p-8 hover:shadow-[14px_14px_28px_#cbd5cb,-14px_-14px_28px_#ffffff] hover:scale-[1.01] transition-all duration-500 ease-out">
                 <div className="flex items-start justify-between">
                   <div>
-                    <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#397149]">
+                    <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#2563eb]">
                       {t.issueDistribution}
                     </p>
 
-                    <p className="mt-2 text-sm leading-6 text-[#68736b]">
+                    <p className="mt-2 text-sm leading-6 text-[#64748b]">
                       {
                         t.issueDistributionDescription
                       }
@@ -1454,7 +1454,7 @@ export default function Home() {
                               }
                             </span>
 
-                            <span className="font-bold text-[#173f2a]">
+                            <span className="font-bold text-[#142747]">
                               {getCategoryTitle(
                                 category.name,
                                 language
@@ -1463,13 +1463,13 @@ export default function Home() {
                           </div>
 
                           <div className="flex items-center gap-3">
-                            <span className="text-xs text-[#778279]">
+                            <span className="text-xs text-[#8290a5]">
                               {
                                 category.count
                               }
                             </span>
 
-                            <span className="font-bold text-[#397149]">
+                            <span className="font-bold text-[#2563eb]">
                               {
                                 category.percentage
                               }
@@ -1478,9 +1478,9 @@ export default function Home() {
                           </div>
                         </div>
 
-                        <div className="mt-2 h-3 overflow-hidden rounded-full bg-[#dfe8e0] shadow-inner">
+                        <div className="mt-2 h-3 overflow-hidden rounded-full bg-[#dce7f8] shadow-inner">
                           <div
-                            className="h-full origin-left rounded-full bg-[#397149] transition-all duration-1000 ease-out group-hover:bg-[#28623c]"
+                            className="h-full origin-left rounded-full bg-[#2563eb] transition-all duration-1000 ease-out group-hover:bg-[#2563eb]"
                             style={{
                               width: `${Math.max(
                                 category.percentage,
@@ -1498,14 +1498,14 @@ export default function Home() {
 
               {/* PRIORITY RANKING */}
 
-              <div className="rounded-[2rem] neu-flat shadow-[10px_10px_20px_#d2d9d1,-10px_-10px_20px_#ffffff] p-6 sm:p-8 hover:shadow-[14px_14px_28px_#cbd5cb,-14px_-14px_28px_#ffffff] hover:scale-[1.01] transition-all duration-500 ease-out">
+              <div className="rounded-[2rem] neu-flat shadow-[10px_10px_20px_#dbe4f0,-10px_-10px_20px_#ffffff] p-6 sm:p-8 hover:shadow-[14px_14px_28px_#cbd5cb,-14px_-14px_28px_#ffffff] hover:scale-[1.01] transition-all duration-500 ease-out">
                 <div className="flex items-start justify-between">
                   <div>
-                    <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#397149]">
+                    <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#2563eb]">
                       {t.priorityRanking}
                     </p>
 
-                    <p className="mt-2 text-sm leading-6 text-[#68736b]">
+                    <p className="mt-2 text-sm leading-6 text-[#64748b]">
                       {
                         t.priorityRankingDescription
                       }
@@ -1532,7 +1532,7 @@ export default function Home() {
                           className="rounded-2xl neu-inset p-4 hover:scale-[1.01] transition-all duration-300"
                         >
                           <div className="flex items-center gap-4">
-                            <div className="flex h-10 w-10 items-center justify-center rounded-xl neu-flat font-bold text-[#397149]">
+                            <div className="flex h-10 w-10 items-center justify-center rounded-xl neu-flat font-bold text-[#2563eb]">
                               #
                               {index + 1}
                             </div>
@@ -1546,7 +1546,7 @@ export default function Home() {
                                     }
                                   </span>
 
-                                  <span className="truncate text-sm font-bold text-[#173f2a]">
+                                  <span className="truncate text-sm font-bold text-[#142747]">
                                     {getCategoryTitle(
                                       category.name,
                                       language
@@ -1554,16 +1554,16 @@ export default function Home() {
                                   </span>
                                 </div>
 
-                                <span className="text-lg font-bold text-[#28623c]">
+                                <span className="text-lg font-bold text-[#2563eb]">
                                   {
                                     category.priority
                                   }
                                 </span>
                               </div>
 
-                              <div className="mt-2 h-2 overflow-hidden rounded-full bg-[#dfe8e0] shadow-inner">
+                              <div className="mt-2 h-2 overflow-hidden rounded-full bg-[#dce7f8] shadow-inner">
                                 <div
-                                  className="h-full rounded-full bg-[#397149] transition-all duration-1000"
+                                  className="h-full rounded-full bg-[#2563eb] transition-all duration-1000"
                                   style={{
                                     width: `${Math.max(
                                       category.priority,
@@ -1573,7 +1573,7 @@ export default function Home() {
                                 />
                               </div>
 
-                              <div className="mt-2 flex items-center justify-between text-[11px] text-[#778279]">
+                              <div className="mt-2 flex items-center justify-between text-[11px] text-[#8290a5]">
                                 <span>
                                   {
                                     category.count
@@ -1597,14 +1597,14 @@ export default function Home() {
 
               {/* EVIDENCE */}
 
-              <div className="rounded-[2rem] neu-flat shadow-[10px_10px_20px_#d2d9d1,-10px_-10px_20px_#ffffff] p-6 sm:p-8 hover:shadow-[14px_14px_28px_#cbd5cb,-14px_-14px_28px_#ffffff] hover:scale-[1.01] transition-all duration-500 ease-out">
+              <div className="rounded-[2rem] neu-flat shadow-[10px_10px_20px_#dbe4f0,-10px_-10px_20px_#ffffff] p-6 sm:p-8 hover:shadow-[14px_14px_28px_#cbd5cb,-14px_-14px_28px_#ffffff] hover:scale-[1.01] transition-all duration-500 ease-out">
                 <div className="flex items-start justify-between">
                   <div>
-                    <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#397149]">
+                    <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#2563eb]">
                       {t.evidenceCoverage}
                     </p>
 
-                    <p className="mt-2 text-sm leading-6 text-[#68736b]">
+                    <p className="mt-2 text-sm leading-6 text-[#64748b]">
                       {
                         t.evidenceCoverageDescription
                       }
@@ -1620,19 +1620,19 @@ export default function Home() {
                   <div
                     className="relative flex h-36 w-36 shrink-0 items-center justify-center rounded-full"
                     style={{
-                      background: `conic-gradient(#397149 ${evidencePercentage}%, #e1e9e2 ${evidencePercentage}% 100%)`,
+                      background: `conic-gradient(#2563eb ${evidencePercentage}%, #e1e9e2 ${evidencePercentage}% 100%)`,
                     }}
                   >
-                    <div className="flex h-28 w-28 items-center justify-center rounded-full neu-flat shadow-[4px_4px_8px_#d2d9d1,-4px_-4px_8px_#ffffff]">
+                    <div className="flex h-28 w-28 items-center justify-center rounded-full neu-flat shadow-[4px_4px_8px_#dbe4f0,-4px_-4px_8px_#ffffff]">
                       <div className="text-center">
-                        <p className="text-3xl font-bold text-[#173f2a]">
+                        <p className="text-3xl font-bold text-[#142747]">
                           {
                             evidencePercentage
                           }
                           %
                         </p>
 
-                        <p className="text-[10px] font-bold uppercase tracking-wider text-[#7b877f]">
+                        <p className="text-[10px] font-bold uppercase tracking-wider text-[#8290a5]">
                           evidence
                         </p>
                       </div>
@@ -1640,7 +1640,7 @@ export default function Home() {
                   </div>
 
                   <div>
-                    <p className="text-3xl font-bold text-[#173f2a]">
+                    <p className="text-3xl font-bold text-[#142747]">
                       <AnimatedNumber
                         value={
                           evidenceReports
@@ -1648,11 +1648,11 @@ export default function Home() {
                       />
                     </p>
 
-                    <p className="mt-1 text-sm text-[#68736b]">
+                    <p className="mt-1 text-sm text-[#64748b]">
                       {t.evidenceReports}
                     </p>
 
-                    <p className="mt-4 text-xs leading-5 text-[#7b877f]">
+                    <p className="mt-4 text-xs leading-5 text-[#8290a5]">
                       {submissions.length -
                         evidenceReports}{" "}
                       reports currently
@@ -1665,14 +1665,14 @@ export default function Home() {
 
               {/* LANGUAGE */}
 
-              <div className="rounded-[2rem] neu-flat shadow-[10px_10px_20px_#d2d9d1,-10px_-10px_20px_#ffffff] p-6 sm:p-8 hover:shadow-[14px_14px_28px_#cbd5cb,-14px_-14px_28px_#ffffff] hover:scale-[1.01] transition-all duration-500 ease-out">
+              <div className="rounded-[2rem] neu-flat shadow-[10px_10px_20px_#dbe4f0,-10px_-10px_20px_#ffffff] p-6 sm:p-8 hover:shadow-[14px_14px_28px_#cbd5cb,-14px_-14px_28px_#ffffff] hover:scale-[1.01] transition-all duration-500 ease-out">
                 <div className="flex items-start justify-between">
                   <div>
-                    <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#397149]">
+                    <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#2563eb]">
                       {t.languageInsights}
                     </p>
 
-                    <p className="mt-2 text-sm leading-6 text-[#68736b]">
+                    <p className="mt-2 text-sm leading-6 text-[#64748b]">
                       {
                         t.languageInsightsDescription
                       }
@@ -1693,14 +1693,14 @@ export default function Home() {
                         }
                       >
                         <div className="flex items-center justify-between text-sm">
-                          <span className="font-bold text-[#173f2a]">
+                          <span className="font-bold text-[#142747]">
                             {getLanguageLabel(
                               item.language,
                               language
                             )}
                           </span>
 
-                          <span className="font-bold text-[#397149]">
+                          <span className="font-bold text-[#2563eb]">
                             {
                               item.count
                             }{" "}
@@ -1714,7 +1714,7 @@ export default function Home() {
 
                         <div className="mt-2 h-3 overflow-hidden rounded-full bg-[#e0e8e1] shadow-inner">
                           <div
-                            className="h-full rounded-full bg-[#397149] transition-all duration-1000"
+                            className="h-full rounded-full bg-[#2563eb] transition-all duration-1000"
                             style={{
                               width: `${Math.max(
                                 item.percentage,
@@ -1737,18 +1737,18 @@ export default function Home() {
           LIVE PIPELINE
       ====================================================== */}
 
-      <section className="bg-[#f5f7f4]">
+      <section className="bg-[#f6f8fc]">
         <div className="mx-auto max-w-7xl px-6 py-20 lg:px-8">
           <div className="max-w-2xl">
-            <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#397149]">
+            <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#2563eb]">
               {t.decisionPipeline}
             </p>
 
-            <h2 className="mt-3 text-3xl font-semibold tracking-tight text-[#17221b] sm:text-4xl">
+            <h2 className="mt-3 text-3xl font-semibold tracking-tight text-[#14213d] sm:text-4xl">
               {t.decisionPipeline}
             </h2>
 
-            <p className="mt-4 leading-7 text-[#66736a]">
+            <p className="mt-4 leading-7 text-[#64748b]">
               {
                 t.decisionPipelineDescription
               }
@@ -1763,7 +1763,7 @@ export default function Home() {
                 (step, index) => (
                   <div
                     key={step.title}
-                    className="relative rounded-3xl neu-flat-hover p-6 shadow-[8px_8px_16px_#d2d9d1,-8px_-8px_16px_#ffffff] hover:scale-[1.03] transition-all duration-500 ease-out"
+                    className="relative rounded-3xl neu-flat-hover p-6 shadow-[8px_8px_16px_#dbe4f0,-8px_-8px_16px_#ffffff] hover:scale-[1.03] transition-all duration-500 ease-out"
                     style={{
                       animationDelay: `${index * 120}ms`,
                     }}
@@ -1772,7 +1772,7 @@ export default function Home() {
                       {step.icon}
                     </div>
 
-                    <p className="mt-5 text-sm font-bold text-[#173f2a]">
+                    <p className="mt-5 text-sm font-bold text-[#142747]">
                       {step.title}
                     </p>
 
@@ -1780,8 +1780,8 @@ export default function Home() {
                       {step.text}
                     </p>
 
-                    <div className="mt-5 flex items-center gap-2 text-[10px] font-bold uppercase tracking-wider text-[#397149]">
-                      <span className="h-2 w-2 animate-pulse rounded-full bg-[#397149]" />
+                    <div className="mt-5 flex items-center gap-2 text-[10px] font-bold uppercase tracking-wider text-[#2563eb]">
+                      <span className="h-2 w-2 animate-pulse rounded-full bg-[#2563eb]" />
                       LIVE
                     </div>
                   </div>
@@ -1798,19 +1798,19 @@ export default function Home() {
 
       <section
         id="how-it-works"
-        className="border-y border-[#dce3dc] bg-[#f5f7f4]"
+        className="border-y border-[#e2e8f0] bg-[#f6f8fc]"
       >
         <div className="mx-auto max-w-7xl px-6 py-20 lg:px-8">
           <div className="max-w-2xl">
-            <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#397149]">
+            <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#2563eb]">
               {t.fromVoice}
             </p>
 
-            <h2 className="mt-3 text-3xl font-semibold tracking-tight text-[#17221b] sm:text-4xl">
+            <h2 className="mt-3 text-3xl font-semibold tracking-tight text-[#14213d] sm:text-4xl">
               {t.sixLayers}
             </h2>
 
-            <p className="mt-4 leading-7 text-[#66736a]">
+            <p className="mt-4 leading-7 text-[#64748b]">
               {t.sixDescription}
             </p>
           </div>
@@ -1824,16 +1824,16 @@ export default function Home() {
       {/* =====================================================
           SECTION 2 — DEVELOPMENT PRIORITIES (3-Card Grid)
       ====================================================== */}
-      <section className="bg-[#f5f7f4] border-b border-[#dce3dc]">
+      <section className="bg-[#f6f8fc] border-b border-[#e2e8f0]">
         <div className="mx-auto max-w-7xl px-6 py-20 lg:px-8">
           <div className="max-w-2xl mb-12">
-            <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#397149]">
+            <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#2563eb]">
               DEVELOPMENT PRIORITIES
             </p>
-            <h2 className="mt-3 text-3xl font-semibold tracking-tight text-[#17221b] sm:text-4xl">
+            <h2 className="mt-3 text-3xl font-semibold tracking-tight text-[#14213d] sm:text-4xl">
               Transforming reports into action categories.
             </h2>
-            <p className="mt-4 leading-7 text-[#66736a]">
+            <p className="mt-4 leading-7 text-[#64748b]">
               Visualizing the key public infrastructure sectors where citizen demand demands immediate prioritization and budget optimization.
             </p>
           </div>
@@ -1843,7 +1843,7 @@ export default function Home() {
             <motion.div
               whileHover={{ y: -8 }}
               transition={{ duration: 0.3, ease: "easeOut" }}
-              className="group relative flex flex-col overflow-hidden rounded-3xl neu-flat-hover shadow-[8px_8px_16px_#d2d9d1,-8px_-8px_16px_#ffffff] hover:shadow-[12px_12px_24px_#cbd5cb,-12px_-12px_24px_#ffffff]"
+              className="group relative flex flex-col overflow-hidden rounded-3xl neu-flat-hover shadow-[8px_8px_16px_#dbe4f0,-8px_-8px_16px_#ffffff] hover:shadow-[12px_12px_24px_#cbd5cb,-12px_-12px_24px_#ffffff]"
             >
               <div className="relative h-60 w-full overflow-hidden">
                 <img
@@ -1856,15 +1856,15 @@ export default function Home() {
               </div>
               <div className="flex flex-1 flex-col justify-between p-6">
                 <div>
-                  <span className="text-xs font-bold uppercase tracking-wider text-[#397149]">Roads</span>
-                  <h3 className="mt-2 text-xl font-bold text-[#17221b]">Roads</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-[#66736a]">
+                  <span className="text-xs font-bold uppercase tracking-wider text-[#2563eb]">Roads</span>
+                  <h3 className="mt-2 text-xl font-bold text-[#14213d]">Roads</h3>
+                  <p className="mt-2 text-sm leading-relaxed text-[#64748b]">
                     Repairing potholes, expanding rural connector roads, and finishing pending arterial route maintenance.
                   </p>
                 </div>
-                <div className="mt-6 flex items-center justify-between border-t border-[#e5eae5] pt-4">
-                  <span className="text-xs text-[#7b877f]">1,284 citizen requests</span>
-                  <a href="#priorities" className="text-sm font-bold text-[#173f2a] group-hover:underline flex items-center gap-1">
+                <div className="mt-6 flex items-center justify-between border-t border-[#e2e8f0] pt-4">
+                  <span className="text-xs text-[#8290a5]">1,284 citizen requests</span>
+                  <a href="#priorities" className="text-sm font-bold text-[#142747] group-hover:underline flex items-center gap-1">
                     View Priority <span className="transition-transform group-hover:translate-x-1">→</span>
                   </a>
                 </div>
@@ -1875,7 +1875,7 @@ export default function Home() {
             <motion.div
               whileHover={{ y: -8 }}
               transition={{ duration: 0.3, ease: "easeOut" }}
-              className="group relative flex flex-col overflow-hidden rounded-3xl neu-flat-hover shadow-[8px_8px_16px_#d2d9d1,-8px_-8px_16px_#ffffff] hover:shadow-[12px_12px_24px_#cbd5cb,-12px_-12px_24px_#ffffff]"
+              className="group relative flex flex-col overflow-hidden rounded-3xl neu-flat-hover shadow-[8px_8px_16px_#dbe4f0,-8px_-8px_16px_#ffffff] hover:shadow-[12px_12px_24px_#cbd5cb,-12px_-12px_24px_#ffffff]"
             >
               <div className="relative h-60 w-full overflow-hidden">
                 <img
@@ -1888,15 +1888,15 @@ export default function Home() {
               </div>
               <div className="flex flex-1 flex-col justify-between p-6">
                 <div>
-                  <span className="text-xs font-bold uppercase tracking-wider text-[#397149]">Healthcare</span>
-                  <h3 className="mt-2 text-xl font-bold text-[#17221b]">Healthcare</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-[#66736a]">
+                  <span className="text-xs font-bold uppercase tracking-wider text-[#2563eb]">Healthcare</span>
+                  <h3 className="mt-2 text-xl font-bold text-[#14213d]">Healthcare</h3>
+                  <p className="mt-2 text-sm leading-relaxed text-[#64748b]">
                     Upgrading primary health centers, improving basic diagnostics, and ensuring direct medical supply lines.
                   </p>
                 </div>
-                <div className="mt-6 flex items-center justify-between border-t border-[#e5eae5] pt-4">
-                  <span className="text-xs text-[#7b877f]">842 citizen requests</span>
-                  <a href="#priorities" className="text-sm font-bold text-[#173f2a] group-hover:underline flex items-center gap-1">
+                <div className="mt-6 flex items-center justify-between border-t border-[#e2e8f0] pt-4">
+                  <span className="text-xs text-[#8290a5]">842 citizen requests</span>
+                  <a href="#priorities" className="text-sm font-bold text-[#142747] group-hover:underline flex items-center gap-1">
                     View Priority <span className="transition-transform group-hover:translate-x-1">→</span>
                   </a>
                 </div>
@@ -1907,7 +1907,7 @@ export default function Home() {
             <motion.div
               whileHover={{ y: -8 }}
               transition={{ duration: 0.3, ease: "easeOut" }}
-              className="group relative flex flex-col overflow-hidden rounded-3xl neu-flat-hover shadow-[8px_8px_16px_#d2d9d1,-8px_-8px_16px_#ffffff] hover:shadow-[12px_12px_24px_#cbd5cb,-12px_-12px_24px_#ffffff]"
+              className="group relative flex flex-col overflow-hidden rounded-3xl neu-flat-hover shadow-[8px_8px_16px_#dbe4f0,-8px_-8px_16px_#ffffff] hover:shadow-[12px_12px_24px_#cbd5cb,-12px_-12px_24px_#ffffff]"
             >
               <div className="relative h-60 w-full overflow-hidden">
                 <img
@@ -1920,15 +1920,15 @@ export default function Home() {
               </div>
               <div className="flex flex-1 flex-col justify-between p-6">
                 <div>
-                  <span className="text-xs font-bold uppercase tracking-wider text-[#397149]">Education</span>
-                  <h3 className="mt-2 text-xl font-bold text-[#17221b]">Education</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-[#66736a]">
+                  <span className="text-xs font-bold uppercase tracking-wider text-[#2563eb]">Education</span>
+                  <h3 className="mt-2 text-xl font-bold text-[#14213d]">Education</h3>
+                  <p className="mt-2 text-sm leading-relaxed text-[#64748b]">
                     Rehabilitating classroom infrastructure, supplying modern learning aids, and repairing school sanitation blocks.
                   </p>
                 </div>
-                <div className="mt-6 flex items-center justify-between border-t border-[#e5eae5] pt-4">
-                  <span className="text-xs text-[#7b877f]">915 citizen requests</span>
-                  <a href="#priorities" className="text-sm font-bold text-[#173f2a] group-hover:underline flex items-center gap-1">
+                <div className="mt-6 flex items-center justify-between border-t border-[#e2e8f0] pt-4">
+                  <span className="text-xs text-[#8290a5]">915 citizen requests</span>
+                  <a href="#priorities" className="text-sm font-bold text-[#142747] group-hover:underline flex items-center gap-1">
                     View Priority <span className="transition-transform group-hover:translate-x-1">→</span>
                   </a>
                 </div>
@@ -1950,23 +1950,23 @@ export default function Home() {
 
       <section
         id="priorities"
-        className="bg-[#f5f7f4]"
+        className="bg-[#f6f8fc]"
       >
         <div className="mx-auto max-w-7xl px-6 py-20 lg:px-8">
           <div className="flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
             <div>
-              <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#397149]">
+              <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#2563eb]">
                 {t.priorityRanking}
               </p>
 
-              <h2 className="mt-3 text-3xl font-semibold tracking-tight text-[#17221b] sm:text-4xl">
+              <h2 className="mt-3 text-3xl font-semibold tracking-tight text-[#14213d] sm:text-4xl">
                 {t.whatSystem}
               </h2>
             </div>
 
             <a
               href="/dashboard"
-              className="text-sm font-bold text-[#397149] hover:underline"
+              className="text-sm font-bold text-[#2563eb] hover:underline"
             >
               {language === "en"
                 ? "Open full dashboard →"
@@ -1982,7 +1982,7 @@ export default function Home() {
                 🎯
               </div>
 
-              <p className="mt-4 font-bold text-[#173f2a]">
+              <p className="mt-4 font-bold text-[#142747]">
                 {t.noDataYet}
               </p>
             </div>
@@ -1994,7 +1994,7 @@ export default function Home() {
                   (item, index) => (
                     <div
                       key={item.name}
-                      className="rounded-3xl neu-flat-hover p-6 shadow-[8px_8px_16px_#d2d9d1,-8px_-8px_16px_#ffffff] hover:scale-[1.03] transition-all duration-500 ease-out"
+                      className="rounded-3xl neu-flat-hover p-6 shadow-[8px_8px_16px_#dbe4f0,-8px_-8px_16px_#ffffff] hover:scale-[1.03] transition-all duration-500 ease-out"
                     >
                       <div className="flex items-start justify-between">
                         <div className="flex h-12 w-12 items-center justify-center rounded-2xl neu-inset text-xl">
@@ -2014,7 +2014,7 @@ export default function Home() {
 
                       <div className="mt-6 flex items-end justify-between">
                         <div>
-                          <h3 className="text-xl font-bold text-[#17221b]">
+                          <h3 className="text-xl font-bold text-[#14213d]">
                             {getCategoryTitle(
                               item.name,
                               language
@@ -2028,7 +2028,7 @@ export default function Home() {
                         </div>
 
                         <div className="text-right">
-                          <span className="text-3xl font-bold text-[#28623c]">
+                          <span className="text-3xl font-bold text-[#2563eb]">
                             {
                               item.priority
                             }
@@ -2042,7 +2042,7 @@ export default function Home() {
 
                       <div className="mt-5 h-2 rounded-full bg-[#e8ede8] shadow-inner">
                         <div
-                          className="h-full rounded-full bg-[#397149] transition-all duration-1000"
+                          className="h-full rounded-full bg-[#2563eb] transition-all duration-1000"
                           style={{
                             width: `${Math.max(
                               item.priority,
@@ -2079,16 +2079,16 @@ export default function Home() {
           DATA INTEGRITY NOTICE
       ====================================================== */}
 
-      <section className="bg-[#f5f7f4]">
+      <section className="bg-[#f6f8fc]">
         <div className="mx-auto max-w-7xl px-6 py-16 lg:px-8">
-          <div className="rounded-[2rem] neu-flat shadow-[10px_10px_20px_#d2d9d1,-10px_-10px_20px_#ffffff] p-7 sm:p-9 hover:scale-[1.01] transition-all duration-500 ease-out">
+          <div className="rounded-[2rem] neu-flat shadow-[10px_10px_20px_#dbe4f0,-10px_-10px_20px_#ffffff] p-7 sm:p-9 hover:scale-[1.01] transition-all duration-500 ease-out">
             <div className="flex flex-col gap-6 sm:flex-row sm:items-start">
               <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl neu-button-primary text-xl text-white shadow-none">
                 🛡️
               </div>
 
               <div className="flex-1">
-                <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#397149]">
+                <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#2563eb]">
                   {language === "en"
                     ? "DATA INTEGRITY"
                     : language === "hi"
@@ -2096,7 +2096,7 @@ export default function Home() {
                       : "ତଥ୍ୟ ବିଶ୍ୱସନୀୟତା"}
                 </p>
 
-                <h2 className="mt-2 text-2xl font-bold text-[#173f2a]">
+                <h2 className="mt-2 text-2xl font-bold text-[#142747]">
                   {language === "en"
                     ? "No fabricated intelligence"
                     : language === "hi"
@@ -2104,7 +2104,7 @@ export default function Home() {
                       : "କୌଣସି ନକଲି ତଥ୍ୟ ନାହିଁ"}
                 </h2>
 
-                <p className="mt-3 max-w-3xl text-sm leading-7 text-[#66736a]">
+                <p className="mt-3 max-w-3xl text-sm leading-7 text-[#64748b]">
                   {language === "en"
                     ? "Every number shown on this page is calculated from the citizen submissions currently available to the application. Metrics that require an external dataset are intentionally not displayed."
                     : language === "hi"
@@ -2114,31 +2114,31 @@ export default function Home() {
 
                 <div className="mt-5 grid gap-3 sm:grid-cols-3">
                   <div className="rounded-2xl neu-inset p-4 hover:scale-[1.01] transition-all duration-300">
-                    <p className="text-xs font-bold text-[#397149]">
+                    <p className="text-xs font-bold text-[#2563eb]">
                       {t.locationVerified}
                     </p>
 
-                    <p className="mt-2 text-xs leading-5 text-[#66736a]">
+                    <p className="mt-2 text-xs leading-5 text-[#64748b]">
                       {t.locationVerifiedText}
                     </p>
                   </div>
 
                   <div className="rounded-2xl neu-inset p-4 hover:scale-[1.01] transition-all duration-300">
-                    <p className="text-xs font-bold text-[#397149]">
+                    <p className="text-xs font-bold text-[#2563eb]">
                       {t.evidenceFirst}
                     </p>
 
-                    <p className="mt-2 text-xs leading-5 text-[#66736a]">
+                    <p className="mt-2 text-xs leading-5 text-[#64748b]">
                       {t.evidenceFirstText}
                     </p>
                   </div>
 
                   <div className="rounded-2xl neu-inset p-4 hover:scale-[1.01] transition-all duration-300">
-                    <p className="text-xs font-bold text-[#397149]">
+                    <p className="text-xs font-bold text-[#2563eb]">
                       {t.noBudgetData}
                     </p>
 
-                    <p className="mt-2 text-xs leading-5 text-[#66736a]">
+                    <p className="mt-2 text-xs leading-5 text-[#64748b]">
                       {t.noBudgetDataText}
                     </p>
                   </div>
@@ -2155,7 +2155,7 @@ export default function Home() {
 
       <section
         id="about"
-        className="bg-[#173f2a] text-white"
+        className="bg-[#142747] text-white"
       >
         <div className="mx-auto grid max-w-7xl gap-12 px-6 py-20 lg:grid-cols-2 lg:px-8 lg:py-24">
           <div>
