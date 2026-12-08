@@ -230,22 +230,22 @@ function LoginContent() {
   };
 
   return (
-    <main className="min-h-screen bg-[#f6f8fc] text-[#14213d] flex items-center justify-center p-6 relative overflow-hidden">
-      {/* Decorative Neumorphic Background Elements */}
-      <div className="absolute top-12 left-12 w-32 h-32 rounded-full bg-[#f6f8fc] shadow-[10px_10px_20px_#d2d7d1,-10px_-10px_20px_#ffffff] opacity-40 pointer-events-none" />
-      <div className="absolute bottom-12 right-12 w-48 h-48 rounded-full bg-[#f6f8fc] shadow-[inset_10px_10px_20px_#d2d7d1,inset_-10px_-10px_20px_#ffffff] opacity-40 pointer-events-none" />
+    <main className="min-h-screen bg-slate-50 text-slate-900 flex items-center justify-center px-4 py-10 sm:px-6 relative overflow-hidden">
+      {/* Subtle background accents */}
+      <div className="absolute -top-24 -left-20 w-72 h-72 rounded-full bg-blue-100/60 blur-3xl pointer-events-none" />
+      <div className="absolute -bottom-24 -right-20 w-80 h-80 rounded-full bg-indigo-100/60 blur-3xl pointer-events-none" />
 
-      <div className="relative w-full max-w-md bg-[#f6f8fc] rounded-[36px] p-8 sm:p-10 shadow-[16px_16px_32px_#d2d7d1,-16px_-16px_32px_#ffffff] transition-all duration-300">
+      <div className="relative w-full max-w-md rounded-3xl border border-slate-200/80 bg-white p-6 shadow-xl shadow-slate-200/70 sm:p-9 transition-all duration-300">
         
         {/* Logo and Header */}
         <div className="text-center mb-8">
-          <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-[#f6f8fc] shadow-[6px_6px_12px_#d2d7d1,-6px_-6px_12px_#ffffff] text-2xl font-extrabold text-[#142747] mb-5 mx-auto">
+          <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-blue-700 to-indigo-700 text-2xl font-extrabold text-white mb-5 mx-auto shadow-lg shadow-blue-900/20">
             P
           </div>
-          <h2 className="text-xl font-extrabold tracking-[0.18em] uppercase text-[#142747]">
+          <h2 className="text-xl font-extrabold tracking-tight text-slate-900">
             People&apos;s Priorities
           </h2>
-          <p className="text-xs text-[#64748b] font-bold tracking-wider mt-1.5">
+          <p className="text-sm text-slate-500 font-medium tracking-wide mt-1.5">
             Admin Auth Panel
           </p>
         </div>
@@ -267,7 +267,7 @@ function LoginContent() {
         {!showOtpScreen ? (
           <div>
             {/* Neumorphic Tab Toggle */}
-            <div className="flex bg-[#f6f8fc] rounded-full p-2.5 shadow-[inset_4px_4px_8px_#d2d7d1,inset_-4px_-4px_8px_#ffffff] mb-8">
+            <div className="grid grid-cols-2 gap-1 rounded-xl bg-slate-100 p-1.5 mb-8">
               <button
                 type="button"
                 onClick={() => {
@@ -275,10 +275,10 @@ function LoginContent() {
                   setError("");
                   setSuccessMessage("");
                 }}
-                className={`flex-1 text-xs font-extrabold py-3 rounded-full transition-all duration-300 ${
+                className={`flex-1 text-sm font-semibold py-3 rounded-lg transition-all duration-200 ${
                   activeTab === "signin"
-                    ? "bg-[#f6f8fc] text-[#142747] shadow-[4px_4px_8px_#d2d7d1,-4px_-4px_8px_#ffffff] hover:shadow-[4px_4px_8px_#d2d7d1,-4px_-4px_8px_#ffffff,0_0_16px_rgba(34,197,94,0.45)]"
-                    : "text-[#64748b] hover:text-[#22c55e] hover:bg-[#eafaea]/60 hover:shadow-[inset_2px_2px_4px_#d2d7d1,inset_-2px_-2px_4px_#ffffff]"
+                    ? "bg-white text-blue-800 shadow-sm ring-1 ring-slate-200"
+                    : "text-slate-500 hover:text-slate-900 hover:bg-white/70"
                 }`}
               >
                 Admin Login
@@ -303,7 +303,7 @@ function LoginContent() {
             <form onSubmit={handleSubmit} className="space-y-6">
               {/* Email Field */}
               <div>
-                <label className="block text-xs font-extrabold text-[#52627a] uppercase tracking-wider mb-2.5">
+                <label className="block text-xs font-extrabold text-slate-600 uppercase tracking-wider mb-2.5">
                   Official Email ID
                 </label>
                 <input
@@ -313,7 +313,7 @@ function LoginContent() {
                   placeholder="name@example.com"
                   required
                   disabled={isPending}
-                  className="w-full px-5 py-3.5 rounded-2xl bg-[#f6f8fc] text-sm text-[#14213d] placeholder-[#8ea093]/70 border border-transparent hover:border-[#22c55e] hover:shadow-[inset_4px_4px_8px_#d2d7d1,inset_-4px_-4px_8px_#ffffff,0_0_16px_rgba(34,197,94,0.45)] focus:border-[#22c55e] focus:shadow-[inset_6px_6px_10px_#cbd0ca,inset_-6px_-6px_10px_#ffffff,0_0_16px_rgba(34,197,94,0.45)] outline-none shadow-[inset_4px_4px_8px_#d2d7d1,inset_-4px_-4px_8px_#ffffff] transition-all duration-300 focus:ring-1 focus:ring-[#22c55e]/25 disabled:opacity-60"
+                  className="w-full px-5 py-3.5 rounded-2xl bg-white text-sm text-slate-900 placeholder-slate-400 border border-slate-300 hover:border-blue-400 focus:border-blue-600 outline-none shadow-sm transition-all duration-200 focus:ring-4 focus:ring-blue-100 disabled:opacity-60"
                 />
               </div>
 
@@ -330,7 +330,7 @@ function LoginContent() {
                     placeholder="••••••••"
                     required
                     disabled={isPending}
-                    className="w-full pl-5 pr-12 py-3.5 rounded-2xl bg-[#f6f8fc] text-sm text-[#14213d] placeholder-[#8ea093]/70 border border-transparent hover:border-[#22c55e] hover:shadow-[inset_4px_4px_8px_#d2d7d1,inset_-4px_-4px_8px_#ffffff,0_0_16px_rgba(34,197,94,0.45)] focus:border-[#22c55e] focus:shadow-[inset_6px_6px_10px_#cbd0ca,inset_-6px_-6px_10px_#ffffff,0_0_16px_rgba(34,197,94,0.45)] outline-none shadow-[inset_4px_4px_8px_#d2d7d1,inset_-4px_-4px_8px_#ffffff] transition-all duration-300 focus:ring-1 focus:ring-[#22c55e]/25 disabled:opacity-60"
+                    className="w-full pl-5 pr-12 py-3.5 rounded-2xl bg-white text-sm text-slate-900 placeholder-slate-400 border border-slate-300 hover:border-blue-400 focus:border-blue-600 outline-none shadow-sm transition-all duration-200 focus:ring-4 focus:ring-blue-100 disabled:opacity-60"
                   />
                   <button
                     type="button"
@@ -355,7 +355,7 @@ function LoginContent() {
               </div>
 
               {/* Remember Me & Forgot Password */}
-              <div className="flex items-center justify-between text-xs font-bold text-[#64748b] px-1">
+              <div className="flex items-center justify-between text-xs font-medium text-slate-600 px-1">
                 <label className="flex items-center gap-2.5 cursor-pointer select-none">
                   <input
                     type="checkbox"
@@ -386,7 +386,7 @@ function LoginContent() {
               <button
                 type="submit"
                 disabled={isPending}
-                className="w-full rounded-full py-4 text-[#142747] bg-[#f6f8fc] shadow-[6px_6px_12px_#d2d7d1,-6px_-6px_12px_#ffffff] transition-all duration-300 hover:shadow-[4px_4px_8px_#d2d7d1,-4px_-4px_8px_#ffffff] active:shadow-[inset_4px_4px_8px_#d2d7d1,inset_-4px_-4px_8px_#ffffff] hover:text-[#1c4d33] disabled:opacity-60 disabled:pointer-events-none flex items-center justify-center gap-2 text-sm font-extrabold"
+                className="w-full rounded-xl py-4 text-white bg-blue-700 shadow-lg shadow-blue-900/15 transition-all duration-200 hover:bg-blue-800 active:scale-[0.99] disabled:opacity-60 disabled:pointer-events-none flex items-center justify-center gap-2 text-sm font-semibold"
               >
                 {isPending ? (
                   <>
@@ -405,7 +405,7 @@ function LoginContent() {
             </form>
 
             {/* Alternating tab footer links */}
-            <div className="mt-8 text-center text-xs font-bold text-[#64748b]">
+            <div className="mt-8 text-center text-sm font-medium text-slate-500">
               {activeTab === "signin" ? (
                 <p>
                   Don&apos;t have an account?{" "}
@@ -435,8 +435,8 @@ function LoginContent() {
           // ==========================================
           <div className="space-y-8">
             <div className="text-center">
-              <h3 className="text-lg font-bold text-[#14213d]">Verify your email</h3>
-              <p className="text-xs text-[#64748b] mt-2 leading-relaxed">
+              <h3 className="text-lg font-bold text-slate-900">Verify your email</h3>
+              <p className="text-sm text-slate-500 mt-2 leading-relaxed">
                 We sent a 6-digit verification code to <span className="font-extrabold text-[#142747]">{email}</span>.
               </p>
             </div>
@@ -455,7 +455,7 @@ function LoginContent() {
                   onChange={(e) => handleOtpChange(idx, e.target.value)}
                   onKeyDown={(e) => handleOtpKeyDown(idx, e)}
                   disabled={isPending}
-                  className="w-12 h-14 bg-[#f6f8fc] rounded-2xl text-center text-xl font-extrabold text-[#142747] border border-transparent hover:border-[#22c55e] hover:shadow-[inset_4px_4px_8px_#d2d7d1,inset_-4px_-4px_8px_#ffffff,0_0_16px_rgba(34,197,94,0.45)] focus:border-[#22c55e] focus:shadow-[inset_6px_6px_10px_#cbd0ca,inset_-6px_-6px_10px_#ffffff,0_0_16px_rgba(34,197,94,0.45)] outline-none shadow-[inset_4px_4px_8px_#d2d7d1,inset_-4px_-4px_8px_#ffffff] transition-all duration-300 disabled:opacity-50"
+                  className="h-14 min-w-0 flex-1 rounded-xl border border-slate-300 bg-white text-center text-xl font-bold text-slate-900 shadow-sm outline-none transition focus:border-blue-600 focus:ring-4 focus:ring-blue-100 disabled:opacity-50"
                 />
               ))}
             </div>
@@ -498,7 +498,7 @@ function LoginContent() {
                 setError("");
                 setSuccessMessage("");
               }}
-              className="w-full text-center text-xs font-bold text-[#52627a] hover:text-[#14213d] transition py-2"
+              className="w-full text-center text-sm font-semibold text-slate-500 hover:text-slate-900 transition py-2"
             >
               ← Back to Login / Register
             </button>
@@ -512,10 +512,10 @@ function LoginContent() {
 export default function LoginPage() {
   return (
     <Suspense fallback={
-      <div className="min-h-screen bg-[#f6f8fc] flex items-center justify-center">
+      <div className="min-h-screen bg-slate-50 flex items-center justify-center">
         <div className="text-center">
-          <div className="animate-spin rounded-full h-10 w-10 border-b-2 border-[#142747] mx-auto animate-pulse"></div>
-          <p className="mt-4 text-sm text-[#52627a] font-bold">Loading...</p>
+          <div className="animate-spin rounded-full h-10 w-10 border-b-2 border-blue-700 mx-auto"></div>
+          <p className="mt-4 text-sm text-slate-600 font-medium">Loading...</p>
         </div>
       </div>
     }>
