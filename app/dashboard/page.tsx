@@ -524,29 +524,29 @@ export default function DashboardPage() {
 
   if (!isAuthorized) {
     return (
-      <div className="min-h-screen bg-[#f5f7f4] flex items-center justify-center">
+      <div className="min-h-screen bg-[#f6f8fc] flex items-center justify-center">
         <div className="text-center">
-          <div className="animate-spin rounded-full h-10 w-10 border-b-2 border-[#173f2a] mx-auto animate-pulse"></div>
-          <p className="mt-4 text-sm text-[#536058] font-bold">Verifying authorization...</p>
+          <div className="animate-spin rounded-full h-10 w-10 border-b-2 border-[#142747] mx-auto animate-pulse"></div>
+          <p className="mt-4 text-sm text-[#52627a] font-bold">Verifying authorization...</p>
         </div>
       </div>
     );
   }
 
   return (
-    <main className="min-h-screen bg-[#f5f7f4] text-[#17221b]">
+    <main className="min-h-screen bg-[#f6f8fc] text-[#14213d]">
 
       {/* =====================================================
           HEADER
           ===================================================== */}
 
-      <header className="border-b border-[#dce3dc] bg-white">
+      <header className="border-b border-[#e2e8f0] bg-white">
 
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-6 py-5">
 
           <a
             href="/"
-            className="text-sm font-bold tracking-[0.18em] text-[#173f2a]"
+            className="text-sm font-bold tracking-[0.18em] text-[#142747]"
           >
             PEOPLE'S PRIORITIES
           </a>
@@ -555,21 +555,21 @@ export default function DashboardPage() {
 
             <a
               href="/citizen"
-              className="rounded-full border border-[#397149] bg-white px-4 py-2 text-xs font-bold text-[#397149] transition hover:bg-[#f0f8f1]"
+              className="rounded-full border border-[#2563eb] bg-white px-4 py-2 text-xs font-bold text-[#2563eb] transition hover:bg-[#f0f8f1]"
             >
               + Share a Need
             </a>
 
             <a
               href="/track"
-              className="rounded-full border border-[#397149] bg-white px-4 py-2 text-xs font-bold text-[#397149] transition hover:bg-[#f0f8f1]"
+              className="rounded-full border border-[#2563eb] bg-white px-4 py-2 text-xs font-bold text-[#2563eb] transition hover:bg-[#f0f8f1]"
             >
               🔎 Track
             </a>
 
             <a
               href="/admin"
-              className="rounded-full bg-[#173f2a] px-4 py-2 text-xs font-bold text-white shadow-sm transition hover:bg-[#0f2f1e]"
+              className="rounded-full bg-[#142747] px-4 py-2 text-xs font-bold text-white shadow-sm transition hover:bg-[#0f2f1e]"
             >
               🛠 Admin
             </a>
@@ -578,7 +578,7 @@ export default function DashboardPage() {
               onClick={
                 refreshDashboard
               }
-              className="rounded-full border border-[#cbd8cd] bg-white px-4 py-2 text-xs font-bold text-[#397149] transition hover:bg-[#f0f8f1]"
+              className="rounded-full border border-[#cbd8cd] bg-white px-4 py-2 text-xs font-bold text-[#2563eb] transition hover:bg-[#f0f8f1]"
             >
               ↻ Refresh
             </button>
@@ -611,15 +611,15 @@ export default function DashboardPage() {
 
           <div>
 
-            <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#397149]">
+            <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#2563eb]">
               Community Intelligence
             </p>
 
-            <h1 className="mt-3 text-3xl font-bold text-[#173f2a] sm:text-4xl">
+            <h1 className="mt-3 text-3xl font-bold text-[#142747] sm:text-4xl">
               People's Priorities Dashboard
             </h1>
 
-            <p className="mt-3 max-w-2xl text-sm leading-7 text-[#66736a]">
+            <p className="mt-3 max-w-2xl text-sm leading-7 text-[#64748b]">
               Transforming citizen voices
               from across India into
               transparent, evidence-based
@@ -630,11 +630,11 @@ export default function DashboardPage() {
 
           <div className="rounded-2xl border border-[#cfe0d1] bg-white px-5 py-4">
 
-            <p className="text-xs font-bold text-[#66736a]">
+            <p className="text-xs font-bold text-[#64748b]">
               DATA SOURCE
             </p>
 
-            <p className="mt-1 text-sm font-bold text-[#397149]">
+            <p className="mt-1 text-sm font-bold text-[#2563eb]">
               🇮🇳 India-wide Citizen
               Submissions
             </p>
@@ -651,15 +651,15 @@ export default function DashboardPage() {
 
           <div className="rounded-2xl border border-[#d9e2da] bg-white p-5 shadow-sm">
 
-            <p className="text-xs font-bold uppercase tracking-wider text-[#66736a]">
+            <p className="text-xs font-bold uppercase tracking-wider text-[#64748b]">
               Total Needs
             </p>
 
-            <p className="mt-3 text-4xl font-bold text-[#173f2a]">
+            <p className="mt-3 text-4xl font-bold text-[#142747]">
               {submissions.length}
             </p>
 
-            <p className="mt-2 text-xs text-[#66736a]">
+            <p className="mt-2 text-xs text-[#64748b]">
               Citizen submissions
             </p>
 
@@ -667,15 +667,15 @@ export default function DashboardPage() {
 
           <div className="rounded-2xl border border-[#d9e2da] bg-white p-5 shadow-sm">
 
-            <p className="text-xs font-bold uppercase tracking-wider text-[#66736a]">
+            <p className="text-xs font-bold uppercase tracking-wider text-[#64748b]">
               Issue Types
             </p>
 
-            <p className="mt-3 text-4xl font-bold text-[#173f2a]">
+            <p className="mt-3 text-4xl font-bold text-[#142747]">
               {categories.length}
             </p>
 
-            <p className="mt-2 text-xs text-[#66736a]">
+            <p className="mt-2 text-xs text-[#64748b]">
               Automatically classified
             </p>
 
@@ -683,15 +683,15 @@ export default function DashboardPage() {
 
           <div className="rounded-2xl border border-[#d9e2da] bg-white p-5 shadow-sm">
 
-            <p className="text-xs font-bold uppercase tracking-wider text-[#66736a]">
+            <p className="text-xs font-bold uppercase tracking-wider text-[#64748b]">
               Locations
             </p>
 
-            <p className="mt-3 text-4xl font-bold text-[#173f2a]">
+            <p className="mt-3 text-4xl font-bold text-[#142747]">
               {locations.length}
             </p>
 
-            <p className="mt-2 text-xs text-[#66736a]">
+            <p className="mt-2 text-xs text-[#64748b]">
               Districts / areas represented
             </p>
 
@@ -699,18 +699,18 @@ export default function DashboardPage() {
 
           <div className="rounded-2xl border border-[#d9e2da] bg-white p-5 shadow-sm">
 
-            <p className="text-xs font-bold uppercase tracking-wider text-[#66736a]">
+            <p className="text-xs font-bold uppercase tracking-wider text-[#64748b]">
               Highest Priority
             </p>
 
-            <p className="mt-3 text-xl font-bold text-[#397149]">
+            <p className="mt-3 text-xl font-bold text-[#2563eb]">
               {categories[0]
                 ? `${categories[0].icon} ${categories[0].name}`
                 : "No data"}
             </p>
 
             {categories[0] && (
-              <p className="mt-2 text-xs font-bold text-[#397149]">
+              <p className="mt-2 text-xs font-bold text-[#2563eb]">
                 {categories[0].priority}
                 /100
               </p>
@@ -732,11 +732,11 @@ export default function DashboardPage() {
               📊
             </div>
 
-            <h2 className="mt-5 text-2xl font-bold text-[#173f2a]">
+            <h2 className="mt-5 text-2xl font-bold text-[#142747]">
               No community data yet
             </h2>
 
-            <p className="mx-auto mt-3 max-w-md text-sm leading-6 text-[#66736a]">
+            <p className="mx-auto mt-3 max-w-md text-sm leading-6 text-[#64748b]">
               Submit community needs
               from the citizen portal and
               this dashboard will
@@ -746,7 +746,7 @@ export default function DashboardPage() {
 
             <a
               href="/citizen"
-              className="mt-6 inline-block rounded-xl bg-[#173f2a] px-6 py-3 text-sm font-bold text-white"
+              className="mt-6 inline-block rounded-xl bg-[#142747] px-6 py-3 text-sm font-bold text-white"
             >
               Share a Need
             </a>
@@ -767,15 +767,15 @@ export default function DashboardPage() {
 
                 <div>
 
-                  <p className="text-xs font-bold uppercase tracking-wider text-[#397149]">
+                  <p className="text-xs font-bold uppercase tracking-wider text-[#2563eb]">
                     Multilingual Issue Intelligence
                   </p>
 
-                  <h2 className="mt-2 text-2xl font-bold text-[#173f2a]">
+                  <h2 className="mt-2 text-2xl font-bold text-[#142747]">
                     Citizen problems are automatically classified
                   </h2>
 
-                  <p className="mt-2 max-w-2xl text-sm leading-6 text-[#66736a]">
+                  <p className="mt-2 max-w-2xl text-sm leading-6 text-[#64748b]">
                     English, हिन्दी and
                     ଓଡ଼ିଆ complaints are
                     analysed using the same
@@ -784,7 +784,7 @@ export default function DashboardPage() {
 
                 </div>
 
-                <div className="rounded-xl bg-[#f0f8f1] px-4 py-3 text-xs font-bold text-[#397149]">
+                <div className="rounded-xl bg-[#f0f8f1] px-4 py-3 text-xs font-bold text-[#2563eb]">
                   🇮🇳 India-wide
                 </div>
 
@@ -798,11 +798,11 @@ export default function DashboardPage() {
                     🇬🇧
                   </p>
 
-                  <p className="mt-3 text-sm font-bold text-[#173f2a]">
+                  <p className="mt-3 text-sm font-bold text-[#142747]">
                     English
                   </p>
 
-                  <p className="mt-1 text-xs text-[#66736a]">
+                  <p className="mt-1 text-xs text-[#64748b]">
                     Roads, water,
                     electricity and more.
                   </p>
@@ -815,11 +815,11 @@ export default function DashboardPage() {
                     हिन्दी
                   </p>
 
-                  <p className="mt-3 text-sm font-bold text-[#173f2a]">
+                  <p className="mt-3 text-sm font-bold text-[#142747]">
                     Hindi
                   </p>
 
-                  <p className="mt-1 text-xs text-[#66736a]">
+                  <p className="mt-1 text-xs text-[#64748b]">
                     हिन्दी complaints are
                     classified automatically.
                   </p>
@@ -832,11 +832,11 @@ export default function DashboardPage() {
                     ଓଡ଼ିଆ
                   </p>
 
-                  <p className="mt-3 text-sm font-bold text-[#173f2a]">
+                  <p className="mt-3 text-sm font-bold text-[#142747]">
                     Odia
                   </p>
 
-                  <p className="mt-1 text-xs text-[#66736a]">
+                  <p className="mt-1 text-xs text-[#64748b]">
                     ଓଡ଼ିଆ complaints are
                     classified automatically.
                   </p>
@@ -857,17 +857,17 @@ export default function DashboardPage() {
 
                 <div>
 
-                  <p className="text-xs font-bold uppercase tracking-wider text-[#397149]">
+                  <p className="text-xs font-bold uppercase tracking-wider text-[#2563eb]">
                     Explainable Priority Engine
                   </p>
 
-                  <h2 className="mt-2 text-2xl font-bold text-[#173f2a]">
+                  <h2 className="mt-2 text-2xl font-bold text-[#142747]">
                     What should be prioritised?
                   </h2>
 
                 </div>
 
-                <p className="text-xs text-[#66736a]">
+                <p className="text-xs text-[#64748b]">
                   Score = frequency +
                   severity + location +
                   evidence + recency
@@ -895,7 +895,7 @@ export default function DashboardPage() {
                       className={`w-full rounded-2xl border p-5 text-left transition ${
                         selectedCategory ===
                         category.name
-                          ? "border-[#397149] bg-[#f0f8f1]"
+                          ? "border-[#2563eb] bg-[#f0f8f1]"
                           : "border-[#e1e8e2] bg-[#f8faf8] hover:bg-[#f0f8f1]"
                       }`}
                     >
@@ -914,18 +914,18 @@ export default function DashboardPage() {
 
                             <div className="flex flex-wrap items-center gap-3">
 
-                              <span className="text-xs font-bold text-[#397149]">
+                              <span className="text-xs font-bold text-[#2563eb]">
                                 #{index +
                                   1}
                               </span>
 
-                              <span className="text-base font-bold text-[#173f2a]">
+                              <span className="text-base font-bold text-[#142747]">
                                 {
                                   category.name
                                 }
                               </span>
 
-                              <span className="rounded-full bg-white px-2.5 py-1 text-[10px] font-bold text-[#397149]">
+                              <span className="rounded-full bg-white px-2.5 py-1 text-[10px] font-bold text-[#2563eb]">
                                 {
                                   category.count
                                 }{" "}
@@ -944,11 +944,11 @@ export default function DashboardPage() {
 
                             </div>
 
-                            <span className="text-2xl font-bold text-[#173f2a]">
+                            <span className="text-2xl font-bold text-[#142747]">
                               {
                                 category.priority
                               }
-                              <span className="text-xs text-[#66736a]">
+                              <span className="text-xs text-[#64748b]">
                                 /100
                               </span>
                             </span>
@@ -958,7 +958,7 @@ export default function DashboardPage() {
                           <div className="mt-3 h-3 overflow-hidden rounded-full bg-[#dce6de]">
 
                             <div
-                              className="h-full rounded-full bg-[#397149] transition-all"
+                              className="h-full rounded-full bg-[#2563eb] transition-all"
                               style={{
                                 width: `${Math.max(
                                   category.priority,
@@ -969,7 +969,7 @@ export default function DashboardPage() {
 
                           </div>
 
-                          <div className="mt-3 grid grid-cols-2 gap-2 text-xs text-[#66736a] sm:grid-cols-5">
+                          <div className="mt-3 grid grid-cols-2 gap-2 text-xs text-[#64748b] sm:grid-cols-5">
 
                             <span>
                               Frequency{" "}
@@ -1034,7 +1034,7 @@ export default function DashboardPage() {
 
                       <div className="mt-4 rounded-xl bg-white p-4">
 
-                        <p className="text-xs font-bold uppercase tracking-wider text-[#397149]">
+                        <p className="text-xs font-bold uppercase tracking-wider text-[#2563eb]">
                           Why this score?
                         </p>
 
@@ -1046,7 +1046,7 @@ export default function DashboardPage() {
                                 key={
                                   reason
                                 }
-                                className="text-xs leading-5 text-[#66736a]"
+                                className="text-xs leading-5 text-[#64748b]"
                               >
                                 ✓{" "}
                                 {
@@ -1079,15 +1079,15 @@ export default function DashboardPage() {
 
               <div className="rounded-3xl border border-[#d9e2da] bg-white p-6 shadow-sm sm:p-8">
 
-                <p className="text-xs font-bold uppercase tracking-wider text-[#397149]">
+                <p className="text-xs font-bold uppercase tracking-wider text-[#2563eb]">
                   India-wide Location Analysis
                 </p>
 
-                <h2 className="mt-2 text-2xl font-bold text-[#173f2a]">
+                <h2 className="mt-2 text-2xl font-bold text-[#142747]">
                   Community hotspots
                 </h2>
 
-                <p className="mt-2 text-sm text-[#66736a]">
+                <p className="mt-2 text-sm text-[#64748b]">
                   Areas with the highest
                   concentration of
                   reported needs.
@@ -1124,12 +1124,12 @@ export default function DashboardPage() {
 
                               <div className="flex items-center gap-3">
 
-                                <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#e9f4ea] text-xs font-bold text-[#397149]">
+                                <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#eaf1ff] text-xs font-bold text-[#2563eb]">
                                   {index +
                                     1}
                                 </span>
 
-                                <span className="text-sm font-bold text-[#173f2a]">
+                                <span className="text-sm font-bold text-[#142747]">
                                   📍{" "}
                                   {
                                     location.name
@@ -1138,7 +1138,7 @@ export default function DashboardPage() {
 
                               </div>
 
-                              <span className="text-sm font-bold text-[#397149]">
+                              <span className="text-sm font-bold text-[#2563eb]">
                                 {
                                   location.count
                                 }
@@ -1149,7 +1149,7 @@ export default function DashboardPage() {
                             <div className="mt-3 h-2 overflow-hidden rounded-full bg-[#dce6de]">
 
                               <div
-                                className="h-full rounded-full bg-[#397149]"
+                                className="h-full rounded-full bg-[#2563eb]"
                                 style={{
                                   width: `${Math.max(
                                     percentage,
@@ -1160,7 +1160,7 @@ export default function DashboardPage() {
 
                             </div>
 
-                            <p className="mt-2 text-xs text-[#66736a]">
+                            <p className="mt-2 text-xs text-[#64748b]">
                               {
                                 percentage
                               }
@@ -1179,7 +1179,7 @@ export default function DashboardPage() {
 
               {/* TOP PRIORITY */}
 
-              <div className="rounded-3xl bg-[#173f2a] p-6 text-white shadow-sm sm:p-8">
+              <div className="rounded-3xl bg-[#142747] p-6 text-white shadow-sm sm:p-8">
 
                 <p className="text-xs font-bold uppercase tracking-wider text-[#b8d8bd]">
                   Decision Support
@@ -1288,11 +1288,11 @@ export default function DashboardPage() {
 
                 <div>
 
-                  <p className="text-xs font-bold uppercase tracking-wider text-[#397149]">
+                  <p className="text-xs font-bold uppercase tracking-wider text-[#2563eb]">
                     Citizen Reports
                   </p>
 
-                  <h2 className="mt-2 text-2xl font-bold text-[#173f2a]">
+                  <h2 className="mt-2 text-2xl font-bold text-[#142747]">
                     {selectedCategory ===
                     "All"
                       ? "All community needs"
@@ -1310,7 +1310,7 @@ export default function DashboardPage() {
                         "All"
                       )
                     }
-                    className="text-xs font-bold text-[#397149]"
+                    className="text-xs font-bold text-[#2563eb]"
                   >
                     ← Show all
                   </button>
@@ -1355,20 +1355,20 @@ export default function DashboardPage() {
 
                                 <div className="flex flex-wrap items-center gap-2">
 
-                                  <span className="text-sm font-bold text-[#173f2a]">
+                                  <span className="text-sm font-bold text-[#142747]">
                                     {
                                       classification.category
                                     }
                                   </span>
 
-                                  <span className="rounded-full bg-[#e9f4ea] px-2 py-1 text-[10px] font-bold text-[#397149]">
+                                  <span className="rounded-full bg-[#eaf1ff] px-2 py-1 text-[10px] font-bold text-[#2563eb]">
                                     {
                                       submission.status ||
                                       "Submitted"
                                     }
                                   </span>
 
-                                  <span className="rounded-full border border-[#d5ded6] bg-white px-2 py-1 text-[10px] font-bold text-[#66736a]">
+                                  <span className="rounded-full border border-[#d5ded6] bg-white px-2 py-1 text-[10px] font-bold text-[#64748b]">
                                     {
                                       getLanguageLabel(
                                         classification.language
@@ -1378,7 +1378,7 @@ export default function DashboardPage() {
 
                                   {classification.confidence >
                                     0 && (
-                                    <span className="rounded-full border border-[#d5ded6] bg-white px-2 py-1 text-[10px] font-bold text-[#66736a]">
+                                    <span className="rounded-full border border-[#d5ded6] bg-white px-2 py-1 text-[10px] font-bold text-[#64748b]">
                                       {
                                         classification.confidence
                                       }
@@ -1394,7 +1394,7 @@ export default function DashboardPage() {
                                   }
                                 </p>
 
-                                <p className="mt-2 text-xs text-[#66736a]">
+                                <p className="mt-2 text-xs text-[#64748b]">
                                   📍{" "}
                                   {submission.village ||
                                     "Unknown"}
@@ -1405,7 +1405,7 @@ export default function DashboardPage() {
 
                                 {(submission.district ||
                                   submission.state) && (
-                                  <p className="mt-1 text-xs font-semibold text-[#397149]">
+                                  <p className="mt-1 text-xs font-semibold text-[#2563eb]">
                                     🇮🇳{" "}
                                     {submission.district ||
                                       ""}
@@ -1425,7 +1425,7 @@ export default function DashboardPage() {
                                   .matchedKeywords
                                   .length >
                                   0 && (
-                                  <p className="mt-2 text-[11px] text-[#7b877f]">
+                                  <p className="mt-2 text-[11px] text-[#8290a5]">
                                     Detected:
                                     {" "}
                                     {classification.matchedKeywords
@@ -1443,7 +1443,7 @@ export default function DashboardPage() {
 
                             </div>
 
-                            <p className="text-xs font-bold text-[#397149]">
+                            <p className="text-xs font-bold text-[#2563eb]">
                               {
                                 submission.id
                               }
@@ -1466,11 +1466,11 @@ export default function DashboardPage() {
 
             <div className="mt-8 rounded-3xl border border-[#d9e2da] bg-white p-6 shadow-sm sm:p-8">
 
-              <p className="text-xs font-bold uppercase tracking-wider text-[#397149]">
+              <p className="text-xs font-bold uppercase tracking-wider text-[#2563eb]">
                 People's Priorities
               </p>
 
-              <h2 className="mt-2 text-2xl font-bold text-[#173f2a]">
+              <h2 className="mt-2 text-2xl font-bold text-[#142747]">
                 From citizen voice to action
               </h2>
 
@@ -1481,11 +1481,11 @@ export default function DashboardPage() {
                     🗣️
                   </div>
 
-                  <p className="mt-3 text-sm font-bold text-[#173f2a]">
+                  <p className="mt-3 text-sm font-bold text-[#142747]">
                     1. Collect
                   </p>
 
-                  <p className="mt-2 text-xs leading-5 text-[#66736a]">
+                  <p className="mt-2 text-xs leading-5 text-[#64748b]">
                     Citizens report
                     problems in
                     their own
@@ -1498,11 +1498,11 @@ export default function DashboardPage() {
                     📷
                   </div>
 
-                  <p className="mt-3 text-sm font-bold text-[#173f2a]">
+                  <p className="mt-3 text-sm font-bold text-[#142747]">
                     2. Evidence
                   </p>
 
-                  <p className="mt-2 text-xs leading-5 text-[#66736a]">
+                  <p className="mt-2 text-xs leading-5 text-[#64748b]">
                     Photos provide
                     supporting
                     evidence.
@@ -1514,11 +1514,11 @@ export default function DashboardPage() {
                     🧠
                   </div>
 
-                  <p className="mt-3 text-sm font-bold text-[#173f2a]">
+                  <p className="mt-3 text-sm font-bold text-[#142747]">
                     3. Understand
                   </p>
 
-                  <p className="mt-2 text-xs leading-5 text-[#66736a]">
+                  <p className="mt-2 text-xs leading-5 text-[#64748b]">
                     English, Hindi
                     and Odia
                     issues are
@@ -1531,11 +1531,11 @@ export default function DashboardPage() {
                     📊
                   </div>
 
-                  <p className="mt-3 text-sm font-bold text-[#173f2a]">
+                  <p className="mt-3 text-sm font-bold text-[#142747]">
                     4. Score
                   </p>
 
-                  <p className="mt-2 text-xs leading-5 text-[#66736a]">
+                  <p className="mt-2 text-xs leading-5 text-[#64748b]">
                     Transparent
                     factors create
                     a priority
@@ -1548,11 +1548,11 @@ export default function DashboardPage() {
                     🎯
                   </div>
 
-                  <p className="mt-3 text-sm font-bold text-[#173f2a]">
+                  <p className="mt-3 text-sm font-bold text-[#142747]">
                     5. Prioritise
                   </p>
 
-                  <p className="mt-2 text-xs leading-5 text-[#66736a]">
+                  <p className="mt-2 text-xs leading-5 text-[#64748b]">
                     Decision-makers
                     see where
                     attention is
