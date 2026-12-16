@@ -10,6 +10,7 @@ import {
   lookupIndiaPincode,
   type VerifiedLocation,
 } from "@/lib/indiaLocations";
+import LocationPicker, { type PickedMapLocation } from "@/components/LocationPicker";
 
 type Language =
   | "en-IN"
@@ -138,6 +139,23 @@ export default function CitizenPage() {
 
   const [locationCaptureMessage, setLocationCaptureMessage] =
     useState("");
+
+  const [mapLocation, setMapLocation] = useState<PickedMapLocation | null>(null);
+
+  const handleMapLocationSelect = (picked: PickedMapLocation) => {
+    setMapLocation(picked);
+    setBrowserLocation(null);
+    setLocalityVerified(true);
+    setForm((previous) => ({
+      ...previous,
+      village: picked.village || previous.village || "Unnamed location",
+      location: picked.displayName,
+      pincode: picked.postcode || previous.pincode,
+    }));
+    setErrors((previous) => ({ ...previous, village: "", location: "", pincode: "" }));
+    setLocationCaptureStatus("captured");
+    setLocationCaptureMessage("Map pin selected. Exact coordinates will be saved with your report.");
+  };
 
   /*
    * =========================================================
@@ -502,7 +520,7 @@ const stopSpeaking = () => {
      * be verified again.
      */
 
-    if (field === "village") {
+    if (field === "village" && !mapLocation) {
       setLocalityVerified(false);
     }
   };
@@ -567,7 +585,7 @@ const stopSpeaking = () => {
 
         setPincodeChecking(true);
         setVerifiedLocation(null);
-        setLocalityVerified(false);
+        setLocalityVerified(Boolean(mapLocation));
 
         setPincodeMessage(
           "Checking Indian PIN code..."
@@ -627,6 +645,11 @@ const stopSpeaking = () => {
    */
 
   const verifyLocality = () => {
+    if (mapLocation && form.village.trim()) {
+      setLocalityVerified(true);
+      setErrors((previous) => ({ ...previous, village: "" }));
+      return true;
+    }
     if (!verifiedLocation) {
       setErrors((previous) => ({
         ...previous,
@@ -789,12 +812,12 @@ const stopSpeaking = () => {
       newErrors.village =
         "Village / locality is required.";
     } else if (
-      !verifiedLocation
+      !verifiedLocation && !mapLocation
     ) {
       newErrors.village =
         "Please verify your PIN code first.";
     } else if (
-      !verifiedLocation.areas.some(
+      !mapLocation && !verifiedLocation.areas.some(
         (area) =>
           area.toLowerCase() ===
           form.village
@@ -952,9 +975,9 @@ const stopSpeaking = () => {
       }
     }
 
-    const capturedLocation =
-      browserLocation ||
-      (await captureBrowserLocation());
+    const capturedLocation = mapLocation
+      ? { latitude: mapLocation.latitude, longitude: mapLocation.longitude, accuracy: mapLocation.accuracy ?? 0, capturedAt: new Date().toISOString() }
+      : browserLocation || (await captureBrowserLocation());
 
     const id =
       "PP-" +
@@ -1035,6 +1058,8 @@ const stopSpeaking = () => {
         longitude: capturedLocation?.longitude ?? null,
         locationAccuracy: capturedLocation?.accuracy ?? null,
         locationCapturedAt: capturedLocation?.capturedAt ?? null,
+        mapLocationSelected: Boolean(mapLocation),
+        mapDisplayName: mapLocation?.displayName ?? null,
 
         /*
          * ISSUE
@@ -1319,6 +1344,7 @@ const stopSpeaking = () => {
                   );
 
                   setBrowserLocation(null);
+                  setMapLocation(null);
                    setLocationCaptureStatus("idle");
                    setLocationCaptureMessage("");
 
@@ -1751,7 +1777,15 @@ const stopSpeaking = () => {
 
             </div>
 
-            {/* =================================================
+            <LocationPicker onSelect={handleMapLocationSelect} initialPosition={mapLocation ? { latitude: mapLocation.latitude, longitude: mapLocation.longitude } : null} />
+
+              {mapLocation && (
+                <div className="mt-3 rounded-xl border border-[#cfe0d1] bg-[#f5faf5] p-3 text-xs text-[#2563eb]">
+                  ✓ Map pin selected: {mapLocation.latitude.toFixed(6)}, {mapLocation.longitude.toFixed(6)}
+                </div>
+              )}
+
+              {/* =================================================
                 VILLAGE / LOCALITY
                 ================================================= */}
 
@@ -1783,7 +1817,7 @@ const stopSpeaking = () => {
 
               </div>
 
-              {!verifiedLocation ? (
+              {!verifiedLocation && !mapLocation ? (
 
                 <div className="rounded-2xl border border-[#d5ded6] bg-[#f8fbf8] px-5 py-4 text-sm text-[#64748b]">
                   🇮🇳 Enter and verify
@@ -1793,8 +1827,9 @@ const stopSpeaking = () => {
                   here.
                 </div>
 
+              ) : mapLocation ? (
+                <input type="text" value={form.village} onChange={(event) => handleInputChange("village", event.target.value)} placeholder="Enter village / hamlet name (if known)" className={`w-full rounded-2xl border bg-white px-5 py-4 outline-none ${errors.village ? "border-red-400" : "border-[#2563eb]"}`} />
               ) : (
-
                 <select
                   value={
                     form.village
@@ -1876,13 +1911,14 @@ const stopSpeaking = () => {
 
               )}
 
-              {verifiedLocation && (
+              {verifiedLocation && !mapLocation && (
                 <p className="mt-2 text-xs text-[#64748b]">
                   Select a locality
                   associated with your
                   verified PIN code.
                 </p>
               )}
+              {mapLocation && <p className="mt-2 text-xs text-[#64748b]">Map selection supports unnamed roads and villages missing from the locality list. PIN code verification is still required.</p>}
 
               {localityVerified && (
                 <p className="mt-2 text-sm font-semibold text-[#2563eb]">
