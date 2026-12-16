@@ -817,7 +817,7 @@ const stopSpeaking = () => {
       newErrors.village =
         "Please verify your PIN code first.";
     } else if (
-      !mapLocation && !verifiedLocation.areas.some(
+      !mapLocation && verifiedLocation && !verifiedLocation.areas.some(
         (area) =>
           area.toLowerCase() ===
           form.village
@@ -1847,7 +1847,7 @@ const stopSpeaking = () => {
                     );
 
                     if (
-                      verifiedLocation.areas.some(
+                      verifiedLocation?.areas.some(
                         (
                           area
                         ) =>
@@ -1888,7 +1888,7 @@ const stopSpeaking = () => {
                     locality
                   </option>
 
-                  {verifiedLocation.areas.map(
+                  {(verifiedLocation?.areas ?? []).map(
                     (
                       area
                     ) => (
