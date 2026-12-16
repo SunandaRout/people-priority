@@ -585,7 +585,7 @@ const stopSpeaking = () => {
 
         setPincodeChecking(true);
         setVerifiedLocation(null);
-        setLocalityVerified(false);
+        setLocalityVerified(Boolean(mapLocation));
 
         setPincodeMessage(
           "Checking Indian PIN code..."
@@ -812,7 +812,7 @@ const stopSpeaking = () => {
       newErrors.village =
         "Village / locality is required.";
     } else if (
-      !verifiedLocation
+      !verifiedLocation && !mapLocation
     ) {
       newErrors.village =
         "Please verify your PIN code first.";
